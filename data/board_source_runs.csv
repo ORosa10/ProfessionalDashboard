@@ -1,25 +1,4 @@
 run_at,board_id,country,adapter,queries,verified_jobs,errors,registry_status,per_query_budget,max_details_budget
-2026-11-09T15:39:11.834539+00:00,arbeitsagentur-de,Germany,arbeitsagentur_html,48,161,,active,34.0,305.0
-2026-11-09T15:39:11.834539+00:00,stellenanzeigen-de,Germany,stellenanzeigen_de_html,48,0,search treasury: HTTPError 403 | search corporate treasury: HTTPError 403 | search treasury analyst: HTTPError 403 | search treasury specialist: HTTPError 403 | search treasury manager: HTTPError 403 | search cash management: HTTPError 403 | search liquidity management: HTTPError 403 | search funding: HTTPError 403 | search financial markets: HTTPError 403 | search market risk: HTTPError 403 | search liquidity risk: HTTPError 403 | search interest rate risk: HTTPError 403,active,34.0,305.0
-2026-11-09T15:39:11.834539+00:00,karriere-at,Austria,karriere_at_html,48,111,search derivatives: no detail links | search commodity risk: no detail links | search fixed income analyst: no detail links | search deal advisory: no detail links | search FP&A: no detail links,active,26.0,229.0
-2026-11-09T15:39:11.834539+00:00,willhaben-at,Austria,willhaben_at_html,48,13,search treasury specialist: no detail links | search funding: no detail links | search interest rate risk: no detail links | search hedging: no detail links | search derivatives: no detail links | search commodity risk: no detail links | search investment associate: no detail links | search private equity: no detail links | search portfolio analyst: no detail links | search equity analyst: no detail links | search fixed income analyst: no detail links | search investment research: no detail links,active,26.0,229.0
-2026-11-09T15:39:11.834539+00:00,jobwinner-ch,Switzerland,jobwinner_ch_html,48,153,search capital advisory: no detail links | search debt advisory: no detail links,active,26.0,229.0
-2026-11-09T15:39:11.834539+00:00,nzz-jobs-ch,Switzerland,nzz_jobs_ch_html,48,2,,active,26.0,229.0
-2026-11-09T15:39:11.834539+00:00,jobserve-uk,United Kingdom,jobserve_uk_html,42,4,,active,45.0,400.0
-2026-11-09T15:39:11.834539+00:00,platsbanken-se,Sweden,jobtech_api,48,56,business controller: HTTPError,active,11.0,102.0
-2026-11-09T15:39:11.834539+00:00,jobbland-se,Sweden,jobbland_se_html,48,0,search catalog: HTTPError 403,active,11.0,102.0
-2026-11-09T15:39:11.834539+00:00,ledigajobb-se,Sweden,ledigajobb_se_html,48,44,,active,11.0,102.0
-2026-11-09T15:39:11.834539+00:00,arbeidsplassen-no,Norway,nav_stilling_feed,48,2,,adapter_ready,9.0,76.0
-2026-11-09T15:39:11.834539+00:00,jobbsafari-no,Norway,jobbsafari_no_html,48,10,,active,9.0,76.0
-2026-11-09T15:39:11.834539+00:00,jobdanmark-dk,Denmark,jobdanmark_dk_html,48,0,,active,11.0,102.0
-2026-11-09T15:39:11.834539+00:00,academicwork-dk,Denmark,academicwork_dk_html,48,0,,active,11.0,102.0
-2026-11-09T15:39:11.834539+00:00,jobunivers-dk,Denmark,jobunivers_dk_html,48,13,,active,11.0,102.0
-2026-11-09T15:39:11.834539+00:00,barona-fi,Finland,barona_fi_html,48,1,,active,17.0,153.0
-2026-11-09T15:39:11.834539+00:00,academicwork-fi,Finland,academicwork_fi_html,48,1,,active,17.0,153.0
-2026-11-10T14:34:08.475354+00:00,mpsv-open-data-cz,Czechia,mpsv_open_data,42,76,,active,9.0,76.0
-2026-11-10T14:34:08.475354+00:00,jobs-cz,Czechia,jobs_cz_html,42,34,search treasury analyst: no detail links | search equity analyst: no detail links | search fixed income analyst: no detail links | search M&A: no detail links | search transaction services: no detail links | search deal advisory: no detail links | search debt advisory: no detail links | search restructuring: no detail links,active,9.0,76.0
-2026-11-10T14:34:08.475354+00:00,prace-cz,Czechia,prace_cz_html,42,0,,adapter_ready,9.0,76.0
-2026-11-10T14:34:08.475354+00:00,cocuma-cz,Czechia,cocuma_cz_html,42,6,,active,9.0,76.0
 2026-11-10T14:34:08.475354+00:00,arbeitsagentur-de,Germany,arbeitsagentur_html,48,164,,active,34.0,305.0
 2026-11-10T14:34:08.475354+00:00,stellenanzeigen-de,Germany,stellenanzeigen_de_html,48,0,search treasury: HTTPError 403 | search corporate treasury: HTTPError 403 | search treasury analyst: HTTPError 403 | search treasury specialist: HTTPError 403 | search treasury manager: HTTPError 403 | search cash management: HTTPError 403 | search liquidity management: HTTPError 403 | search funding: HTTPError 403 | search financial markets: HTTPError 403 | search market risk: HTTPError 403 | search liquidity risk: HTTPError 403 | search interest rate risk: HTTPError 403,active,34.0,305.0
 2026-11-10T14:34:08.475354+00:00,karriere-at,Austria,karriere_at_html,48,113,search derivatives: no detail links | search fixed income analyst: no detail links | search deal advisory: no detail links | search FP&A: no detail links,active,26.0,229.0
@@ -499,3 +478,24 @@ run_at,board_id,country,adapter,queries,verified_jobs,errors,registry_status,per
 2026-12-03T06:37:56.288719+00:00,jobunivers-dk,Denmark,jobunivers_dk_html,48,12,,active,11.0,102.0
 2026-12-03T06:37:56.288719+00:00,barona-fi,Finland,barona_fi_html,48,2,,active,17.0,153.0
 2026-12-03T06:37:56.288719+00:00,academicwork-fi,Finland,academicwork_fi_html,48,2,,active,17.0,153.0
+2026-12-04T14:31:38.573730+00:00,mpsv-open-data-cz,Czechia,mpsv_open_data,42,76,,active,9.0,76.0
+2026-12-04T14:31:38.573730+00:00,jobs-cz,Czechia,jobs_cz_html,42,34,search market risk: no detail links | search derivatives: no detail links | search fixed income analyst: no detail links | search deal advisory: no detail links | search financial modelling: no detail links | search capital advisory: no detail links | search debt advisory: no detail links,active,9.0,76.0
+2026-12-04T14:31:38.573730+00:00,prace-cz,Czechia,prace_cz_html,42,2,,adapter_ready,9.0,76.0
+2026-12-04T14:31:38.573730+00:00,cocuma-cz,Czechia,cocuma_cz_html,42,3,,active,9.0,76.0
+2026-12-04T14:31:38.573730+00:00,arbeitsagentur-de,Germany,arbeitsagentur_html,48,174,detail 14470-44529357-1027-S: HTTPError | detail 16604-976506-008-S: HTTPError | detail 10001-1003998508-S: HTTPError | detail 12311-13898702-S: HTTPError | detail 12814-13422986-S: HTTPError | detail 18989-986961073-S: HTTPError | detail 18591-476725784-S: HTTPError | detail 10001-1002511257-S: HTTPError,active,34.0,305.0
+2026-12-04T14:31:38.573730+00:00,stellenanzeigen-de,Germany,stellenanzeigen_de_html,48,0,search treasury: HTTPError 403 | search corporate treasury: HTTPError 403 | search treasury analyst: HTTPError 403 | search treasury specialist: HTTPError 403 | search treasury manager: HTTPError 403 | search cash management: HTTPError 403 | search liquidity management: HTTPError 403 | search funding: HTTPError 403 | search financial markets: HTTPError 403 | search market risk: HTTPError 403 | search liquidity risk: HTTPError 403 | search interest rate risk: HTTPError 403,active,34.0,305.0
+2026-12-04T14:31:38.573730+00:00,karriere-at,Austria,karriere_at_html,48,123,search debt advisory: no detail links | search FP&A: no detail links,active,26.0,229.0
+2026-12-04T14:31:38.573730+00:00,willhaben-at,Austria,willhaben_at_html,48,13,search treasury analyst: no detail links | search treasury specialist: no detail links | search liquidity management: no detail links | search funding: no detail links | search liquidity risk: no detail links | search interest rate risk: no detail links | search derivatives: no detail links | search commodity risk: no detail links | search investment associate: no detail links | search portfolio analyst: no detail links | search equity analyst: no detail links | search fixed income analyst: no detail links,active,26.0,229.0
+2026-12-04T14:31:38.573730+00:00,jobwinner-ch,Switzerland,jobwinner_ch_html,48,160,search fixed income analyst: no detail links | search debt advisory: no detail links,active,26.0,229.0
+2026-12-04T14:31:38.573730+00:00,nzz-jobs-ch,Switzerland,nzz_jobs_ch_html,48,1,,active,26.0,229.0
+2026-12-04T14:31:38.573730+00:00,jobserve-uk,United Kingdom,jobserve_uk_html,42,10,,active,45.0,400.0
+2026-12-04T14:31:38.573730+00:00,platsbanken-se,Sweden,jobtech_api,48,72,,active,11.0,102.0
+2026-12-04T14:31:38.573730+00:00,jobbland-se,Sweden,jobbland_se_html,48,0,search catalog: HTTPError 403,active,11.0,102.0
+2026-12-04T14:31:38.573730+00:00,ledigajobb-se,Sweden,ledigajobb_se_html,48,41,,active,11.0,102.0
+2026-12-04T14:31:38.573730+00:00,arbeidsplassen-no,Norway,nav_stilling_feed,48,2,,adapter_ready,9.0,76.0
+2026-12-04T14:31:38.573730+00:00,jobbsafari-no,Norway,jobbsafari_no_html,48,13,,active,9.0,76.0
+2026-12-04T14:31:38.573730+00:00,jobdanmark-dk,Denmark,jobdanmark_dk_html,48,1,,active,11.0,102.0
+2026-12-04T14:31:38.573730+00:00,academicwork-dk,Denmark,academicwork_dk_html,48,0,,active,11.0,102.0
+2026-12-04T14:31:38.573730+00:00,jobunivers-dk,Denmark,jobunivers_dk_html,48,12,,active,11.0,102.0
+2026-12-04T14:31:38.573730+00:00,barona-fi,Finland,barona_fi_html,48,2,,active,17.0,153.0
+2026-12-04T14:31:38.573730+00:00,academicwork-fi,Finland,academicwork_fi_html,48,1,,active,17.0,153.0

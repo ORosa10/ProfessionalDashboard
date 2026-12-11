@@ -1,0 +1,43 @@
+run_at,source_id,company,market,seed_url,pages_checked,candidate_job_pages,verified_jobs,errors
+2026-12-11T21:20:45.855199+00:00,bain-global,Bain & Company,Multi-region,https://www.bain.com/careers/find-a-role/,30,0,0,
+2026-12-11T21:21:04.482390+00:00,roland-berger-global,Roland Berger,Multi-region,https://www.rolandberger.com/en/Join/All-Jobs/,1,0,0,
+2026-12-11T21:21:04.865905+00:00,oliver-wyman-global,Oliver Wyman,Multi-region,https://careers.marsh.com/global/en/oliver-wyman,1,0,0,
+2026-12-11T21:21:05.696161+00:00,alvarez-marsal-global,Alvarez & Marsal,Multi-region,https://careers.alvarezandmarsal.com/,1,0,0,https://careers.alvarezandmarsal.com/: HTTPError
+2026-12-11T21:21:06.031642+00:00,alixpartners-global,AlixPartners,Multi-region,https://job-boards.greenhouse.io/alixpartners,1,28,28,
+2026-12-11T21:21:06.500103+00:00,fti-consulting-global,FTI Consulting,Multi-region,https://fticonsult.referrals.selectminds.com/,1,0,0,https://fticonsult.referrals.selectminds.com/: HTTPError
+2026-12-11T21:21:07.587111+00:00,lek-global,L.E.K. Consulting,Multi-region,https://www.lek.com/careers,30,0,0,
+2026-12-11T21:21:22.516130+00:00,horvath-global,Horváth,Multi-region,https://horvath.wd3.myworkdayjobs.com/en-US/Horvath_Careers,0,0,0,Workday listing: HTTPError: 429 Client Error: Too Many Requests for url: https://horvath.wd3.myworkdayjobs.com/wday/cxs/horvath/Horvath_Careers/jobs
+2026-12-11T21:21:23.154378+00:00,zeb-global,zeb consulting,Multi-region,https://career.zeb-consulting.com/jobs/,47,46,46,
+2026-12-11T21:22:13.624124+00:00,capco-global,Capco,Multi-region,https://job-boards.greenhouse.io/capco,1,65,65,
+2026-12-11T21:22:14.468636+00:00,grant-thornton-global,Grant Thornton,Multi-region,https://www.grantthornton.global/en/careers/,17,0,0,
+2026-12-11T21:22:28.450786+00:00,bdo-global,BDO,Multi-region,https://www.bdo.global/en-gb/careers,2,0,0,
+2026-12-11T21:22:31.671810+00:00,forvis-mazars-global,Forvis Mazars,Multi-region,https://www.forvismazars.com/group/en/join-us,30,0,0,
+2026-12-11T21:23:02.041117+00:00,rsm-global,RSM,Multi-region,https://www.rsm.global/careers,3,0,0,
+2026-12-11T21:23:04.098399+00:00,protiviti-global,Protiviti,Multi-region,https://www.protiviti.com/gl-en/careers,2,0,0,
+2026-12-11T21:23:05.341187+00:00,sia-partners-global,Sia Partners,Multi-region,https://www.sia-partners.com/en/careers,30,0,0,
+2026-12-11T21:23:32.479862+00:00,pa-consulting-global,PA Consulting,Multi-region,https://www.paconsulting.com/careers,30,0,0,
+2026-12-11T21:24:18.003083+00:00,capgemini-invent-global,Capgemini Invent,Multi-region,https://www.capgemini.com/careers/,30,0,0,
+2026-12-11T21:24:39.747099+00:00,ibm-consulting-global,IBM Consulting,Multi-region,https://www.ibm.com/careers/search,30,0,0,
+2026-12-11T21:24:57.893454+00:00,cgi-global,CGI,Multi-region,https://www.cgi.com/en/careers,30,0,0,
+2026-12-11T21:25:23.581398+00:00,infosys-consulting-global,Infosys Consulting,Multi-region,https://career.infosys.com/,1,0,0,https://career.infosys.com/: HTTPError
+2026-12-11T21:25:23.910830+00:00,tcs-consulting-global,Tata Consultancy Services,Multi-region,https://www.tcs.com/careers,1,0,0,https://www.tcs.com/careers: HTTPError
+2026-12-11T21:25:24.393071+00:00,cognizant-global,Cognizant,Multi-region,https://careers.cognizant.com/global-en/,30,0,0,
+2026-12-11T21:25:38.793377+00:00,occ-strategy-global,OC&C Strategy Consultants,Multi-region,https://www.occstrategy.com/en/careers/,30,0,0,
+2026-12-11T21:26:10.771780+00:00,implement-consulting-global,Implement Consulting Group,Multi-region,https://implementconsultinggroup.com/career,1,0,0,https://implementconsultinggroup.com/career: HTTPError
+2026-12-11T21:26:11.731733+00:00,valcon-global,Valcon,Multi-region,https://valcon.com/careers/,30,0,0,
+2026-12-11T21:26:47.636551+00:00,baringa-global,Baringa,Multi-region,https://www.baringa.com/en/careers/,11,0,0,
+2026-12-11T21:27:15.531109+00:00,newton-europe-global,Newton Europe,Multi-region,https://www.newtoneurope.com/careers/,1,0,0,
+2026-12-11T21:27:17.428401+00:00,porsche-consulting-global,Porsche Consulting,Multi-region,https://www.porsche-consulting.com/careers/,1,0,0,https://www.porsche-consulting.com/careers/: HTTPError
+2026-12-11T21:27:18.338606+00:00,d-fine-global,d-fine,Multi-region,https://www.d-fine.com/en/career/,30,0,0,
+2026-12-11T21:28:15.805030+00:00,zuehlke-global,Zühlke,Multi-region,https://www.zuehlke.com/en/careers,30,0,0,
+2026-12-11T21:28:55.060895+00:00,synpulse-global,Synpulse,Multi-region,https://www.synpulse.com/en/careers,4,0,0,
+2026-12-11T21:28:58.618751+00:00,nera-global,NERA Economic Consulting,Multi-region,https://careers.marshmclennan.com/global/en/nera,1,0,0,https://careers.marshmclennan.com/global/en/nera: HTTPError
+2026-12-11T21:28:59.503317+00:00,compass-lexecon-global,Compass Lexecon,Multi-region,https://www.compasslexecon.com/careers/,12,0,0,
+2026-12-11T21:29:06.685044+00:00,charles-river-associates-global,Charles River Associates,Multi-region,https://www.crai.com/careers/,30,0,0,
+2026-12-11T21:29:26.256009+00:00,mckinsey-global,McKinsey & Company,Multi-region,https://www.mckinsey.com/careers/search-jobs,1,0,0,https://www.mckinsey.com/careers/search-jobs: ReadTimeout
+2026-12-11T21:29:51.555654+00:00,bcg-global,Boston Consulting Group,Multi-region,https://careers.bcg.com/global/en/search-results,30,0,0,
+2026-12-11T21:30:12.814118+00:00,kearney-global,Kearney,Multi-region,https://www.kearney.com/careers,10,0,0,
+2026-12-11T21:30:19.018852+00:00,arthur-d-little-global,Arthur D. Little,Multi-region,https://careers.adlittle.com/,1,0,0,https://careers.adlittle.com/: ConnectTimeout
+2026-12-11T21:31:09.360513+00:00,bearingpoint-global,BearingPoint,Multi-region,https://www.bearingpoint.com/en/careers/,30,0,0,
+2026-12-11T21:31:53.554004+00:00,accenture-global,Accenture,Multi-region,https://www.accenture.com/us-en/careers/jobsearch,30,0,0,
+2026-12-11T21:32:11.220547+00:00,simon-kucher-global,Simon-Kucher,Multi-region,https://www.simon-kucher.com/en/careers,30,0,0,

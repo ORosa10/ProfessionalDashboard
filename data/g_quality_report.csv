@@ -698,6 +698,7 @@ jobs_board_staging.csv,475afd17139e6a11,arbeitsagentur-de,ready,,Not seen in lat
 jobs_board_staging.csv,60809239fadf51e8,jobs-cz,ready,,Not seen in latest board sweep
 jobs_board_staging.csv,dc67ef3d0f7a044c,arbeitsagentur-de,ready,,Not seen in latest board sweep
 jobs_board_staging.csv,12f085d51f37810f,arbeitsagentur-de,ready,,Not seen in latest board sweep
+jobs_board_staging.csv,eaa90ac4eeca6975,jobwinner-ch,ready,,Not seen in latest board sweep
 jobs_board_staging.csv,07a01001d447ba54,arbeitsagentur-de,ready,,Not seen in latest board sweep
 jobs_board_staging.csv,873a2ae0e1a4f6f2,arbeitsagentur-de,ready,,Not seen in latest board sweep
 jobs_board_staging.csv,05ed86ba7ceae8cf,stellenanzeigen-de,ready,,Not seen in latest board sweep
@@ -836,7 +837,6 @@ jobs_board_staging.csv,ad41405d082c4308,jobwinner-ch,ready,,Not seen in latest b
 jobs_board_staging.csv,d7ed5a589212aebb,karriere-at,ready,,Not seen in latest board sweep
 jobs_board_staging.csv,3c30f7a36393badc,karriere-at,ready,,Not seen in latest board sweep
 jobs_board_staging.csv,d1eba98433458366,arbeitsagentur-de,ready,,Not seen in latest board sweep
-jobs_board_staging.csv,aa3e2447e6ba6803,jobs-cz,review,missing_or_invalid_company,Not seen in latest board sweep
 jobs_board_staging.csv,20af44d19948b2c3,jobwinner-ch,ready,,Not seen in latest board sweep
 jobs_board_staging.csv,cdfd767cc3eab0d0,jobserve-uk,ready,,Not seen in latest board sweep
 jobs_board_staging.csv,d7945443fc1459e8,arbeitsagentur-de,ready,,Not seen in latest board sweep
@@ -936,6 +936,8 @@ jobs_board_staging.csv,cac6be2b4184dc90,arbeitsagentur-de,ready,,Not seen in lat
 jobs_board_staging.csv,0842ff00aa9ec078,jobserve-uk,ready,,Not seen in latest board sweep
 jobs_board_staging.csv,f4386c10e4925082,jobwinner-ch,ready,,Not seen in latest board sweep
 jobs_board_staging.csv,5bca53df4abf18f0,karriere-at,ready,,Not seen in latest board sweep
+jobs_board_staging.csv,ecae109302c0deda,platsbanken-se,ready,,Not seen in latest board sweep
+jobs_board_staging.csv,cbc2acca9ea8d5c8,karriere-at,ready,,Not seen in latest board sweep
 jobs_board_staging.csv,7c6faa8538961663,karriere-at,ready,,Not seen in latest board sweep
 jobs_board_staging.csv,0aa795ffe27a77f2,karriere-at,ready,,Not seen in latest board sweep
 jobs_board_staging.csv,1d9c201b04170b7e,arbeitsagentur-de,ready,,Not seen in latest board sweep
@@ -959,7 +961,6 @@ jobs_board_staging.csv,5baa71e696b57f9b,jobwinner-ch,ready,,Not seen in latest b
 jobs_board_staging.csv,30cf252d7afd5f9b,jobwinner-ch,ready,,Not seen in latest board sweep
 jobs_board_staging.csv,7836b1dd9b53bf55,jobwinner-ch,ready,,Not seen in latest board sweep
 jobs_board_staging.csv,b779fcd1da4d67f8,karriere-at,ready,,Not seen in latest board sweep
-jobs_board_staging.csv,661981dab8bd45bf,karriere-at,ready,,Not seen in latest board sweep
 jobs_board_staging.csv,a5aab5f818889d3f,arbeitsagentur-de,ready,,Not seen in latest board sweep
 jobs_board_staging.csv,2481528e76d93f57,arbeitsagentur-de,ready,,Not seen in latest board sweep
 jobs_board_staging.csv,4db0b790996e63e2,arbeitsagentur-de,ready,,Not seen in latest board sweep
@@ -1210,14 +1211,15 @@ jobs_board_staging.csv,bd1dda832ab54a0b,jobbsafari-se,ready,,Not seen in latest 
 jobs_board_staging.csv,f58aee9c03c5971a,stepstone-at,ready,,Not seen in latest board sweep
 jobs_board_staging.csv,bccf5203c786c292,stepstone-at,ready,,Not seen in latest board sweep
 jobs_board_staging.csv,a88f2cb196caadd1,jobserve-uk,ready,,Not seen in latest board sweep
+jobs_board_staging.csv,98ab248d4fc6b3f0,jobs-cz,ready,,Not seen in latest board sweep
+jobs_board_staging.csv,16f6297c6df5127f,jobs-cz,ready,,Not seen in latest board sweep
+jobs_board_staging.csv,4830c39531ec1bb3,jobs-cz,review,missing_or_invalid_company,Not seen in latest board sweep
 jobs_board_staging.csv,f700cc8469e93d79,jobwinner-ch,ready,,Not seen in latest board sweep
-jobs_board_staging.csv,5d3243948072cfc2,arbeitsagentur-de,ready,,Not seen in latest board sweep
 jobs_board_staging.csv,fce277e116d82555,platsbanken-se,ready,,Not seen in latest board sweep
 jobs_board_staging.csv,5c7c6fe51b444e55,platsbanken-se,ready,,Not seen in latest board sweep
 jobs_board_staging.csv,f182426a76f747e7,karriere-at,ready,,Not seen in latest board sweep
 jobs_board_staging.csv,2d6a6be26322d0ee,jobserve-uk,review,missing_or_invalid_company,Not seen in latest board sweep
 jobs_board_staging.csv,b1f6ddb4391cbb8d,arbeitsagentur-de,ready,,Not seen in latest board sweep
-jobs_board_staging.csv,db498dd8043c11d0,jobs-cz,review,missing_or_invalid_company,Not seen in latest board sweep
 jobs_board_staging.csv,d064b2bd7e81c9a3,jobserve-uk,ready,,Not seen in latest board sweep
 jobs_board_staging.csv,d6118900b596fd5a,karriere-at,ready,,Not seen in latest board sweep
 jobs_board_staging.csv,504184b0304feb76,prace-cz,ready,,Not seen in latest board sweep
@@ -1476,6 +1478,7 @@ jobs_board_staging.csv,3917b3f5b031d774,jobs-cz,ready,,Not seen in latest board 
 jobs_board_staging.csv,83930c055fdf217b,karriere-at,ready,,Not seen in latest board sweep
 jobs_board_staging.csv,7fc8afad8c8052d0,arbeitsagentur-de,ready,,Not seen in latest board sweep
 jobs_board_staging.csv,5a2566d6f7dee7e6,jobbsafari-se,ready,,Not seen in latest board sweep
+jobs_board_staging.csv,dd442ce18f10de71,karriere-at,ready,,Not seen in latest board sweep
 jobs_board_staging.csv,a6c3042bdb5215c7,arbeidsplassen-no,review,thin_description,Not seen in latest board sweep
 jobs_board_staging.csv,b7b09d6110d4bd81,jobdanmark-dk,ready,,Not seen in latest board sweep
 jobs_board_staging.csv,9735a02418a8a593,platsbanken-se,ready,,Not seen in latest board sweep
@@ -1499,8 +1502,6 @@ jobs_board_staging.csv,db2caf6d4f4b7e5b,prace-cz,ready,,Not seen in latest board
 jobs_board_staging.csv,d4d3650be3d452cc,jobwinner-ch,ready,,Not seen in latest board sweep
 jobs_board_staging.csv,9d2b8beec5820a75,jobwinner-ch,ready,,Not seen in latest board sweep
 jobs_board_staging.csv,54480226421e36e5,karriere-at,ready,,Not seen in latest board sweep
-jobs_board_staging.csv,68986032f7b053ef,karriere-at,ready,,Not seen in latest board sweep
-jobs_board_staging.csv,d1368f3a0ce6a8ad,karriere-at,ready,,Not seen in latest board sweep
 jobs_board_staging.csv,8bc03427bde98c60,jobs-cz,ready,,Not seen in latest board sweep
 jobs_board_staging.csv,f27cfa1897bd04d2,jobwinner-ch,ready,,Not seen in latest board sweep
 jobs_board_staging.csv,26b42e16699a584c,prace-cz,ready,,Not seen in latest board sweep
@@ -1791,6 +1792,8 @@ jobs_board_staging.csv,1e9b7aff05ef2bb9,stepstone-at,ready,,Not seen in latest b
 jobs_board_staging.csv,533c93106dd3fa47,arbeitsagentur-de,ready,,Not seen in latest board sweep
 jobs_board_staging.csv,e6d137a5235ea584,arbeitsagentur-de,ready,,Not seen in latest board sweep
 jobs_board_staging.csv,78286a226ad66b13,platsbanken-se,ready,,Not seen in latest board sweep
+jobs_board_staging.csv,cfdd93cd9b7b7d54,jobs-cz,ready,,Not seen in latest board sweep
+jobs_board_staging.csv,c95d2db43f4c7fc0,jobs-cz,ready,,Not seen in latest board sweep
 jobs_board_staging.csv,f0cdffab75809472,jobserve-uk,review,missing_or_invalid_company,Not seen in latest board sweep
 jobs_board_staging.csv,fc0f15458c967694,nzz-jobs-ch,ready,,Not seen in latest board sweep
 jobs_board_staging.csv,4da7715fe9519c20,karriere-at,ready,,Not seen in latest board sweep
@@ -1850,6 +1853,8 @@ jobs_board_staging.csv,99db17adcb7cf1f7,jobwinner-ch,ready,,Not seen in latest b
 jobs_board_staging.csv,141faae93d16accf,arbeitsagentur-de,ready,,Not seen in latest board sweep
 jobs_board_staging.csv,57f323fac2949035,arbeitsagentur-de,ready,,Not seen in latest board sweep
 jobs_board_staging.csv,2c16ffe2110116cd,stepstone-at,ready,,Not seen in latest board sweep
+jobs_board_staging.csv,81410b7c933fef4b,jobs-cz,ready,,Not seen in latest board sweep
+jobs_board_staging.csv,f52bed36392719e1,jobs-cz,ready,,Not seen in latest board sweep
 jobs_board_staging.csv,cbaca2013a4723ba,arbeitsagentur-de,ready,,Not seen in latest board sweep
 jobs_board_staging.csv,035148ee669e7fb2,jobwinner-ch,ready,,Not seen in latest board sweep
 jobs_board_staging.csv,c1e893a8972a9886,karriere-at,ready,,Not seen in latest board sweep
@@ -1893,8 +1898,35 @@ jobs_board_staging.csv,538e8ad0b66efef1,arbeitsagentur-de,ready,,Not seen in lat
 jobs_board_staging.csv,33bd4db955337170,jobs-cz,review,missing_or_invalid_company,Not seen in latest board sweep
 jobs_board_staging.csv,d080e418756185cf,jobserve-uk,ready,,Not seen in latest board sweep
 jobs_board_staging.csv,74e9aa99f8019f50,jobs-ch,ready,,Not seen in latest board sweep
-jobs_board_staging.csv,e2ccc3732db58614,jobunivers-dk,ready,,Not seen in latest board sweep
-jobs_board_staging.csv,3c70fdfc47693159,jobunivers-dk,review,duplicate_vacancy_url,Not seen in latest board sweep
+jobs_board_staging.csv,b39f368e69a47b4e,arbeidsplassen-no,review,thin_description,Not seen in latest board sweep
+jobs_board_staging.csv,3c1b1f105fc674ba,arbeidsplassen-no,review,thin_description,Not seen in latest board sweep
+jobs_board_staging.csv,1cf8ead7a3acd238,arbeidsplassen-no,review,thin_description,Not seen in latest board sweep
+jobs_board_staging.csv,df76b2188e076f18,arbeidsplassen-no,review,thin_description,Not seen in latest board sweep
+jobs_board_staging.csv,aacabf9dac813d6f,arbeidsplassen-no,review,thin_description,Not seen in latest board sweep
+jobs_board_staging.csv,72e5165f651f74b9,arbeidsplassen-no,review,thin_description,Not seen in latest board sweep
+jobs_board_staging.csv,8ce7345d4866d851,arbeidsplassen-no,review,thin_description,Not seen in latest board sweep
+jobs_board_staging.csv,f0a9f4e3ad592f71,platsbanken-se,ready,,Not seen in latest board sweep
+jobs_board_staging.csv,dbb1043d303a45e8,jobserve-uk,ready,,Not seen in latest board sweep
+jobs_board_staging.csv,33a57a36a81bf1a5,jobserve-uk,review,missing_or_invalid_company,Not seen in latest board sweep
+jobs_board_staging.csv,6d1ff07b0f08e13f,jobserve-uk,review,missing_or_invalid_company,Not seen in latest board sweep
+jobs_board_staging.csv,21988822510f957d,jobserve-uk,review,missing_or_invalid_company,Not seen in latest board sweep
+jobs_board_staging.csv,0d0fb165a62aee70,jobserve-uk,ready,,Not seen in latest board sweep
+jobs_board_staging.csv,8e0326a79679c209,nzz-jobs-ch,ready,,Not seen in latest board sweep
+jobs_board_staging.csv,4191b3975c11b2e6,jobwinner-ch,ready,,Not seen in latest board sweep
+jobs_board_staging.csv,403f72ee7550c5ae,jobwinner-ch,ready,,Not seen in latest board sweep
+jobs_board_staging.csv,0c8856f2c3ea0106,jobwinner-ch,ready,,Not seen in latest board sweep
+jobs_board_staging.csv,bfba0d4f6791f1a7,jobwinner-ch,ready,,Not seen in latest board sweep
+jobs_board_staging.csv,ff19c4f09e052b01,jobwinner-ch,ready,,Not seen in latest board sweep
+jobs_board_staging.csv,fc0e7f8cf5fb05b6,jobwinner-ch,ready,,Not seen in latest board sweep
+jobs_board_staging.csv,4325560c2df67045,jobwinner-ch,ready,,Not seen in latest board sweep
+jobs_board_staging.csv,38cf59447af7be1b,jobwinner-ch,ready,,Not seen in latest board sweep
+jobs_board_staging.csv,83e91329300da1ee,karriere-at,ready,,Not seen in latest board sweep
+jobs_board_staging.csv,d24f5b705d7150a2,karriere-at,ready,,Not seen in latest board sweep
+jobs_board_staging.csv,b4d59e157dc43cb2,karriere-at,ready,,Not seen in latest board sweep
+jobs_board_staging.csv,c1837d3ba6c64a33,karriere-at,ready,,Not seen in latest board sweep
+jobs_board_staging.csv,08b3979b5091ca0d,arbeitsagentur-de,ready,,Not seen in latest board sweep
+jobs_board_staging.csv,6d674baff0c84b24,jobs-cz,ready,,Not seen in latest board sweep
+jobs_board_staging.csv,1e25194907006563,jobs-cz,review,missing_or_invalid_company,Not seen in latest board sweep
 jobs_board_staging.csv,a27210e63adb2be0,arbeidsplassen-no,review,thin_description,Not seen in latest board sweep
 jobs_board_staging.csv,d8e4e8325570b7ee,arbeidsplassen-no,review,thin_description,Not seen in latest board sweep
 jobs_board_staging.csv,b565c8b8f6ace760,arbeidsplassen-no,review,thin_description,Not seen in latest board sweep
@@ -1908,7 +1940,6 @@ jobs_board_staging.csv,ed8be96f850a2620,nzz-jobs-ch,ready,,Not seen in latest bo
 jobs_board_staging.csv,8b51e926ff929afe,nzz-jobs-ch,ready,,Not seen in latest board sweep
 jobs_board_staging.csv,7edb523d977c6435,jobwinner-ch,ready,,Not seen in latest board sweep
 jobs_board_staging.csv,499bf9c4751a5c5c,jobwinner-ch,ready,,Not seen in latest board sweep
-jobs_board_staging.csv,270e7dcb044c5fa7,jobwinner-ch,ready,,Not seen in latest board sweep
 jobs_board_staging.csv,7f8438591e759fc2,karriere-at,ready,,Not seen in latest board sweep
 jobs_board_staging.csv,e4f8a604332080ea,arbeitsagentur-de,ready,,Not seen in latest board sweep
 jobs_board_staging.csv,956d829fc909ecc5,mpsv-open-data-cz,review,duplicate_vacancy_url,Not seen in latest board sweep
@@ -1931,7 +1962,6 @@ jobs_board_staging.csv,829085205727b6bc,platsbanken-se,ready,,Not seen in latest
 jobs_board_staging.csv,36e5660d52cacd6b,platsbanken-se,ready,,Not seen in latest board sweep
 jobs_board_staging.csv,c43b456d6965b59e,nzz-jobs-ch,ready,,Not seen in latest board sweep
 jobs_board_staging.csv,a6063a7eedb79d82,jobwinner-ch,ready,,Not seen in latest board sweep
-jobs_board_staging.csv,2f10cab6bafaad90,jobwinner-ch,ready,,Not seen in latest board sweep
 jobs_board_staging.csv,36e51d7738deafab,karriere-at,ready,,Not seen in latest board sweep
 jobs_board_staging.csv,50d93e92cdb4b469,karriere-at,ready,,Not seen in latest board sweep
 jobs_board_staging.csv,d1db10d150257ca1,karriere-at,ready,,Not seen in latest board sweep
@@ -1943,7 +1973,6 @@ jobs_board_staging.csv,1b93fc6cc21935d2,jobs-cz,ready,,Not seen in latest board 
 jobs_board_staging.csv,29eaaa5c3a34a252,jobs-cz,ready,,Not seen in latest board sweep
 jobs_board_staging.csv,2ea6c2f515e61758,barona-fi,ready,,Not seen in latest board sweep
 jobs_board_staging.csv,8eacce4801b221db,jobunivers-dk,review,duplicate_vacancy_url,Not seen in latest board sweep
-jobs_board_staging.csv,01a25d71cc061a65,jobunivers-dk,review,duplicate_vacancy_url,Not seen in latest board sweep
 jobs_board_staging.csv,ced322b8295d24af,jobdanmark-dk,ready,,Not seen in latest board sweep
 jobs_board_staging.csv,4bd2bcef651657b7,platsbanken-se,ready,,Not seen in latest board sweep
 jobs_board_staging.csv,2cf909b60bcc2555,platsbanken-se,ready,,Not seen in latest board sweep
@@ -1957,7 +1986,6 @@ jobs_board_staging.csv,a51b53e46d05752a,jobserve-uk,review,missing_or_invalid_co
 jobs_board_staging.csv,277e14aa8db2c7ee,jobserve-uk,review,missing_or_invalid_company,Not seen in latest board sweep
 jobs_board_staging.csv,3b4b9dbf9ba77317,nzz-jobs-ch,ready,,Not seen in latest board sweep
 jobs_board_staging.csv,c1cd914d78c22b9f,jobwinner-ch,ready,,Not seen in latest board sweep
-jobs_board_staging.csv,894be9616d248ba0,jobwinner-ch,ready,,Not seen in latest board sweep
 jobs_board_staging.csv,7c1a28cae45fb81d,jobwinner-ch,ready,,Not seen in latest board sweep
 jobs_board_staging.csv,a43ca3aea8382580,jobwinner-ch,ready,,Not seen in latest board sweep
 jobs_board_staging.csv,292da72bc401f995,jobwinner-ch,ready,,Not seen in latest board sweep
@@ -2013,7 +2041,7 @@ jobs_board_staging.csv,46f3ad33e33ab565,jobwinner-ch,ready,,Not seen in latest b
 jobs_board_staging.csv,056a289ff9e1287d,jobwinner-ch,ready,,Not seen in latest board sweep
 jobs_board_staging.csv,1e61d52d30bad6cb,willhaben-at,ready,,Not seen in latest board sweep
 jobs_board_staging.csv,81cb4b04982fe5f8,willhaben-at,ready,,Not seen in latest board sweep
-jobs_board_staging.csv,37cdf16c23d04ee8,jobunivers-dk,review,duplicate_vacancy_url,Not seen in latest board sweep
+jobs_board_staging.csv,37cdf16c23d04ee8,jobunivers-dk,ready,,Not seen in latest board sweep
 jobs_board_staging.csv,166c9f8533431bee,jobdanmark-dk,ready,,Not seen in latest board sweep
 jobs_board_staging.csv,84dc36146a090623,jobbsafari-no,ready,,Not seen in latest board sweep
 jobs_board_staging.csv,af1c7cd98ace7a0c,arbeidsplassen-no,review,thin_description,Not seen in latest board sweep
@@ -2039,7 +2067,6 @@ jobs_board_staging.csv,2d3394a2b2e4a350,jobwinner-ch,ready,,Not seen in latest b
 jobs_board_staging.csv,3aa3bd31ca9ed65e,jobwinner-ch,ready,,Not seen in latest board sweep
 jobs_board_staging.csv,247090c9fbc1a33c,willhaben-at,ready,,Not seen in latest board sweep
 jobs_board_staging.csv,4a5788dde3f2df2c,karriere-at,ready,,Not seen in latest board sweep
-jobs_board_staging.csv,7f6422eeed56060a,karriere-at,ready,,Not seen in latest board sweep
 jobs_board_staging.csv,2bb95809ee1c7660,karriere-at,ready,,Not seen in latest board sweep
 jobs_board_staging.csv,1869c557a3219ffc,karriere-at,ready,,Not seen in latest board sweep
 jobs_board_staging.csv,f71a6d978e965eb6,arbeitsagentur-de,ready,,Not seen in latest board sweep
@@ -2200,7 +2227,6 @@ jobs_board_staging.csv,a3008f2fc46f32f9,platsbanken-se,ready,,Not seen in latest
 jobs_board_staging.csv,a02a869cfc38592b,platsbanken-se,ready,,Not seen in latest board sweep
 jobs_board_staging.csv,0b85a783aeed8576,platsbanken-se,ready,,Not seen in latest board sweep
 jobs_board_staging.csv,5f4de1f8c296f4fb,jobserve-uk,ready,,Not seen in latest board sweep
-jobs_board_staging.csv,11005764b2bf2bf7,nzz-jobs-ch,ready,,Not seen in latest board sweep
 jobs_board_staging.csv,84b4b0b4f03c17a3,nzz-jobs-ch,ready,,Not seen in latest board sweep
 jobs_board_staging.csv,70ab80bfcf530572,nzz-jobs-ch,ready,,Not seen in latest board sweep
 jobs_board_staging.csv,aff9023c7a5e0b3e,nzz-jobs-ch,ready,,Not seen in latest board sweep
@@ -2281,7 +2307,6 @@ jobs_board_staging.csv,f18f759204ce9ab4,jobserve-uk,review,missing_or_invalid_co
 jobs_board_staging.csv,48b6a0a289d7f72e,nzz-jobs-ch,ready,,Not seen in latest board sweep
 jobs_board_staging.csv,817c3b7cda310cf4,jobwinner-ch,ready,,Not seen in latest board sweep
 jobs_board_staging.csv,20f7213f2d94aa9f,jobwinner-ch,ready,,Not seen in latest board sweep
-jobs_board_staging.csv,408f5201f1fd53ea,jobwinner-ch,ready,,Not seen in latest board sweep
 jobs_board_staging.csv,ebaabde5dbad764b,jobwinner-ch,ready,,Not seen in latest board sweep
 jobs_board_staging.csv,ecf3e9d3c1a0ece2,jobwinner-ch,ready,,Not seen in latest board sweep
 jobs_board_staging.csv,33992ed5f08b5906,jobwinner-ch,ready,,Not seen in latest board sweep
@@ -2507,7 +2532,6 @@ jobs_board_staging.csv,3d205aa0c442980b,karriere-at,ready,,Not seen in latest bo
 jobs_board_staging.csv,4b341fd763f4da33,karriere-at,ready,,Not seen in latest board sweep
 jobs_board_staging.csv,5d383b4ea8c872c4,karriere-at,ready,,Not seen in latest board sweep
 jobs_board_staging.csv,233b8e63e6710feb,karriere-at,ready,,Not seen in latest board sweep
-jobs_board_staging.csv,88017045b263dd12,karriere-at,ready,,Not seen in latest board sweep
 jobs_board_staging.csv,e731425c9fb42cd4,arbeitsagentur-de,ready,,Not seen in latest board sweep
 jobs_board_staging.csv,018a48db2e058081,cocuma-cz,ready,,Not seen in latest board sweep
 jobs_board_staging.csv,9e19a8120d383bad,arbeidsplassen-no,review,thin_description,Not seen in latest board sweep
@@ -4180,6 +4204,10 @@ jobs_board_staging.csv,46f6efc0a3ba3275,jobs-cz,ready,,Not seen in latest board 
 jobs_board_staging.csv,e063ddd3a08455d8,jobserve-uk,review,missing_or_invalid_company,Not seen in latest board sweep
 jobs_board_staging.csv,843cb974643f4d56,karriere-at,ready,,Not seen in latest board sweep
 jobs_board_staging.csv,ff47d72cab1fece8,jobs-ch,ready,,Not seen in latest board sweep
+jobs_board_staging.csv,7043f090bb08e1bc,arbeidsplassen-no,review,thin_description,Not seen in latest board sweep
+jobs_board_staging.csv,33b4a7015f1712c6,jobwinner-ch,ready,,Not seen in latest board sweep
+jobs_board_staging.csv,8689298f7941559b,karriere-at,ready,,Not seen in latest board sweep
+jobs_board_staging.csv,fd56d18022d25700,karriere-at,ready,,Not seen in latest board sweep
 jobs_board_staging.csv,54811cab297f4d03,jobserve-uk,review,missing_or_invalid_company,Not seen in latest board sweep
 jobs_board_staging.csv,ef2cb80c5510cc38,jobserve-uk,review,missing_or_invalid_company,Not seen in latest board sweep
 jobs_board_staging.csv,c8789a0dcdc80dcb,jobwinner-ch,ready,,Not seen in latest board sweep
@@ -4201,7 +4229,6 @@ jobs_board_staging.csv,81d4fe7f536656b6,nzz-jobs-ch,ready,,Not seen in latest bo
 jobs_board_staging.csv,dbf79e3c89dccd80,jobwinner-ch,ready,,Not seen in latest board sweep
 jobs_board_staging.csv,a603492cffda813e,karriere-at,ready,,Not seen in latest board sweep
 jobs_board_staging.csv,3dcb9b9d4d0a43ef,cocuma-cz,ready,,Not seen in latest board sweep
-jobs_board_staging.csv,6f4416d729f7c9ab,karriere-at,ready,,Not seen in latest board sweep
 jobs_board_staging.csv,1b20cb75eddb86a5,karriere-at,ready,,Not seen in latest board sweep
 jobs_board_staging.csv,f9e643aea273f594,jobserve-uk,review,missing_or_invalid_company,Not seen in latest board sweep
 jobs_board_staging.csv,87c42fa5c5830ba5,jobwinner-ch,ready,,Not seen in latest board sweep
@@ -4581,6 +4608,8 @@ jobs_board_staging.csv,d34f2953955d5407,jobwinner-ch,ready,,Not seen in latest b
 jobs_board_staging.csv,30f534df2e4ed30c,jobserve-uk,ready,,Not seen in latest board sweep
 jobs_board_staging.csv,1dfe5692bf46f702,academicwork-fi,review,missing_or_invalid_company,Not seen in latest board sweep
 jobs_board_staging.csv,c03dd107cf9281c3,platsbanken-se,ready,,Not seen in latest board sweep
+jobs_board_staging.csv,990fede35be6a6b4,jobs-cz,ready,,Not seen in latest board sweep
+jobs_board_staging.csv,ad27d7cd2ddb7afd,jobs-cz,ready,,Not seen in latest board sweep
 jobs_board_staging.csv,1f8b583df15bab44,nzz-jobs-ch,ready,,Not seen in latest board sweep
 jobs_board_staging.csv,db4eb589b8b17995,karriere-at,ready,,Not seen in latest board sweep
 jobs_board_staging.csv,30bb485f377f7fd5,arbeitsagentur-de,ready,,Not seen in latest board sweep
@@ -4638,7 +4667,6 @@ jobs_board_staging.csv,06815579e01c3457,jobwinner-ch,ready,,Not seen in latest b
 jobs_board_staging.csv,b58200c48eb89679,nzz-jobs-ch,ready,,Not seen in latest board sweep
 jobs_board_staging.csv,e48d2083070f9b6f,jobserve-uk,ready,,Not seen in latest board sweep
 jobs_board_staging.csv,878f4ae56833e416,jobserve-uk,review,missing_or_invalid_company,Not seen in latest board sweep
-jobs_board_staging.csv,eab743382e769ecb,jobs-cz,ready,,Not seen in latest board sweep
 jobs_board_staging.csv,a6972884343a3173,nzz-jobs-ch,ready,,Not seen in latest board sweep
 jobs_board_staging.csv,1f640ab238c5426c,nzz-jobs-ch,ready,,Not seen in latest board sweep
 jobs_board_staging.csv,ad2805def736fae2,jobwinner-ch,ready,,Not seen in latest board sweep
@@ -4754,6 +4782,7 @@ jobs_board_staging.csv,eb5ca44795e6e471,arbeitsagentur-de,ready,,Not seen in lat
 jobs_board_staging.csv,31ba780928190925,nzz-jobs-ch,ready,,Not seen in latest board sweep
 jobs_board_staging.csv,04f32b8744db5d32,jobs-cz,ready,,Not seen in latest board sweep
 jobs_board_staging.csv,4c4c631b85f684a1,nzz-jobs-ch,ready,,Not seen in latest board sweep
+jobs_board_staging.csv,94094adf77234a2e,nzz-jobs-ch,ready,,Not seen in latest board sweep
 jobs_board_staging.csv,bd16a6c3ae82bf8b,nzz-jobs-ch,ready,,Not seen in latest board sweep
 jobs_board_staging.csv,5d170d8ddad5fb2b,nzz-jobs-ch,ready,,Not seen in latest board sweep
 jobs_board_staging.csv,1d5e25365378562c,nzz-jobs-ch,ready,,Not seen in latest board sweep
@@ -4816,7 +4845,6 @@ jobs_board_staging.csv,1915d0ff42af6dbe,karriere-at,ready,,Open
 jobs_board_staging.csv,5b2adfeeb6d57d64,jobs-cz,review,duplicate_vacancy_url,Open
 jobs_board_staging.csv,f3128b7b8f4777fd,arbeitsagentur-de,ready,,Open
 jobs_board_staging.csv,3623261edac99b5e,platsbanken-se,ready,,Open
-jobs_board_staging.csv,eaa90ac4eeca6975,jobwinner-ch,ready,,Pass_language
 jobs_board_staging.csv,20ba0016d3f20ff1,arbeitsagentur-de,ready,,Open
 jobs_board_staging.csv,7184c170ee252194,arbeitsagentur-de,ready,,Pass_language
 jobs_board_staging.csv,cc62ed6ac3cf9d3e,karriere-at,ready,,Pass_language
@@ -4846,8 +4874,8 @@ jobs_board_staging.csv,be42bef226eb285c,arbeitsagentur-de,ready,,Pass_language
 jobs_board_staging.csv,2ca9b97c5eecbbcc,arbeitsagentur-de,ready,,Pass_language
 jobs_board_staging.csv,1af172e0bf8c5a37,arbeitsagentur-de,ready,,Pass_language
 jobs_board_staging.csv,107d3126a7e3d144,arbeitsagentur-de,ready,,Open
-jobs_board_staging.csv,96ce6846b17531c9,jobs-cz,review,missing_or_invalid_company,Open
 jobs_board_staging.csv,4fe29cc79bad8a97,jobs-cz,ready,,Open
+jobs_board_staging.csv,96ce6846b17531c9,jobs-cz,review,missing_or_invalid_company,Open
 jobs_board_staging.csv,6ef774aca1a95831,jobs-cz,review,missing_or_invalid_company,Open
 jobs_board_staging.csv,54bf974803ed948c,jobs-cz,review,missing_or_invalid_company,Open
 jobs_board_staging.csv,9120611f9176087b,jobs-cz,review,missing_or_invalid_company,Open
@@ -4867,12 +4895,12 @@ jobs_board_staging.csv,85607c0339532e43,arbeitsagentur-de,ready,,Open
 jobs_board_staging.csv,ab48925b917005ff,arbeitsagentur-de,ready,,Open
 jobs_board_staging.csv,c9e489b58f28f5d9,arbeitsagentur-de,ready,,Pass_language
 jobs_board_staging.csv,8b74aa8a2228ec37,arbeitsagentur-de,ready,,Open
+jobs_board_staging.csv,aa3e2447e6ba6803,jobs-cz,review,missing_or_invalid_company,Open
 jobs_board_staging.csv,d45a7ac0e1e28811,jobs-cz,review,missing_or_invalid_company,Open
 jobs_board_staging.csv,a0f831bf289ba73f,mpsv-open-data-cz,review,duplicate_vacancy_url,Open
 jobs_board_staging.csv,6c8d74128326991a,mpsv-open-data-cz,review,thin_description;duplicate_vacancy_url,Open
 jobs_board_staging.csv,c9549d5d11b2dc14,ledigajobb-se,ready,,Open
 jobs_board_staging.csv,e4084d02481f61c9,platsbanken-se,ready,,Open
-jobs_board_staging.csv,ecae109302c0deda,platsbanken-se,ready,,Open
 jobs_board_staging.csv,320a91d5277cf0c2,platsbanken-se,ready,,Open
 jobs_board_staging.csv,84ca0a5771c558cd,jobwinner-ch,ready,,Open
 jobs_board_staging.csv,cc1e578d0f1444f3,jobwinner-ch,ready,,Open
@@ -4880,21 +4908,21 @@ jobs_board_staging.csv,f5282c01f58fafdc,jobwinner-ch,ready,,Open
 jobs_board_staging.csv,3bc5db1f59dba1a4,jobwinner-ch,ready,,Pass_language
 jobs_board_staging.csv,1bb86ad9bb91b3ff,jobwinner-ch,ready,,Pass_language
 jobs_board_staging.csv,e2345605ec94c524,willhaben-at,ready,,Open
-jobs_board_staging.csv,d83c656a3afecbf6,willhaben-at,ready,,Open
-jobs_board_staging.csv,2be00681c7caee0b,willhaben-at,ready,,Open
 jobs_board_staging.csv,646152d8a02b43bb,willhaben-at,ready,,Open
 jobs_board_staging.csv,a2e6bdd2985b3b9d,willhaben-at,ready,,Open
 jobs_board_staging.csv,e92372ebf6e0f3c8,willhaben-at,ready,,Open
 jobs_board_staging.csv,ec76b8341ce7e942,karriere-at,ready,,Open
+jobs_board_staging.csv,1a20d3cd9ecdcec3,karriere-at,ready,,Open
 jobs_board_staging.csv,9a882e3bad2b2915,karriere-at,ready,,Open
 jobs_board_staging.csv,8ed786f5b046a632,karriere-at,ready,,Open
 jobs_board_staging.csv,f0bceda8f2e7a1cc,karriere-at,ready,,Open
 jobs_board_staging.csv,884ad22331a68046,karriere-at,ready,,Open
 jobs_board_staging.csv,984192ce71b12b1a,karriere-at,ready,,Open
+jobs_board_staging.csv,29d93c75a6f370ca,karriere-at,ready,,Open
 jobs_board_staging.csv,dd38dda99897912e,karriere-at,ready,,Open
 jobs_board_staging.csv,054fcfe0a25ee309,karriere-at,ready,,Open
+jobs_board_staging.csv,661981dab8bd45bf,karriere-at,ready,,Open
 jobs_board_staging.csv,2a9d8e9859bf90ec,karriere-at,ready,,Open
-jobs_board_staging.csv,cbc2acca9ea8d5c8,karriere-at,ready,,Open
 jobs_board_staging.csv,afee6d3c6fe67340,arbeitsagentur-de,ready,,Open
 jobs_board_staging.csv,37d266a4eecca30d,arbeitsagentur-de,ready,,Pass_language
 jobs_board_staging.csv,a6bb48bc95ff8ba3,arbeitsagentur-de,ready,,Open
@@ -4932,15 +4960,15 @@ jobs_board_staging.csv,c0f7681e844c6158,arbeitsagentur-de,ready,,Open
 jobs_board_staging.csv,027ed7eafc4d06f5,arbeitsagentur-de,ready,,Open
 jobs_board_staging.csv,aa915a99026642f8,arbeitsagentur-de,ready,,Open
 jobs_board_staging.csv,9928d38e145792fa,arbeitsagentur-de,ready,,Open
-jobs_board_staging.csv,5d252e82dc6504b7,jobs-cz,ready,,Open
-jobs_board_staging.csv,30cdd3d47e177e03,jobs-cz,ready,,Open
+jobs_board_staging.csv,da52d53571f73f9d,jobs-cz,ready,,Open
 jobs_board_staging.csv,efe8e6bff0b0c3e4,jobs-cz,review,missing_or_invalid_company,Open
-jobs_board_staging.csv,eccc1df5d9038d83,jobs-cz,ready,,Open
 jobs_board_staging.csv,73c4da67e2e95670,jobs-cz,review,missing_or_invalid_company,Open
+jobs_board_staging.csv,8dcb5583d734d22b,jobs-cz,ready,,Open
 jobs_board_staging.csv,a6593d3a30fdf602,jobs-cz,review,missing_or_invalid_company,Open
-jobs_board_staging.csv,fed39609ca1b6018,jobs-cz,review,missing_or_invalid_company,Open
-jobs_board_staging.csv,29ad4ad5c8017e84,jobs-cz,ready,,Open
+jobs_board_staging.csv,b4bf81132a5c72e0,jobs-cz,ready,,Open
 jobs_board_staging.csv,8563d3563cb0e700,jobs-cz,review,missing_or_invalid_company,Open
+jobs_board_staging.csv,29ad4ad5c8017e84,jobs-cz,ready,,Open
+jobs_board_staging.csv,fed39609ca1b6018,jobs-cz,review,missing_or_invalid_company,Open
 jobs_board_staging.csv,a8a302b5147b2a55,jobs-cz,review,missing_or_invalid_company,Open
 jobs_board_staging.csv,52884d4c0b756be4,mpsv-open-data-cz,review,duplicate_vacancy_url,Open
 jobs_board_staging.csv,e700808f6fb14a0d,mpsv-open-data-cz,review,duplicate_vacancy_url,Open
@@ -4962,16 +4990,16 @@ jobs_board_staging.csv,68f83c5cc076a4ff,jobwinner-ch,ready,,Pass_language
 jobs_board_staging.csv,4fb14f409f2412d0,karriere-at,ready,,Pass_language
 jobs_board_staging.csv,42234e4850bc46b2,karriere-at,ready,,Open
 jobs_board_staging.csv,625d6764ef6889a1,karriere-at,ready,,Pass_language
-jobs_board_staging.csv,4aada10739bc80eb,karriere-at,ready,,Open
 jobs_board_staging.csv,a974a6ddc6495fb8,karriere-at,ready,,Open
-jobs_board_staging.csv,aa1e93155c20cf72,karriere-at,ready,,Pass_language
+jobs_board_staging.csv,4aada10739bc80eb,karriere-at,ready,,Open
 jobs_board_staging.csv,6e5e5c2e5451520d,karriere-at,ready,,Open
+jobs_board_staging.csv,aa1e93155c20cf72,karriere-at,ready,,Pass_language
 jobs_board_staging.csv,bd3764af2db27bda,karriere-at,ready,,Open
 jobs_board_staging.csv,414041ecf4f3143b,karriere-at,ready,,Open
 jobs_board_staging.csv,5acd04753983f8e8,karriere-at,ready,,Pass_language
 jobs_board_staging.csv,dfeb39ac91a8c3ef,karriere-at,ready,,Open
-jobs_board_staging.csv,247f04281e49c173,karriere-at,ready,,Open
 jobs_board_staging.csv,5c6dfa091548c64a,karriere-at,ready,,Pass_language
+jobs_board_staging.csv,247f04281e49c173,karriere-at,ready,,Open
 jobs_board_staging.csv,a8f52b2ae2410352,karriere-at,ready,,Pass_language
 jobs_board_staging.csv,8d8f452cacae2b80,karriere-at,ready,,Open
 jobs_board_staging.csv,bd584516f9c35ccb,karriere-at,ready,,Open
@@ -4997,11 +5025,10 @@ jobs_board_staging.csv,05ffa40b4452a3f5,arbeitsagentur-de,ready,,Open
 jobs_board_staging.csv,0ebf18a43381e860,arbeitsagentur-de,ready,,Open
 jobs_board_staging.csv,926a60f41a404872,arbeitsagentur-de,ready,,Open
 jobs_board_staging.csv,0af0c772c5127311,arbeitsagentur-de,ready,,Open
+jobs_board_staging.csv,5d3243948072cfc2,arbeitsagentur-de,ready,,Open
 jobs_board_staging.csv,0c5e264dde75154a,jobs-cz,review,missing_or_invalid_company,Open
 jobs_board_staging.csv,6223214b9fa6e63d,jobs-cz,review,missing_or_invalid_company,Open
-jobs_board_staging.csv,98ab248d4fc6b3f0,jobs-cz,ready,,Open
-jobs_board_staging.csv,16f6297c6df5127f,jobs-cz,ready,,Open
-jobs_board_staging.csv,4830c39531ec1bb3,jobs-cz,review,missing_or_invalid_company,Open
+jobs_board_staging.csv,db498dd8043c11d0,jobs-cz,review,missing_or_invalid_company,Open
 jobs_board_staging.csv,c42d739fdc79e217,arbeitsagentur-de,ready,,Open
 jobs_board_staging.csv,0b89cb5837ec312b,arbeitsagentur-de,ready,,Open
 jobs_board_staging.csv,6e531c223596f55c,arbeitsagentur-de,ready,,Open
@@ -5035,16 +5062,17 @@ jobs_board_staging.csv,678d477544c3ba8a,jobwinner-ch,ready,,Pass_language
 jobs_board_staging.csv,b409476115f53d3b,jobwinner-ch,ready,,Pass_language
 jobs_board_staging.csv,0527f49046408137,karriere-at,ready,,Open
 jobs_board_staging.csv,1acdf86f9cfeaeac,karriere-at,ready,,Open
+jobs_board_staging.csv,d1368f3a0ce6a8ad,karriere-at,ready,,Pass_language
 jobs_board_staging.csv,206d51c775fe19b0,karriere-at,ready,,Open
 jobs_board_staging.csv,6ef7694a02207d42,karriere-at,ready,,Pass_language
 jobs_board_staging.csv,69405d9d2b4d07bd,karriere-at,ready,,Open
-jobs_board_staging.csv,dd442ce18f10de71,karriere-at,ready,,Pass_language
 jobs_board_staging.csv,1791aab247a556e5,karriere-at,ready,,Open
 jobs_board_staging.csv,b66b5b8302136195,karriere-at,ready,,Open
+jobs_board_staging.csv,68986032f7b053ef,karriere-at,ready,,Open
 jobs_board_staging.csv,f652e2120ee7743a,arbeitsagentur-de,ready,,Open
 jobs_board_staging.csv,f6749ade6e3a1723,arbeitsagentur-de,ready,,Open
-jobs_board_staging.csv,8a8166026300ff6c,arbeitsagentur-de,ready,,Open
 jobs_board_staging.csv,4fb0ad4fa0c0aba8,arbeitsagentur-de,ready,,Open
+jobs_board_staging.csv,8a8166026300ff6c,arbeitsagentur-de,ready,,Open
 jobs_board_staging.csv,4c0699da94295400,arbeitsagentur-de,ready,,Pass_language
 jobs_board_staging.csv,6aa947725bd6f48b,arbeitsagentur-de,ready,,Open
 jobs_board_staging.csv,f4a41025e93d8a0e,arbeitsagentur-de,ready,,Open
@@ -5057,6 +5085,7 @@ jobs_board_staging.csv,8b3f90dcc9b1fb9f,arbeitsagentur-de,ready,,Open
 jobs_board_staging.csv,79eb87d885f27eae,arbeitsagentur-de,ready,,Open
 jobs_board_staging.csv,41115d91efd96030,jobs-cz,ready,,Open
 jobs_board_staging.csv,a860bc9993c8729a,jobs-cz,review,missing_or_invalid_company,Open
+jobs_board_staging.csv,7ab5728928b7d699,jobs-cz,ready,,Open
 jobs_board_staging.csv,207ae2e644e2e6e5,mpsv-open-data-cz,review,duplicate_vacancy_url,Open
 jobs_board_staging.csv,e0a9f20101750f02,mpsv-open-data-cz,review,thin_description;duplicate_vacancy_url,Open
 jobs_board_staging.csv,5dde017ec6641a98,mpsv-open-data-cz,review,thin_description;duplicate_vacancy_url,Open
@@ -5074,27 +5103,27 @@ jobs_board_staging.csv,6e206afd70bfb45b,jobwinner-ch,ready,,Open
 jobs_board_staging.csv,c04caee80f337b10,jobwinner-ch,ready,,Pass_language
 jobs_board_staging.csv,1387b2e92632a04f,willhaben-at,ready,,Open
 jobs_board_staging.csv,fbc0d882ca08dda4,karriere-at,ready,,Pass_language
+jobs_board_staging.csv,3ea0df4bcde78bb0,karriere-at,ready,,Open
 jobs_board_staging.csv,72fd54c3c8d1a486,arbeitsagentur-de,ready,,Pass_language
 jobs_board_staging.csv,6a3336aea6f6a4d3,arbeitsagentur-de,ready,,Pass_language
 jobs_board_staging.csv,44f31e257807d35d,arbeitsagentur-de,ready,,Open
-jobs_board_staging.csv,cfdd93cd9b7b7d54,jobs-cz,ready,,Open
-jobs_board_staging.csv,c95d2db43f4c7fc0,jobs-cz,ready,,Pass_language
 jobs_board_staging.csv,37a5d4bbbe12470e,mpsv-open-data-cz,review,duplicate_vacancy_url,Open
 jobs_board_staging.csv,e30c3f822ff9d30b,karriere-at,ready,,Open
 jobs_board_staging.csv,1229049b8b9990ac,karriere-at,ready,,Open
-jobs_board_staging.csv,81410b7c933fef4b,jobs-cz,ready,,Open
-jobs_board_staging.csv,f52bed36392719e1,jobs-cz,ready,,Open
 jobs_board_staging.csv,99788c0bc89e0cc3,barona-fi,ready,,Pass_language
 jobs_board_staging.csv,0484080f859ca0e9,jobunivers-dk,review,duplicate_vacancy_url,Open
 jobs_board_staging.csv,c4827d48200a8b63,jobunivers-dk,review,duplicate_vacancy_url,Open
 jobs_board_staging.csv,5694135b1583ee5e,jobunivers-dk,review,duplicate_vacancy_url,Open
 jobs_board_staging.csv,4f1726138996d8aa,jobunivers-dk,review,duplicate_vacancy_url,Open
-jobs_board_staging.csv,229c1d11a9306ee9,jobunivers-dk,review,duplicate_vacancy_url,Open
+jobs_board_staging.csv,ecd7206adda7a2a1,jobunivers-dk,review,duplicate_vacancy_url,Open
 jobs_board_staging.csv,c3bf57111f343001,jobunivers-dk,review,duplicate_vacancy_url,Open
 jobs_board_staging.csv,a988f1bffd67553f,jobunivers-dk,review,duplicate_vacancy_url,Open
 jobs_board_staging.csv,0c05c3d6bb261adb,jobunivers-dk,review,duplicate_vacancy_url,Open
 jobs_board_staging.csv,2ac396a21c30f1a6,jobunivers-dk,review,duplicate_vacancy_url,Open
 jobs_board_staging.csv,0634c51b75b811a6,jobunivers-dk,review,duplicate_vacancy_url,Open
+jobs_board_staging.csv,3c70fdfc47693159,jobunivers-dk,review,duplicate_vacancy_url,Open
+jobs_board_staging.csv,01a25d71cc061a65,jobunivers-dk,review,duplicate_vacancy_url,Open
+jobs_board_staging.csv,e2ccc3732db58614,jobunivers-dk,review,duplicate_vacancy_url,Open
 jobs_board_staging.csv,56f84ad303b9fa1c,jobbsafari-no,ready,,Open
 jobs_board_staging.csv,42d9227de847753a,jobbsafari-no,ready,,Open
 jobs_board_staging.csv,e0c57325ebecd119,jobbsafari-no,ready,,Open
@@ -5105,13 +5134,8 @@ jobs_board_staging.csv,1c4002a49e44146b,jobbsafari-no,ready,,Open
 jobs_board_staging.csv,ae4d502d7bfd4cbd,jobbsafari-no,ready,,Open
 jobs_board_staging.csv,fe448e1401f27868,jobbsafari-no,ready,,Open
 jobs_board_staging.csv,54bb8db16cc98ea1,jobbsafari-no,ready,,Open
-jobs_board_staging.csv,b39f368e69a47b4e,arbeidsplassen-no,review,thin_description,Open
-jobs_board_staging.csv,3c1b1f105fc674ba,arbeidsplassen-no,review,thin_description,Open
-jobs_board_staging.csv,1cf8ead7a3acd238,arbeidsplassen-no,review,thin_description,Open
-jobs_board_staging.csv,df76b2188e076f18,arbeidsplassen-no,review,thin_description,Open
-jobs_board_staging.csv,aacabf9dac813d6f,arbeidsplassen-no,review,thin_description,Open
-jobs_board_staging.csv,72e5165f651f74b9,arbeidsplassen-no,review,thin_description,Open
-jobs_board_staging.csv,8ce7345d4866d851,arbeidsplassen-no,review,thin_description,Open
+jobs_board_staging.csv,925206b906ded60f,arbeidsplassen-no,review,thin_description,Open
+jobs_board_staging.csv,5da814f3d760670d,arbeidsplassen-no,review,thin_description,Open
 jobs_board_staging.csv,73f36e7929048346,ledigajobb-se,ready,,Open
 jobs_board_staging.csv,5b5f8e9e96882b5c,ledigajobb-se,ready,,Open
 jobs_board_staging.csv,bbfc01da3e853344,ledigajobb-se,ready,,Open
@@ -5148,6 +5172,7 @@ jobs_board_staging.csv,582d76dac5662017,platsbanken-se,ready,,Open
 jobs_board_staging.csv,18d980274dbdb67c,platsbanken-se,ready,,Open
 jobs_board_staging.csv,bb3b28cd86e8ba5c,platsbanken-se,ready,,Open
 jobs_board_staging.csv,952c7a1c9caf8868,platsbanken-se,ready,,Open
+jobs_board_staging.csv,9df16bdb42f7eab7,platsbanken-se,ready,,Open
 jobs_board_staging.csv,c1d4600826ae2003,platsbanken-se,ready,,Open
 jobs_board_staging.csv,66c7e496999bf637,platsbanken-se,ready,,Open
 jobs_board_staging.csv,7ea62093b4892876,platsbanken-se,ready,,Open
@@ -5160,7 +5185,7 @@ jobs_board_staging.csv,0197e0d4487e9278,platsbanken-se,ready,,Open
 jobs_board_staging.csv,cf8b597fb1a9e6a1,platsbanken-se,ready,,Open
 jobs_board_staging.csv,d0155618b49e65ff,platsbanken-se,ready,,Pass_language
 jobs_board_staging.csv,3fe641ce8cf6957c,platsbanken-se,ready,,Open
-jobs_board_staging.csv,f0a9f4e3ad592f71,platsbanken-se,ready,,Open
+jobs_board_staging.csv,caac75e2a060660a,platsbanken-se,ready,,Open
 jobs_board_staging.csv,bb49f8b86c1ae6bb,platsbanken-se,ready,,Open
 jobs_board_staging.csv,f1c94f253705d405,platsbanken-se,ready,,Open
 jobs_board_staging.csv,12ddef6cad77b07e,platsbanken-se,ready,,Open
@@ -5173,31 +5198,27 @@ jobs_board_staging.csv,7bd4ec21cae63514,platsbanken-se,ready,,Open
 jobs_board_staging.csv,268752492bf3da29,platsbanken-se,ready,,Open
 jobs_board_staging.csv,f12a236b881987b2,platsbanken-se,ready,,Open
 jobs_board_staging.csv,2d8b2ce2f9a7793f,platsbanken-se,ready,,Open
-jobs_board_staging.csv,dbb1043d303a45e8,jobserve-uk,ready,,Open
-jobs_board_staging.csv,33a57a36a81bf1a5,jobserve-uk,review,missing_or_invalid_company,Open
-jobs_board_staging.csv,6d1ff07b0f08e13f,jobserve-uk,review,missing_or_invalid_company,Open
-jobs_board_staging.csv,21988822510f957d,jobserve-uk,review,missing_or_invalid_company,Open
-jobs_board_staging.csv,0d0fb165a62aee70,jobserve-uk,ready,,Open
-jobs_board_staging.csv,8e0326a79679c209,nzz-jobs-ch,ready,,Open
+jobs_board_staging.csv,0ab05ebd203786da,nzz-jobs-ch,ready,,Open
+jobs_board_staging.csv,85134439a3618026,nzz-jobs-ch,ready,,Open
+jobs_board_staging.csv,11005764b2bf2bf7,nzz-jobs-ch,ready,,Pass_language
 jobs_board_staging.csv,33b016e55e7eba08,jobwinner-ch,ready,,Open
 jobs_board_staging.csv,41c31341253197a2,jobwinner-ch,ready,,Open
 jobs_board_staging.csv,55b7b942b42d3a86,jobwinner-ch,ready,,Open
-jobs_board_staging.csv,bd56d3c76e6b72a5,jobwinner-ch,ready,,Open
 jobs_board_staging.csv,ae93c26b8bc0bbd6,jobwinner-ch,ready,,Pass_language
+jobs_board_staging.csv,bd56d3c76e6b72a5,jobwinner-ch,ready,,Open
 jobs_board_staging.csv,d48bfa063ea33088,jobwinner-ch,ready,,Open
 jobs_board_staging.csv,4eba9e8897fcccd8,jobwinner-ch,ready,,Open
 jobs_board_staging.csv,46a5024e94f9b51c,jobwinner-ch,ready,,Open
 jobs_board_staging.csv,b513d26cc8ae336f,jobwinner-ch,ready,,Pass_language
 jobs_board_staging.csv,06cb5d5ddfa24494,jobwinner-ch,ready,,Pass_language
 jobs_board_staging.csv,29c4df30ac35f237,jobwinner-ch,ready,,Open
-jobs_board_staging.csv,4191b3975c11b2e6,jobwinner-ch,ready,,Open
 jobs_board_staging.csv,97e72bb693613818,jobwinner-ch,ready,,Open
 jobs_board_staging.csv,6b393ffa5ba6e234,jobwinner-ch,ready,,Open
 jobs_board_staging.csv,cde7113feade85e4,jobwinner-ch,ready,,Open
 jobs_board_staging.csv,c748fa7ed1265ce9,jobwinner-ch,ready,,Pass_language
 jobs_board_staging.csv,6f250510d9bac619,jobwinner-ch,ready,,Open
-jobs_board_staging.csv,403f72ee7550c5ae,jobwinner-ch,ready,,Pass_language
 jobs_board_staging.csv,3463c8cfb50a72ca,jobwinner-ch,ready,,Pass_language
+jobs_board_staging.csv,894be9616d248ba0,jobwinner-ch,ready,,Open
 jobs_board_staging.csv,21cd5f209944a4f5,jobwinner-ch,ready,,Open
 jobs_board_staging.csv,a9c1c7c0a95590d3,jobwinner-ch,ready,,Open
 jobs_board_staging.csv,ae39e5182f3543fd,jobwinner-ch,ready,,Open
@@ -5224,17 +5245,16 @@ jobs_board_staging.csv,e9e8f02aa800766c,jobwinner-ch,ready,,Open
 jobs_board_staging.csv,1755fce0cfad5fff,jobwinner-ch,ready,,Open
 jobs_board_staging.csv,84e342828759a8dd,jobwinner-ch,ready,,Open
 jobs_board_staging.csv,050d221b0c4376a1,jobwinner-ch,ready,,Open
-jobs_board_staging.csv,0c8856f2c3ea0106,jobwinner-ch,ready,,Open
 jobs_board_staging.csv,ba346634031cd7e5,jobwinner-ch,ready,,Pass_language
-jobs_board_staging.csv,bfba0d4f6791f1a7,jobwinner-ch,ready,,Open
-jobs_board_staging.csv,ff19c4f09e052b01,jobwinner-ch,ready,,Open
+jobs_board_staging.csv,feadc45b7548f33e,jobwinner-ch,ready,,Open
+jobs_board_staging.csv,aa35200ebbc7a955,jobwinner-ch,ready,,Pass_language
 jobs_board_staging.csv,021077811cd0178f,jobwinner-ch,ready,,Open
 jobs_board_staging.csv,3887f3d99052ad86,jobwinner-ch,ready,,Open
 jobs_board_staging.csv,4405877c40a814d7,jobwinner-ch,ready,,Open
 jobs_board_staging.csv,ea353abbd38c97f0,jobwinner-ch,ready,,Open
 jobs_board_staging.csv,d15512f1e5b8489b,jobwinner-ch,ready,,Open
+jobs_board_staging.csv,2f10cab6bafaad90,jobwinner-ch,ready,,Open
 jobs_board_staging.csv,c2b703b72f13d8ec,jobwinner-ch,ready,,Open
-jobs_board_staging.csv,fc0e7f8cf5fb05b6,jobwinner-ch,ready,,Pass_language
 jobs_board_staging.csv,9a4439443d5c87d2,jobwinner-ch,ready,,Open
 jobs_board_staging.csv,1dc727fd0afb61a6,jobwinner-ch,ready,,Open
 jobs_board_staging.csv,59d16cb1a9c05251,jobwinner-ch,ready,,Pass_language
@@ -5246,52 +5266,50 @@ jobs_board_staging.csv,0189eaf5ec4a46ec,jobwinner-ch,ready,,Open
 jobs_board_staging.csv,5d7534aced010194,jobwinner-ch,ready,,Open
 jobs_board_staging.csv,aac604e9b049910e,jobwinner-ch,ready,,Pass_language
 jobs_board_staging.csv,c39918063215b94b,jobwinner-ch,ready,,Open
-jobs_board_staging.csv,4325560c2df67045,jobwinner-ch,ready,,Pass_language
-jobs_board_staging.csv,38cf59447af7be1b,jobwinner-ch,ready,,Open
 jobs_board_staging.csv,59a035697c963207,jobwinner-ch,ready,,Open
+jobs_board_staging.csv,39ffc5ea5595759e,jobwinner-ch,ready,,Pass_language
+jobs_board_staging.csv,270e7dcb044c5fa7,jobwinner-ch,ready,,Open
 jobs_board_staging.csv,b2f2172ae6343fde,jobwinner-ch,ready,,Open
 jobs_board_staging.csv,b17c03f0b9ac37e2,jobwinner-ch,ready,,Open
 jobs_board_staging.csv,d149b9febd66df9e,jobwinner-ch,ready,,Open
-jobs_board_staging.csv,39ffc5ea5595759e,jobwinner-ch,ready,,Pass_language
-jobs_board_staging.csv,aa35200ebbc7a955,jobwinner-ch,ready,,Pass_language
 jobs_board_staging.csv,1670ab90271b4c3e,jobwinner-ch,ready,,Open
-jobs_board_staging.csv,61e46afa3058bd9d,willhaben-at,ready,,Pass_language
 jobs_board_staging.csv,530cd58e39013e31,willhaben-at,ready,,Open
 jobs_board_staging.csv,523a9df4b93acf4a,willhaben-at,ready,,Open
 jobs_board_staging.csv,c9255e89a6a3ce12,willhaben-at,ready,,Open
 jobs_board_staging.csv,e131f03bc9645e15,willhaben-at,ready,,Open
 jobs_board_staging.csv,00b2113b449b07d3,willhaben-at,ready,,Pass_language
 jobs_board_staging.csv,090ed3991eb124dc,karriere-at,ready,,Open
-jobs_board_staging.csv,bfe2564512ba1b05,karriere-at,ready,,Open
-jobs_board_staging.csv,b3ae8c48f96add9f,karriere-at,ready,,Open
 jobs_board_staging.csv,86b284675c7418ec,karriere-at,ready,,Open
+jobs_board_staging.csv,bfe2564512ba1b05,karriere-at,ready,,Open
+jobs_board_staging.csv,4f317d1d2f47d457,karriere-at,ready,,Open
+jobs_board_staging.csv,b3ae8c48f96add9f,karriere-at,ready,,Open
 jobs_board_staging.csv,a3a7d34d01af1907,karriere-at,ready,,Open
 jobs_board_staging.csv,436eeb680eeba8a3,karriere-at,ready,,Open
 jobs_board_staging.csv,d1a743423685b43f,karriere-at,ready,,Pass_language
-jobs_board_staging.csv,4f317d1d2f47d457,karriere-at,ready,,Open
-jobs_board_staging.csv,83e91329300da1ee,karriere-at,ready,,Pass_language
+jobs_board_staging.csv,5982239e5c02dbd6,karriere-at,ready,,Pass_language
 jobs_board_staging.csv,5c5011fd5cad2633,karriere-at,ready,,Open
 jobs_board_staging.csv,f63181e180dbe2f7,karriere-at,ready,,Open
 jobs_board_staging.csv,256bfed3d889aa90,karriere-at,ready,,Open
 jobs_board_staging.csv,aac2d1e60df4faa6,karriere-at,ready,,Open
-jobs_board_staging.csv,d24f5b705d7150a2,karriere-at,ready,,Pass_language
+jobs_board_staging.csv,7f6422eeed56060a,karriere-at,ready,,Open
+jobs_board_staging.csv,3fc3e6d91a015af2,karriere-at,ready,,Open
+jobs_board_staging.csv,8b6805e30fb112bf,karriere-at,ready,,Open
 jobs_board_staging.csv,5b2eb4bae26e3fa4,karriere-at,ready,,Pass_language
 jobs_board_staging.csv,2bef32ce8a01c490,karriere-at,ready,,Open
 jobs_board_staging.csv,94d445894129279d,karriere-at,ready,,Pass_language
 jobs_board_staging.csv,5684b5d37b08db82,karriere-at,ready,,Open
 jobs_board_staging.csv,e0dbf9bb6d55c787,karriere-at,ready,,Open
 jobs_board_staging.csv,329f69f83f14f81d,karriere-at,ready,,Open
-jobs_board_staging.csv,b4d59e157dc43cb2,karriere-at,ready,,Open
-jobs_board_staging.csv,cbd65125d234b518,karriere-at,ready,,Open
 jobs_board_staging.csv,8f394eda334eb473,karriere-at,ready,,Open
 jobs_board_staging.csv,4cba8ee3b2d512bb,karriere-at,ready,,Open
 jobs_board_staging.csv,2f98cef10a5d4736,karriere-at,ready,,Open
+jobs_board_staging.csv,cbd65125d234b518,karriere-at,ready,,Open
 jobs_board_staging.csv,9ab18b4027d6a020,karriere-at,ready,,Open
 jobs_board_staging.csv,c2439dacd1b711cf,karriere-at,ready,,Pass_language
 jobs_board_staging.csv,18bb80aa40c8d507,karriere-at,ready,,Open
 jobs_board_staging.csv,b874130acfa87155,karriere-at,ready,,Open
-jobs_board_staging.csv,c1837d3ba6c64a33,karriere-at,ready,,Pass_language
 jobs_board_staging.csv,23089888e92ff99e,karriere-at,ready,,Open
+jobs_board_staging.csv,88017045b263dd12,karriere-at,ready,,Open
 jobs_board_staging.csv,8cea37676b06d395,arbeitsagentur-de,ready,,Pass_language
 jobs_board_staging.csv,30fdd6a2eaecfc92,arbeitsagentur-de,ready,,Pass_language
 jobs_board_staging.csv,85c9b29063c06ce6,arbeitsagentur-de,ready,,Open
@@ -5305,7 +5323,6 @@ jobs_board_staging.csv,d16b0870e8ca7b7a,arbeitsagentur-de,ready,,Pass_language
 jobs_board_staging.csv,4e192bc2afa5249a,arbeitsagentur-de,ready,,Pass_language
 jobs_board_staging.csv,5688e7d800f55629,arbeitsagentur-de,ready,,Pass_language
 jobs_board_staging.csv,cadc791f967361d5,arbeitsagentur-de,ready,,Open
-jobs_board_staging.csv,08b3979b5091ca0d,arbeitsagentur-de,ready,,Open
 jobs_board_staging.csv,705e39eb6eacfcf9,arbeitsagentur-de,ready,,Open
 jobs_board_staging.csv,ac09b8167a4a873b,arbeitsagentur-de,ready,,Pass_language
 jobs_board_staging.csv,534af3f2bcb1cb09,arbeitsagentur-de,ready,,Open
@@ -5327,9 +5344,7 @@ jobs_board_staging.csv,b7bf57ced055be5a,arbeitsagentur-de,ready,,Open
 jobs_board_staging.csv,62b0579e0065f67c,arbeitsagentur-de,ready,,Open
 jobs_board_staging.csv,3c6fec21b16426cb,cocuma-cz,ready,,Open
 jobs_board_staging.csv,4fd15683f42ebecf,jobs-cz,ready,,Open
-jobs_board_staging.csv,acc47aa39dffb0f2,jobs-cz,ready,,Open
-jobs_board_staging.csv,6d674baff0c84b24,jobs-cz,ready,,Open
-jobs_board_staging.csv,1e25194907006563,jobs-cz,review,missing_or_invalid_company,Open
+jobs_board_staging.csv,2ff6832316d439af,jobs-cz,ready,,Open
 jobs_board_staging.csv,b7c3a1d477536a3c,mpsv-open-data-cz,review,duplicate_vacancy_url,Open
 jobs_board_staging.csv,f5a9a0557d224591,mpsv-open-data-cz,review,thin_description;duplicate_vacancy_url,Open
 jobs_board_staging.csv,580c0d0910a21671,mpsv-open-data-cz,review,duplicate_vacancy_url,Open
@@ -5385,14 +5400,12 @@ jobs_board_staging.csv,da2c490e77d18bde,mpsv-open-data-cz,review,thin_descriptio
 jobs_board_staging.csv,bfb15167855a6c1f,arbeitsagentur-de,ready,,Open
 jobs_board_staging.csv,6f68e08fb3b64491,jobwinner-ch,ready,,Pass_language
 jobs_board_staging.csv,1061900de51da0eb,jobwinner-ch,ready,,Open
-jobs_board_staging.csv,7043f090bb08e1bc,arbeidsplassen-no,review,thin_description,Open
 jobs_board_staging.csv,2b99f0e896d14c2a,ledigajobb-se,ready,,Open
 jobs_board_staging.csv,15813eecebcf6aab,platsbanken-se,ready,,Open
 jobs_board_staging.csv,938848d19f93cb70,platsbanken-se,ready,,Open
 jobs_board_staging.csv,fb30c1bb49c6daac,platsbanken-se,ready,,Open
 jobs_board_staging.csv,732c478de449574c,jobwinner-ch,ready,,Open
 jobs_board_staging.csv,ff613ead9bc77457,jobwinner-ch,ready,,Pass_language
-jobs_board_staging.csv,33b4a7015f1712c6,jobwinner-ch,ready,,Open
 jobs_board_staging.csv,7bdb7d210f748bb9,jobwinner-ch,ready,,Open
 jobs_board_staging.csv,c1610727baf3e502,jobwinner-ch,ready,,Open
 jobs_board_staging.csv,86be0566d0cb26ec,jobwinner-ch,ready,,Open
@@ -5405,14 +5418,13 @@ jobs_board_staging.csv,8f66914fe37f6f2f,jobwinner-ch,ready,,Open
 jobs_board_staging.csv,36eb2d6ea686c754,jobwinner-ch,ready,,Open
 jobs_board_staging.csv,59b7a3c98d896e45,jobwinner-ch,ready,,Pass_language
 jobs_board_staging.csv,6d5c76a0eede0727,jobwinner-ch,ready,,Open
+jobs_board_staging.csv,6f4416d729f7c9ab,karriere-at,ready,,Open
 jobs_board_staging.csv,3867f5a3e03b5d53,karriere-at,ready,,Pass_language
 jobs_board_staging.csv,5791cdc3c941aba7,karriere-at,ready,,Open
-jobs_board_staging.csv,8689298f7941559b,karriere-at,ready,,Open
 jobs_board_staging.csv,e120d8762de83fa7,karriere-at,ready,,Open
-jobs_board_staging.csv,069e4949fcdb3c99,karriere-at,ready,,Pass_language
-jobs_board_staging.csv,fd56d18022d25700,karriere-at,ready,,Pass_language
 jobs_board_staging.csv,f6f20b28d9625274,karriere-at,ready,,Open
 jobs_board_staging.csv,c6e5bce85e5aba8a,karriere-at,ready,,Open
+jobs_board_staging.csv,069e4949fcdb3c99,karriere-at,ready,,Pass_language
 jobs_board_staging.csv,9e134114be50365a,karriere-at,ready,,Open
 jobs_board_staging.csv,e6328bc55bfbe833,karriere-at,ready,,Open
 jobs_board_staging.csv,e43693c97d3c6e34,karriere-at,ready,,Open
@@ -5429,6 +5441,7 @@ jobs_board_staging.csv,f91b1afd83ab5381,mpsv-open-data-cz,review,duplicate_vacan
 jobs_board_staging.csv,1d71c5b1769454b8,mpsv-open-data-cz,review,duplicate_vacancy_url,Open
 jobs_board_staging.csv,9fa0bd35a9e27244,mpsv-open-data-cz,review,thin_description;duplicate_vacancy_url,Open
 jobs_board_staging.csv,9a4f1b0710a1ceb2,platsbanken-se,ready,,Open
+jobs_board_staging.csv,ad1f9d68692ac2af,nzz-jobs-ch,ready,,Open
 jobs_board_staging.csv,0bee0809f751b45b,karriere-at,ready,,Open
 jobs_board_staging.csv,b9c962e011e46642,jobwinner-ch,ready,,Open
 jobs_board_staging.csv,de28420ee188552a,jobwinner-ch,ready,,Open
@@ -5440,8 +5453,6 @@ jobs_board_staging.csv,db48fc4654ee195a,jobwinner-ch,ready,,Pass_language
 jobs_board_staging.csv,983685b1343d663e,jobwinner-ch,ready,,Open
 jobs_board_staging.csv,f52636209b97ae79,jobwinner-ch,ready,,Open
 jobs_board_staging.csv,3c545f168195c208,karriere-at,ready,,Open
-jobs_board_staging.csv,990fede35be6a6b4,jobs-cz,ready,,Open
-jobs_board_staging.csv,ad27d7cd2ddb7afd,jobs-cz,ready,,Open
 jobs_board_staging.csv,9d1de256e158db43,barona-fi,ready,,Open
 jobs_board_staging.csv,fadf27246bba66f7,ledigajobb-se,ready,,Open
 jobs_board_staging.csv,147f1893872733b4,ledigajobb-se,ready,,Open
@@ -5449,6 +5460,7 @@ jobs_board_staging.csv,97167f1ef7975b85,platsbanken-se,ready,,Pass_language
 jobs_board_staging.csv,6313ffca0dd3ffd5,jobwinner-ch,ready,,Pass_language
 jobs_board_staging.csv,6c3121df1625b125,jobwinner-ch,ready,,Pass_language
 jobs_board_staging.csv,1daf951194a9a4fe,karriere-at,ready,,Open
+jobs_board_staging.csv,eab743382e769ecb,jobs-cz,ready,,Open
 jobs_board_staging.csv,0f1bc62ec20189bd,jobwinner-ch,ready,,Pass_language
 jobs_board_staging.csv,99ac61c3319b0f65,jobwinner-ch,ready,,Open
 jobs_board_staging.csv,220ad6fff63370af,jobwinner-ch,ready,,Open
@@ -5460,7 +5472,7 @@ jobs_board_staging.csv,3298ec232372e638,jobwinner-ch,ready,,Open
 jobs_board_staging.csv,ec4da71ae404e7d6,jobwinner-ch,ready,,Pass_language
 jobs_board_staging.csv,ab8414ee2aa9b00e,karriere-at,ready,,Open
 jobs_board_staging.csv,8e8257ac6db322b6,ledigajobb-se,ready,,Open
-jobs_board_staging.csv,94094adf77234a2e,nzz-jobs-ch,ready,,Pass_language
+jobs_board_staging.csv,2923ce23959db8fb,nzz-jobs-ch,ready,,Open
 jobs_board_staging.csv,27d855b3edcf691e,jobwinner-ch,ready,,Pass_language
 jobs_board_staging.csv,974aa89154b97fb9,jobwinner-ch,ready,,Open
 jobs_board_staging.csv,3fc94f2a8aa6efe9,mpsv-open-data-cz,review,thin_description;duplicate_vacancy_url,Open
@@ -5880,7 +5892,6 @@ jobs_company_staging.csv,f1e191062ba13ba1,capco-global,ready,,Open
 jobs_company_staging.csv,e7ea27b0a9a6a4d6,capco-global,ready,,Open
 jobs_company_staging.csv,7db590f6ed756fc3,capco-global,ready,,Open
 jobs_company_staging.csv,3aa5874002b5f650,capco-global,ready,,Open
-jobs_company_staging.csv,457007821e172f93,abb-global,ready,,Open
 jobs_company_staging.csv,2cd4a5a8b358293e,abb-global,ready,,Open
 jobs_company_staging.csv,e0b3dfc5dbf06446,abb-global,ready,,Open
 jobs_company_staging.csv,0eaacb9bb37182bf,abb-global,ready,,Open
@@ -8860,7 +8871,6 @@ jobs_company_staging.csv,8c864cbe7326984d,rwe-global,ready,,Open
 jobs_company_staging.csv,f97fb59bdf443045,abb-global,ready,,Open
 jobs_company_staging.csv,427f244a80916b7b,abb-global,ready,,Open
 jobs_company_staging.csv,ffe3dce35a4b0c99,abb-global,ready,,Open
-jobs_company_staging.csv,5d0b00199dcdfe87,abb-global,ready,,Open
 jobs_company_staging.csv,7e9e5c8162c8c349,abb-global,ready,,Open
 jobs_company_staging.csv,8909bf0ae549b116,abb-global,ready,,Open
 jobs_company_staging.csv,0d023335e24b6604,abb-global,ready,,Open
@@ -8895,7 +8905,6 @@ jobs_company_staging.csv,d3c717efcc42b487,trafigura-global,ready,,Open
 jobs_company_staging.csv,7cb162f413826b9f,dhl-global,ready,,Open
 jobs_company_staging.csv,98326ba3c93ce5f0,dhl-global,ready,,Open
 jobs_company_staging.csv,407a357ec4f6c09d,dhl-global,ready,,Open
-jobs_company_staging.csv,af66ef973037b55c,dhl-global,ready,,Open
 jobs_company_staging.csv,4dbcf9a071a4a226,dhl-global,ready,,Open
 jobs_company_staging.csv,7d5adaa8a18aa343,dhl-global,ready,,Open
 jobs_company_staging.csv,1a9b57314dc0b794,dhl-global,ready,,Open
@@ -10515,7 +10524,6 @@ jobs_company_staging.csv,e8cb661ce36dd7c5,abb-global,ready,,Open
 jobs_company_staging.csv,20305c8c978ab7ae,abb-global,ready,,Open
 jobs_company_staging.csv,fe1d536bf8e096b4,abb-global,ready,,Open
 jobs_company_staging.csv,7f7fc81489437ac8,abb-global,ready,,Open
-jobs_company_staging.csv,8ea6f44a660b024a,abb-global,ready,,Open
 jobs_company_staging.csv,a66c4c24ae2d1b72,abb-global,ready,,Open
 jobs_company_staging.csv,57dd0850bd93430f,abb-global,ready,,Open
 jobs_company_staging.csv,aa5647d7300858c7,abb-global,ready,,Open
@@ -10787,10 +10795,8 @@ jobs_company_staging.csv,193024ca4ab26443,de-shaw-global,ready,,Open
 jobs_company_staging.csv,890170ddef63c7e2,abb-global,ready,,Open
 jobs_company_staging.csv,0c1eb48cb521bbca,abb-global,ready,,Open
 jobs_company_staging.csv,9f83d23bbc7325c1,abb-global,ready,,Open
-jobs_company_staging.csv,1aacc2e79a2add74,abb-global,ready,,Open
 jobs_company_staging.csv,933ce87e679d764f,abb-global,ready,,Open
 jobs_company_staging.csv,db5d1cc3ccf3e1dd,abb-global,ready,,Open
-jobs_company_staging.csv,937603f5c7135ee7,abb-global,ready,,Open
 jobs_company_staging.csv,82da680e4bfe4b3b,abb-global,ready,,Open
 jobs_company_staging.csv,c767dab6453a1d8a,abb-global,ready,,Open
 jobs_company_staging.csv,1455f602ff5e8902,abb-global,ready,,Open
@@ -10954,7 +10960,6 @@ jobs_company_staging.csv,61c260405ebbfad8,bank-of-america-global,ready,,Open
 jobs_company_staging.csv,5cce4d71c51ccff4,bank-of-america-global,ready,,Open
 jobs_company_staging.csv,4c21bb69eecfe2a3,abb-global,ready,,Open
 jobs_company_staging.csv,ab8fb6eb4f3fd1d9,abb-global,ready,,Open
-jobs_company_staging.csv,847429392beb93b0,abb-global,ready,,Open
 jobs_company_staging.csv,7b7bb4d8eca26fce,abb-global,ready,,Open
 jobs_company_staging.csv,bcb702cbfb52c56e,abb-global,ready,,Open
 jobs_company_staging.csv,f268fbc576db88c0,abb-global,ready,,Open
@@ -11035,7 +11040,6 @@ jobs_company_staging.csv,9e70ad074e5a7759,abb-global,ready,,Open
 jobs_company_staging.csv,6dbc100f55e7e66e,abb-global,ready,,Open
 jobs_company_staging.csv,f147dae3de1d99fa,abb-global,ready,,Open
 jobs_company_staging.csv,8876a43e26657407,abb-global,ready,,Open
-jobs_company_staging.csv,7818fd745936ef1d,abb-global,ready,,Open
 jobs_company_staging.csv,2333960da0d7891d,abb-global,ready,,Open
 jobs_company_staging.csv,e0fe837e7ebc1359,abb-global,ready,,Open
 jobs_company_staging.csv,bcb59946c7b9b2e2,abb-global,ready,,Open
@@ -11144,7 +11148,6 @@ jobs_company_staging.csv,350622485fea76e3,dhl-global,ready,,Open
 jobs_company_staging.csv,8d8435c1317778c5,dhl-global,ready,,Open
 jobs_company_staging.csv,3f5e7f69445b485c,gsk-global,ready,,Open
 jobs_company_staging.csv,a638346b587c0e81,gsk-global,ready,,Open
-jobs_company_staging.csv,337a60f645fa6090,volvo-group-global,ready,,Open
 jobs_company_staging.csv,61fcf10a2b7122ac,volvo-group-global,ready,,Open
 jobs_company_staging.csv,8064d84289552570,wipro-global,ready,,Open
 jobs_company_staging.csv,23ce713685e7a746,wipro-global,ready,,Open
@@ -11513,7 +11516,6 @@ jobs_company_staging.csv,b0d05d27cebc221f,wipro-global,ready,,Open
 jobs_company_staging.csv,a3aa51353a69d750,wipro-global,ready,,Open
 jobs_company_staging.csv,b9d13e8e405c902b,wipro-global,ready,,Open
 jobs_company_staging.csv,1202bf3854d59210,wipro-global,ready,,Open
-jobs_company_staging.csv,53a9dcfc496ef668,zurich-insurance-global,ready,,Open
 jobs_company_staging.csv,c6fff5c826f76bcd,zurich-insurance-global,ready,,Open
 jobs_company_staging.csv,6067d392e860ed2b,zurich-insurance-global,ready,,Open
 jobs_company_staging.csv,cf34359125094acd,novartis-global,ready,,Open
@@ -11543,7 +11545,6 @@ jobs_company_staging.csv,7c358dbe9afefedb,rwe-global,ready,,Open
 jobs_company_staging.csv,df51af6c7e08d44a,bp-global,ready,,Open
 jobs_company_staging.csv,598336d737b2177f,wipro-global,ready,,Open
 jobs_company_staging.csv,aea078d7adc70450,wipro-global,ready,,Open
-jobs_company_staging.csv,574790674e8f2c45,zurich-insurance-global,ready,,Open
 jobs_company_staging.csv,1b53bc229e9b7087,zurich-insurance-global,ready,,Open
 jobs_company_staging.csv,03a98c079834ba23,citigroup-global,ready,,Open
 jobs_company_staging.csv,1d7a75ef247c60e9,citigroup-global,ready,,Open
@@ -12087,7 +12088,6 @@ jobs_company_staging.csv,a13cf82d20d2608f,abb-global,ready,,Open
 jobs_company_staging.csv,05a11f7b07d4b185,abb-global,ready,,Open
 jobs_company_staging.csv,a09b8ef32dfcf184,abb-global,ready,,Open
 jobs_company_staging.csv,19095b61322692e5,abb-global,ready,,Open
-jobs_company_staging.csv,286c20bc25eeb89d,abb-global,ready,,Open
 jobs_company_staging.csv,4fbd46200e0f2f45,abb-global,ready,,Open
 jobs_company_staging.csv,25d32ca48ef76677,abb-global,ready,,Open
 jobs_company_staging.csv,9293d84f2c39130d,munich-re-global,ready,,Open
@@ -12206,7 +12206,6 @@ jobs_company_staging.csv,88f99c8ab61c4c41,holcim-global,ready,,Open
 jobs_company_staging.csv,90052155869fb496,ebrd-global,ready,,Open
 jobs_company_staging.csv,533c9c207b4d2165,deutsche-boerse-global,ready,,Open
 jobs_company_staging.csv,e02fe70fddc6d260,capco-global,ready,,Open
-jobs_company_staging.csv,0100a494cf74329b,abb-global,ready,,Open
 jobs_company_staging.csv,d511cedae30b612c,abb-global,ready,,Open
 jobs_company_staging.csv,4d24d20e1af65a8e,abb-global,ready,,Open
 jobs_company_staging.csv,8cf8912b91717bd8,abb-global,ready,,Open
@@ -13038,36 +13037,18 @@ jobs_company_staging.csv,ec683597a7f12d83,abb-global,ready,,Open
 jobs_company_staging.csv,76868f534ade17e0,abb-global,ready,,Open
 jobs_company_staging.csv,ecbc221180935e05,abb-global,ready,,Open
 jobs_company_staging.csv,8a92deebb031b24f,abb-global,ready,,Open
-jobs_company_staging.csv,42a37fb48bb94f16,abb-global,ready,,Open
 jobs_company_staging.csv,c7f9b182691b9b03,abb-global,ready,,Open
 jobs_company_staging.csv,2caa4486915e8cae,abb-global,ready,,Open
-jobs_company_staging.csv,e52d48003fea6e92,abb-global,ready,,Open
-jobs_company_staging.csv,11447fda13bcd086,abb-global,ready,,Open
 jobs_company_staging.csv,ddca0479619884e0,abb-global,ready,,Open
 jobs_company_staging.csv,3c52597e1beb5d65,abb-global,ready,,Open
 jobs_company_staging.csv,8f9ead2727dae0b7,abb-global,ready,,Open
-jobs_company_staging.csv,66036a9e7cfd66a7,abb-global,ready,,Open
 jobs_company_staging.csv,1bdbdb7344be3057,abb-global,ready,,Open
 jobs_company_staging.csv,33cfffd8cdea8487,abb-global,ready,,Open
-jobs_company_staging.csv,0dbf02d90ac82be5,abb-global,ready,,Open
 jobs_company_staging.csv,df23528964f2c428,abb-global,ready,,Open
-jobs_company_staging.csv,d2c05eefca459e3c,abb-global,ready,,Open
-jobs_company_staging.csv,b6f43d0faada8837,abb-global,ready,,Open
-jobs_company_staging.csv,5f3fe947a70f6cf4,abb-global,ready,,Open
-jobs_company_staging.csv,883b90a7ead1a97e,abb-global,ready,,Open
 jobs_company_staging.csv,81cf735f43f9e28d,abb-global,ready,,Open
-jobs_company_staging.csv,4c457529c153fbca,abb-global,ready,,Open
 jobs_company_staging.csv,d98cc63e4b9cb210,abb-global,ready,,Open
-jobs_company_staging.csv,43a6ff3e30be90e9,abb-global,ready,,Open
 jobs_company_staging.csv,fc7b5b2edb01ecdf,abb-global,ready,,Open
-jobs_company_staging.csv,f9bb799cd6615a53,abb-global,ready,,Open
 jobs_company_staging.csv,7f4f3bc328f74c20,abb-global,ready,,Open
-jobs_company_staging.csv,68ab430e807d47cb,abb-global,ready,,Open
-jobs_company_staging.csv,ff2ca8cde675c712,abb-global,ready,,Open
-jobs_company_staging.csv,631293dc588ff3f5,abb-global,ready,,Open
-jobs_company_staging.csv,9805e753e4dd6692,abb-global,ready,,Open
-jobs_company_staging.csv,e6c430e9e3df7137,abb-global,ready,,Open
-jobs_company_staging.csv,2c6db83a1d07bb9f,abb-global,ready,,Open
 jobs_company_staging.csv,c2e74502ebd578c1,munich-re-global,ready,,Open
 jobs_company_staging.csv,7a9e2487406406c3,munich-re-global,ready,,Open
 jobs_company_staging.csv,942f251b5c648dc1,partners-group-global,ready,,Open
@@ -13243,42 +13224,23 @@ jobs_company_staging.csv,ab98722067c2cc4d,rwe-global,ready,,Open
 jobs_company_staging.csv,a221a99263642456,deutsche-boerse-global,ready,,Open
 jobs_company_staging.csv,03a207f92eb40383,abb-global,ready,,Open
 jobs_company_staging.csv,d692505d4edcf572,abb-global,ready,,Open
-jobs_company_staging.csv,9e5eeb998de302cc,abb-global,ready,,Open
-jobs_company_staging.csv,27773e55bc175503,abb-global,ready,,Open
-jobs_company_staging.csv,1e08738ee2bdce62,abb-global,ready,,Open
-jobs_company_staging.csv,f93373dc1d8f49a3,abb-global,ready,,Open
-jobs_company_staging.csv,dce41bcee2d9f3af,abb-global,ready,,Open
 jobs_company_staging.csv,d654e0fecfa7c6cb,abb-global,ready,,Open
 jobs_company_staging.csv,08dfe07554837976,abb-global,ready,,Open
 jobs_company_staging.csv,a323df975c4959df,abb-global,ready,,Open
 jobs_company_staging.csv,270e922274ff9886,abb-global,ready,,Open
-jobs_company_staging.csv,f33af67a43e295ee,abb-global,ready,,Open
-jobs_company_staging.csv,ee785eb8607b5ae0,abb-global,ready,,Open
 jobs_company_staging.csv,376c0ef9fc2551a8,abb-global,ready,,Open
 jobs_company_staging.csv,a6d980ebe1ec36fc,abb-global,ready,,Open
 jobs_company_staging.csv,7dbd9979f72c07f3,abb-global,ready,,Open
-jobs_company_staging.csv,ea9f0f19232fee61,abb-global,ready,,Open
 jobs_company_staging.csv,e407eea354ef722f,abb-global,ready,,Open
-jobs_company_staging.csv,1c4628e522ff033b,abb-global,ready,,Open
-jobs_company_staging.csv,df7c5fb62768ed8c,abb-global,ready,,Open
-jobs_company_staging.csv,8a4c00b921fdd5ed,abb-global,ready,,Open
-jobs_company_staging.csv,2337a97b18a81e2b,abb-global,ready,,Open
-jobs_company_staging.csv,0bda7082bc57f963,abb-global,ready,,Open
-jobs_company_staging.csv,7a99e90425346b78,abb-global,ready,,Open
 jobs_company_staging.csv,a83b0afab71b1076,abb-global,ready,,Open
 jobs_company_staging.csv,9214012704b9aa59,abb-global,ready,,Open
 jobs_company_staging.csv,271c31b64a9f4751,abb-global,ready,,Open
 jobs_company_staging.csv,0cf51ad9ba08d975,abb-global,ready,,Open
 jobs_company_staging.csv,c0388c5b02baf122,abb-global,ready,,Open
 jobs_company_staging.csv,51a8a35d50758ed7,abb-global,ready,,Open
-jobs_company_staging.csv,8cb92fd5c506d1ee,abb-global,ready,,Open
 jobs_company_staging.csv,8959ba32229dbca3,abb-global,ready,,Open
 jobs_company_staging.csv,1b1b25e14fcb6f29,abb-global,ready,,Open
 jobs_company_staging.csv,262abbec12b534eb,abb-global,ready,,Open
-jobs_company_staging.csv,b62b3a4d8b1b3336,abb-global,ready,,Open
-jobs_company_staging.csv,3278c5ebe3da91d0,abb-global,ready,,Open
-jobs_company_staging.csv,76294a93d6a80205,abb-global,ready,,Open
-jobs_company_staging.csv,a338877ecbbbcc66,abb-global,ready,,Open
 jobs_company_staging.csv,180b3a5daeb20e13,munich-re-global,ready,,Open
 jobs_company_staging.csv,d58ebd03bc280aff,munich-re-global,ready,,Open
 jobs_company_staging.csv,fe0ca9fd32ea933b,vanguard-global,ready,,Open
@@ -13483,7 +13445,6 @@ jobs_company_staging.csv,2d29d49c1d0c004b,abb-global,ready,,Open
 jobs_company_staging.csv,d8e09f905d1dafa5,abb-global,ready,,Open
 jobs_company_staging.csv,7d81d5828c5d742a,abb-global,ready,,Open
 jobs_company_staging.csv,085c125598e17381,abb-global,ready,,Open
-jobs_company_staging.csv,03a657334ed73a8a,abb-global,ready,,Open
 jobs_company_staging.csv,762e202b7545da2e,munich-re-global,ready,,Open
 jobs_company_staging.csv,dbb1a1642fdd758c,munich-re-global,ready,,Open
 jobs_company_staging.csv,adcbf8dfe249cd81,munich-re-global,ready,,Open
@@ -13744,11 +13705,8 @@ jobs_company_staging.csv,7b6d6e0ee8c91d29,bank-of-america-global,ready,,Open
 jobs_company_staging.csv,0776d95697e3e909,bank-of-america-global,ready,,Open
 jobs_company_staging.csv,e41f03097a8090e4,bank-of-america-global,ready,,Open
 jobs_company_staging.csv,262ffac3fd69d7be,ebrd-global,ready,,Open
-jobs_company_staging.csv,6684b0e5bc9e56a0,abb-global,ready,,Open
 jobs_company_staging.csv,535f00cf1864ff68,abb-global,ready,,Open
 jobs_company_staging.csv,93ffeecb6edd0b07,abb-global,ready,,Open
-jobs_company_staging.csv,639128c20c67c7c3,abb-global,ready,,Open
-jobs_company_staging.csv,81fd360ab2f887ca,abb-global,ready,,Open
 jobs_company_staging.csv,29be2a14ebdd9148,abb-global,ready,,Open
 jobs_company_staging.csv,59e8a1c48bbd377b,abb-global,ready,,Open
 jobs_company_staging.csv,8144ab3d4c80449d,abb-global,ready,,Open
@@ -13760,7 +13718,6 @@ jobs_company_staging.csv,23de63229e8d1f13,abb-global,ready,,Open
 jobs_company_staging.csv,f9e8f7482484f026,abb-global,ready,,Open
 jobs_company_staging.csv,54bb4906680a0677,abb-global,ready,,Open
 jobs_company_staging.csv,c25a3e2ad3450ac5,abb-global,ready,,Open
-jobs_company_staging.csv,d68b8d97445ad56c,abb-global,ready,,Open
 jobs_company_staging.csv,93a59de971eee742,abb-global,ready,,Open
 jobs_company_staging.csv,7f13af26d88991c7,abb-global,ready,,Open
 jobs_company_staging.csv,86f2b8e661162a6c,abb-global,ready,,Open
@@ -13770,35 +13727,14 @@ jobs_company_staging.csv,210594f47cbf3ac1,abb-global,ready,,Open
 jobs_company_staging.csv,8df237e83e4e590d,abb-global,ready,,Open
 jobs_company_staging.csv,2a728e301febef04,abb-global,ready,,Open
 jobs_company_staging.csv,c51936098c20a267,abb-global,ready,,Open
-jobs_company_staging.csv,dd815861dcd6b66b,abb-global,ready,,Open
-jobs_company_staging.csv,3210edd4ba92983c,abb-global,ready,,Open
-jobs_company_staging.csv,b126e6a2320b5664,abb-global,ready,,Open
-jobs_company_staging.csv,b75ef60c4c0107b3,abb-global,ready,,Open
-jobs_company_staging.csv,cdde1b02649b1246,abb-global,ready,,Open
-jobs_company_staging.csv,7789f29515854df9,abb-global,ready,,Open
-jobs_company_staging.csv,546295ef1d85f891,abb-global,ready,,Open
-jobs_company_staging.csv,7b8809bee7528847,abb-global,ready,,Open
 jobs_company_staging.csv,3342a84be398ae60,abb-global,ready,,Open
 jobs_company_staging.csv,9104a8ce5b8e1211,abb-global,ready,,Open
-jobs_company_staging.csv,6302773cd473ee51,abb-global,ready,,Open
-jobs_company_staging.csv,ab73520977fca4cc,abb-global,ready,,Open
-jobs_company_staging.csv,76c74bb4c26d9a47,abb-global,ready,,Open
-jobs_company_staging.csv,fa0e5d89d2859c53,abb-global,ready,,Open
 jobs_company_staging.csv,9ed2c315b59ef264,abb-global,ready,,Open
-jobs_company_staging.csv,3c8e68df624260f1,abb-global,ready,,Open
 jobs_company_staging.csv,56ebe23b2c7030ff,abb-global,ready,,Open
-jobs_company_staging.csv,9a39e882538d4c76,abb-global,ready,,Open
 jobs_company_staging.csv,0317baaddaf76f5f,abb-global,ready,,Open
 jobs_company_staging.csv,a9a89ac12743406a,abb-global,ready,,Open
 jobs_company_staging.csv,a2c0be7f669628c7,abb-global,ready,,Open
-jobs_company_staging.csv,c72fcfbe277ed036,abb-global,ready,,Open
-jobs_company_staging.csv,e5775d4c930791c2,abb-global,ready,,Open
-jobs_company_staging.csv,409c741554ac945e,abb-global,ready,,Open
 jobs_company_staging.csv,40b7be47e0e3106e,abb-global,ready,,Open
-jobs_company_staging.csv,ce8d5d51149f6a25,abb-global,ready,,Open
-jobs_company_staging.csv,0e9e78713b97ffaf,abb-global,ready,,Open
-jobs_company_staging.csv,e82988c306e95d55,abb-global,ready,,Open
-jobs_company_staging.csv,17bbe6b538245542,abb-global,ready,,Open
 jobs_company_staging.csv,c95fe378a1f70940,abb-global,ready,,Open
 jobs_company_staging.csv,f22df885810d4fe6,abb-global,ready,,Open
 jobs_company_staging.csv,cc22cc4f589df5aa,abb-global,ready,,Open
@@ -13892,90 +13828,23 @@ jobs_company_staging.csv,f839a64b4ff41bfa,bosch-global,ready,,Open
 jobs_company_staging.csv,f776100e81f34860,bosch-global,ready,,Open
 jobs_company_staging.csv,273e3422dea02caf,bosch-global,ready,,Open
 jobs_company_staging.csv,46d344f398757a5e,rbi-global,review,thin_description,Open
-jobs_company_staging.csv,d81fe6efc5ddd7ef,dhl-global,ready,,Open
 jobs_company_staging.csv,732fc1821e54202b,dhl-global,ready,,Open
-jobs_company_staging.csv,879bb7fe82b0d393,dhl-global,ready,,Open
-jobs_company_staging.csv,37d9e7a83770aa1a,dhl-global,ready,,Open
-jobs_company_staging.csv,4b5a3fd817a09927,dhl-global,ready,,Open
-jobs_company_staging.csv,2892f445933fbfd8,dhl-global,ready,,Open
-jobs_company_staging.csv,859eb876426ab419,dhl-global,ready,,Open
-jobs_company_staging.csv,bf48c4c22983826e,dhl-global,ready,,Open
 jobs_company_staging.csv,9c528c59b690a4cc,dhl-global,ready,,Open
-jobs_company_staging.csv,5600a7a20262de4f,dhl-global,ready,,Open
-jobs_company_staging.csv,f906daa81283f9bd,dhl-global,ready,,Open
-jobs_company_staging.csv,fcc62b6fbc8d61b4,dhl-global,ready,,Open
-jobs_company_staging.csv,b4ddb4ca5d22bede,dhl-global,ready,,Open
-jobs_company_staging.csv,c10a8dbb75662f5f,dhl-global,ready,,Open
-jobs_company_staging.csv,b48c3cae306e0db5,dhl-global,ready,,Open
-jobs_company_staging.csv,65e16bd12fd36f63,dhl-global,ready,,Open
-jobs_company_staging.csv,5fa09efb67418fb7,dhl-global,ready,,Open
-jobs_company_staging.csv,5bbe0fe0963b041b,dhl-global,ready,,Open
-jobs_company_staging.csv,08d5784e91219f0c,dhl-global,ready,,Open
-jobs_company_staging.csv,4734c8de052da07a,dhl-global,ready,,Open
-jobs_company_staging.csv,499c4234af140605,dhl-global,ready,,Open
-jobs_company_staging.csv,3bfeb87542f07b09,dhl-global,ready,,Open
-jobs_company_staging.csv,4a9a8da536342968,dhl-global,ready,,Open
-jobs_company_staging.csv,7c43d0c2afca3979,dhl-global,ready,,Open
-jobs_company_staging.csv,08a67228dd511f31,dhl-global,ready,,Open
-jobs_company_staging.csv,c07f336ba0e1682d,dhl-global,ready,,Open
-jobs_company_staging.csv,17a26e39529d959b,dhl-global,ready,,Open
-jobs_company_staging.csv,eba10df55af2ab64,dhl-global,ready,,Open
 jobs_company_staging.csv,88f79221ef087078,dhl-global,ready,,Open
-jobs_company_staging.csv,94a0f417f396651d,dhl-global,ready,,Open
-jobs_company_staging.csv,1442d2dc3e8c2504,dhl-global,ready,,Open
 jobs_company_staging.csv,96c69759437e92f1,dhl-global,ready,,Open
-jobs_company_staging.csv,7a646a6cbdbd18d5,dhl-global,ready,,Open
-jobs_company_staging.csv,6165cd4cd2cc37de,dhl-global,ready,,Open
 jobs_company_staging.csv,1f36f5897132da1b,dhl-global,ready,,Open
 jobs_company_staging.csv,ad36116ad544edd2,dhl-global,ready,,Open
-jobs_company_staging.csv,d0c536625d905049,dhl-global,ready,,Open
-jobs_company_staging.csv,0ffe787ff100dbe1,dhl-global,ready,,Open
-jobs_company_staging.csv,7e6a3307f98e18fc,dhl-global,ready,,Open
-jobs_company_staging.csv,603256bbb28941f2,dhl-global,ready,,Open
-jobs_company_staging.csv,6e2fae4bfaf17f9c,dhl-global,ready,,Open
-jobs_company_staging.csv,57cfe33a98d519d3,dhl-global,ready,,Open
-jobs_company_staging.csv,d16f1fcdccbbd0d1,dhl-global,ready,,Open
-jobs_company_staging.csv,a937c3dd80570350,dhl-global,ready,,Open
-jobs_company_staging.csv,d60e8697d7ae0450,dhl-global,ready,,Open
-jobs_company_staging.csv,5354e02c767ab51e,dhl-global,ready,,Open
-jobs_company_staging.csv,ab4d0915d3818081,dhl-global,ready,,Open
-jobs_company_staging.csv,2d6da240b274a652,dhl-global,ready,,Open
-jobs_company_staging.csv,62c240e40b74bb3e,dhl-global,ready,,Open
-jobs_company_staging.csv,014e4a282428c4ea,dhl-global,ready,,Open
-jobs_company_staging.csv,2dda4d1b8dd28971,dhl-global,ready,,Open
-jobs_company_staging.csv,ff9810749bae9bb8,dhl-global,ready,,Open
-jobs_company_staging.csv,398392b114af3e52,dhl-global,ready,,Open
 jobs_company_staging.csv,8c0b4e666d85f7a6,dhl-global,ready,,Open
-jobs_company_staging.csv,e4b0dd89974f0959,dhl-global,ready,,Open
 jobs_company_staging.csv,29ba71c9e7b4dbcb,dhl-global,ready,,Open
-jobs_company_staging.csv,fcaacdab8a88ff80,dhl-global,ready,,Open
 jobs_company_staging.csv,cff4d8fc751fd96d,dhl-global,ready,,Open
 jobs_company_staging.csv,03ffd881c5ca37fb,dhl-global,ready,,Open
-jobs_company_staging.csv,3e49186d44945a43,dhl-global,ready,,Open
-jobs_company_staging.csv,df5b4bb3e91640bc,dhl-global,ready,,Open
-jobs_company_staging.csv,22c691e75f68b413,dhl-global,ready,,Open
-jobs_company_staging.csv,80b86d561b63848c,dhl-global,ready,,Open
-jobs_company_staging.csv,aa48017021cc9caf,dhl-global,ready,,Open
-jobs_company_staging.csv,fd37383b52d7c542,dhl-global,ready,,Open
-jobs_company_staging.csv,3475e88132bb25ea,dhl-global,ready,,Open
-jobs_company_staging.csv,789965faf09e53b1,dhl-global,ready,,Open
-jobs_company_staging.csv,308b66a8e568749f,dhl-global,ready,,Open
-jobs_company_staging.csv,ff43d130ba8b8fc9,dhl-global,ready,,Open
-jobs_company_staging.csv,94727591dc8456f8,dhl-global,ready,,Open
-jobs_company_staging.csv,c1e8a0a4d168c0e6,dhl-global,ready,,Open
-jobs_company_staging.csv,e54564c5cf4cbca0,dhl-global,ready,,Open
-jobs_company_staging.csv,6d655b437c9fa0a6,dhl-global,ready,,Open
-jobs_company_staging.csv,22239c4dc4494f3b,dhl-global,ready,,Open
 jobs_company_staging.csv,68f9a904033d350e,dhl-global,ready,,Open
-jobs_company_staging.csv,a3c945f501200906,dhl-global,ready,,Open
 jobs_company_staging.csv,97c313467ae53840,dhl-global,ready,,Open
-jobs_company_staging.csv,656acd93cd1e19cf,dhl-global,ready,,Open
 jobs_company_staging.csv,88642b5c74002949,dhl-global,ready,,Open
 jobs_company_staging.csv,d2fc0a561c204a3d,dhl-global,ready,,Open
 jobs_company_staging.csv,2690a6fc7210ceef,dhl-global,ready,,Open
 jobs_company_staging.csv,6da76bb986712502,dhl-global,ready,,Open
 jobs_company_staging.csv,661336cd8f949ada,dhl-global,ready,,Open
-jobs_company_staging.csv,db7c526ffceb1f40,dhl-global,ready,,Open
 jobs_company_staging.csv,a2b524e9fef8cd58,dhl-global,ready,,Open
 jobs_company_staging.csv,b90b38e08a588c7a,dhl-global,ready,,Open
 jobs_company_staging.csv,49b00e3c8075aaa6,dhl-global,ready,,Open
@@ -14057,7 +13926,6 @@ jobs_company_staging.csv,e2a56994e289792e,abb-global,ready,,Open
 jobs_company_staging.csv,4d442e852df63623,abb-global,ready,,Open
 jobs_company_staging.csv,bce3ac5e3af56ea4,abb-global,ready,,Open
 jobs_company_staging.csv,0f6c9b2b2bb1dff7,abb-global,ready,,Open
-jobs_company_staging.csv,fa79a72a68dc5063,abb-global,ready,,Open
 jobs_company_staging.csv,9a61b06d66addf06,abb-global,ready,,Open
 jobs_company_staging.csv,c08cc129c3b67664,abb-global,ready,,Open
 jobs_company_staging.csv,8c71ae987246209b,abb-global,ready,,Open
@@ -14175,25 +14043,11 @@ jobs_company_staging.csv,21639ab08e0cf459,holcim-global,ready,,Open
 jobs_company_staging.csv,faef50bc3ca2fa00,holcim-global,ready,,Open
 jobs_company_staging.csv,818243e2250a3224,holcim-global,ready,,Open
 jobs_company_staging.csv,6bc6e141aefe1e78,deutsche-boerse-global,ready,,Open
-jobs_company_staging.csv,7acf2c28cd043652,abb-global,ready,,Open
-jobs_company_staging.csv,a4e7c2d5f9f72894,abb-global,ready,,Open
-jobs_company_staging.csv,0c93d497c4b20245,abb-global,ready,,Open
-jobs_company_staging.csv,d29fba851cd8fa30,abb-global,ready,,Open
-jobs_company_staging.csv,6812f4a2010c1b65,abb-global,ready,,Open
-jobs_company_staging.csv,efb3128cd486cd96,abb-global,ready,,Open
-jobs_company_staging.csv,9c26a638b09b8b4a,abb-global,ready,,Open
-jobs_company_staging.csv,e51681d37f756106,abb-global,ready,,Open
-jobs_company_staging.csv,feb3cc790e656cac,abb-global,ready,,Open
-jobs_company_staging.csv,2f558e19ee719215,abb-global,ready,,Open
-jobs_company_staging.csv,a2797f53794de4a7,abb-global,ready,,Open
 jobs_company_staging.csv,f7d3e3c391d39187,abb-global,ready,,Open
 jobs_company_staging.csv,c120b1636ba6c7a4,abb-global,ready,,Open
 jobs_company_staging.csv,bbf765c0cc5635e0,abb-global,ready,,Open
-jobs_company_staging.csv,3654274147d4e834,abb-global,ready,,Open
 jobs_company_staging.csv,dafc7092d615b1fd,abb-global,ready,,Open
 jobs_company_staging.csv,26b90b0b5fe08acc,abb-global,ready,,Open
-jobs_company_staging.csv,48f8dc8c4277d7d4,abb-global,ready,,Open
-jobs_company_staging.csv,8187a3fd5647f5f8,abb-global,ready,,Open
 jobs_company_staging.csv,f3ac2dc4d03660bb,abb-global,ready,,Open
 jobs_company_staging.csv,cc879056e7e2b839,abb-global,ready,,Open
 jobs_company_staging.csv,1d8f26543a07b5de,abb-global,ready,,Open
@@ -14214,7 +14068,6 @@ jobs_company_staging.csv,1c00a4bdb164da08,abb-global,ready,,Open
 jobs_company_staging.csv,d4b5ff312f2ca30f,abb-global,ready,,Open
 jobs_company_staging.csv,0d0c586183e10321,abb-global,ready,,Open
 jobs_company_staging.csv,5252bea54492af14,abb-global,ready,,Open
-jobs_company_staging.csv,3c87fac574c91f70,abb-global,ready,,Open
 jobs_company_staging.csv,e1c5e2b9c50c16dc,abb-global,ready,,Open
 jobs_company_staging.csv,8ea8bebb8bb7be2a,abb-global,ready,,Open
 jobs_company_staging.csv,23f48cbb590f6e96,abb-global,ready,,Open
@@ -14247,15 +14100,8 @@ jobs_company_staging.csv,7e9b5f42a54881a0,abb-global,ready,,Open
 jobs_company_staging.csv,38c8b6f5a692762c,abb-global,ready,,Open
 jobs_company_staging.csv,28423593d3c5c9df,abb-global,ready,,Open
 jobs_company_staging.csv,a4ecde2f1888c73d,abb-global,ready,,Open
-jobs_company_staging.csv,7f8d26b6c3173ab6,abb-global,ready,,Open
-jobs_company_staging.csv,31c2d76a2a03662d,abb-global,ready,,Open
 jobs_company_staging.csv,8ea5fab8aeaa8bdb,abb-global,ready,,Open
-jobs_company_staging.csv,020514a400edfc69,abb-global,ready,,Open
-jobs_company_staging.csv,a4216b7b7537006d,abb-global,ready,,Open
-jobs_company_staging.csv,d80e870e3a270692,abb-global,ready,,Open
-jobs_company_staging.csv,53a672b0bcb6d7f0,abb-global,ready,,Open
 jobs_company_staging.csv,e2b2a12218053bc8,abb-global,ready,,Open
-jobs_company_staging.csv,69f41f0087a4b45c,abb-global,ready,,Open
 jobs_company_staging.csv,fca714f019bdf667,abb-global,ready,,Open
 jobs_company_staging.csv,b163e5b5b7627d0e,abb-global,ready,,Open
 jobs_company_staging.csv,df348ef489652033,abb-global,ready,,Open
@@ -14290,7 +14136,6 @@ jobs_company_staging.csv,5f4a9a033bfcc68a,abb-global,ready,,Open
 jobs_company_staging.csv,96472629410d6d6f,abb-global,ready,,Open
 jobs_company_staging.csv,732df4bc6ca755d2,abb-global,ready,,Open
 jobs_company_staging.csv,a102191340bda2b8,abb-global,ready,,Open
-jobs_company_staging.csv,e6432c21e1af71ea,abb-global,ready,,Open
 jobs_company_staging.csv,51becb3ab9723002,abb-global,ready,,Open
 jobs_company_staging.csv,0f2e74550099227b,abb-global,ready,,Open
 jobs_company_staging.csv,99e372c90dd8ccc9,abb-global,ready,,Open
@@ -14306,7 +14151,6 @@ jobs_company_staging.csv,b64224e28fce8475,bosch-global,ready,,Open
 jobs_company_staging.csv,2cf4f35c68c17358,bosch-global,ready,,Open
 jobs_company_staging.csv,5ed0f0eca837fba6,rbi-global,ready,,Open
 jobs_company_staging.csv,47f00d6a24b540fc,rbi-global,ready,,Open
-jobs_company_staging.csv,dbaee8c837e41652,rbi-global,ready,,Open
 jobs_company_staging.csv,72c797bc578e831d,dhl-global,ready,,Open
 jobs_company_staging.csv,bc2dd1a53ea86717,dhl-global,ready,,Open
 jobs_company_staging.csv,69f00a750e4a10b1,dhl-global,ready,,Open
@@ -14446,7 +14290,6 @@ jobs_company_staging.csv,77386a2bc073a408,citigroup-global,ready,,Open
 jobs_company_staging.csv,820d63fb8f3403e7,citigroup-global,ready,,Open
 jobs_company_staging.csv,e1b36b919a89fe7e,citigroup-global,ready,,Open
 jobs_company_staging.csv,9cfb5b368bd27d2f,citigroup-global,ready,,Open
-jobs_company_staging.csv,059ac6ab4fa32c1d,omv-global,ready,,Open
 jobs_company_staging.csv,d8acf3fcd0f821f5,omv-global,ready,,Open
 jobs_company_staging.csv,9c177b7bf714d6e5,omv-global,ready,,Open
 jobs_company_staging.csv,aff34694d25c71c1,swedbank-global,ready,,Open
@@ -14484,365 +14327,13 @@ jobs_company_staging.csv,b1235ee6ff6cf62e,wipro-global,ready,,Open
 jobs_company_staging.csv,24ccd1a5573df404,zurich-insurance-global,ready,,Open
 jobs_company_staging.csv,611f75a76ac42008,zurich-insurance-global,ready,,Open
 jobs_company_staging.csv,7d55cb38f4b2c8d8,zurich-insurance-global,ready,,Open
-jobs_company_staging.csv,5b5c4f84486c7769,legal-general-global,ready,,Open
-jobs_company_staging.csv,cdd7bc9543ae19f7,legal-general-global,ready,,Open
 jobs_company_staging.csv,3d6712ba979422db,citigroup-global,ready,,Open
 jobs_company_staging.csv,35e912046162b657,citigroup-global,ready,,Open
 jobs_company_staging.csv,d3e072d2cb0783be,citigroup-global,ready,,Open
 jobs_company_staging.csv,f657ba18e4f0f6d6,citigroup-global,ready,,Open
 jobs_company_staging.csv,ad4bc94a207763e3,bank-of-america-global,ready,,Open
 jobs_company_staging.csv,587940d172564d22,bank-of-america-global,ready,,Open
-jobs_company_staging.csv,16aae4a6134a3813,zeb-global,ready,,Open
-jobs_company_staging.csv,2f5abc7f5a160fc7,zeb-global,ready,,Open
-jobs_company_staging.csv,c6f693152ea1e8e7,zeb-global,ready,,Open
-jobs_company_staging.csv,a5723b0f1e43f60c,zeb-global,ready,,Open
-jobs_company_staging.csv,5c00718b5a9188df,zeb-global,ready,,Open
-jobs_company_staging.csv,6996d18b0974c568,zeb-global,ready,,Open
-jobs_company_staging.csv,f0d70d5ba5a54f87,zeb-global,ready,,Open
-jobs_company_staging.csv,7d8f1e08f2a383d7,zeb-global,ready,,Open
-jobs_company_staging.csv,82621dc4618ed44d,zeb-global,ready,,Open
-jobs_company_staging.csv,cc34c642a58319a9,zeb-global,ready,,Open
-jobs_company_staging.csv,6611af47c4811301,zeb-global,ready,,Open
-jobs_company_staging.csv,6e03d9f4ed67f15f,zeb-global,ready,,Open
-jobs_company_staging.csv,1fa6d4217c143e4e,zeb-global,ready,,Open
-jobs_company_staging.csv,2967e1143a13a7b6,zeb-global,ready,,Open
-jobs_company_staging.csv,42952cf9240a49d4,zeb-global,ready,,Open
-jobs_company_staging.csv,3ef36c097d58a9cb,zeb-global,ready,,Open
-jobs_company_staging.csv,00c151707b219963,zeb-global,ready,,Open
-jobs_company_staging.csv,0353a2cdeb34562d,zeb-global,ready,,Open
-jobs_company_staging.csv,be48f2d201726a5f,zeb-global,ready,,Open
-jobs_company_staging.csv,46feaafebf47f79b,zeb-global,ready,,Open
-jobs_company_staging.csv,502032e9968b48be,zeb-global,ready,,Open
-jobs_company_staging.csv,f35d433a1e0b26a1,zeb-global,ready,,Open
-jobs_company_staging.csv,11ebada7b6b5ac14,zeb-global,ready,,Open
-jobs_company_staging.csv,ec026b41ecdd8e26,zeb-global,ready,,Open
-jobs_company_staging.csv,66588568cbc445c7,zeb-global,ready,,Open
-jobs_company_staging.csv,6d3c149ed60406f2,zeb-global,ready,,Open
-jobs_company_staging.csv,cf8971495f64db5c,zeb-global,ready,,Open
-jobs_company_staging.csv,08ac09304e75ef06,zeb-global,ready,,Open
-jobs_company_staging.csv,ace89c31081d4edc,zeb-global,ready,,Open
-jobs_company_staging.csv,19a4f4071dd4e367,zeb-global,ready,,Open
-jobs_company_staging.csv,20522777893fe360,zeb-global,ready,,Open
-jobs_company_staging.csv,3448985cb44de046,zeb-global,ready,,Open
-jobs_company_staging.csv,da7dbe204166cc84,zeb-global,ready,,Open
-jobs_company_staging.csv,ce3d9755bd5b9beb,zeb-global,ready,,Open
-jobs_company_staging.csv,c36531805496386d,zeb-global,ready,,Open
-jobs_company_staging.csv,9a098bef4e6f59c5,zeb-global,ready,,Open
-jobs_company_staging.csv,c0c723a1bb72a6a6,zeb-global,ready,,Open
-jobs_company_staging.csv,fa6279a294c022df,zeb-global,ready,,Open
-jobs_company_staging.csv,3e58183dca1e355b,zeb-global,ready,,Open
-jobs_company_staging.csv,ee3274f09bef63ae,zeb-global,ready,,Open
-jobs_company_staging.csv,41c84d8d884b7b0d,zeb-global,ready,,Open
-jobs_company_staging.csv,9db35abcb25a171c,zeb-global,ready,,Open
-jobs_company_staging.csv,af26075b2810b2f4,zeb-global,ready,,Open
-jobs_company_staging.csv,5d7326acf17a437f,zeb-global,ready,,Open
-jobs_company_staging.csv,6022ef079acfeb63,zeb-global,ready,,Open
-jobs_company_staging.csv,f1b53e39de8b5a26,zeb-global,ready,,Open
-jobs_company_staging.csv,346bdbe3576bda98,rwe-global,ready,,Open
-jobs_company_staging.csv,4e6e7815a5e04942,rwe-global,ready,,Open
-jobs_company_staging.csv,3efa472932f16365,rwe-global,ready,,Open
-jobs_company_staging.csv,c0ee157d62003a45,rwe-global,ready,,Open
-jobs_company_staging.csv,c392ca415bfb269b,rwe-global,ready,,Open
-jobs_company_staging.csv,078821bcc93fb6e0,rwe-global,ready,,Open
-jobs_company_staging.csv,3d48285a874a3cc3,rwe-global,ready,,Open
-jobs_company_staging.csv,659b63ec6bb56e71,rwe-global,ready,,Open
-jobs_company_staging.csv,e9e5455434330918,rwe-global,ready,,Open
-jobs_company_staging.csv,6d91a313b112d29e,rwe-global,ready,,Open
-jobs_company_staging.csv,9c034e06032d30a7,rwe-global,ready,,Open
-jobs_company_staging.csv,4665d072da0493be,rwe-global,ready,,Open
-jobs_company_staging.csv,48901496aea7231f,rwe-global,ready,,Open
-jobs_company_staging.csv,218624af49a11e4c,rwe-global,ready,,Open
-jobs_company_staging.csv,78ca495b7f008abf,rwe-global,ready,,Open
-jobs_company_staging.csv,e3f0c7f46d936bf4,holcim-global,ready,,Open
-jobs_company_staging.csv,a2e3bf845cf431d0,holcim-global,ready,,Open
-jobs_company_staging.csv,952edfb29d85bd48,holcim-global,ready,,Open
-jobs_company_staging.csv,a1cf90c332afad78,holcim-global,ready,,Open
-jobs_company_staging.csv,602efabe5fbf63fe,holcim-global,ready,,Open
-jobs_company_staging.csv,650c678b28f14af1,uniqa-global,ready,,Open
-jobs_company_staging.csv,cfb620d2ff0a155d,uniqa-global,ready,,Open
-jobs_company_staging.csv,64fb4aaaaa0dd3b0,uniqa-global,ready,,Open
-jobs_company_staging.csv,26fa93de14b95a17,uniqa-global,ready,,Open
-jobs_company_staging.csv,43326a4837581a2b,uniqa-global,ready,,Open
-jobs_company_staging.csv,131bf86ccd4fcd8e,uniqa-global,ready,,Open
-jobs_company_staging.csv,bb70a480643543fa,uniqa-global,ready,,Open
-jobs_company_staging.csv,34624cd76e491f87,uniqa-global,ready,,Open
-jobs_company_staging.csv,5251f7e377698245,ebrd-global,ready,,Open
-jobs_company_staging.csv,79afe63d96031516,ebrd-global,ready,,Open
-jobs_company_staging.csv,7ba8631bc828c7de,ebrd-global,ready,,Open
-jobs_company_staging.csv,d625b8c87de964ad,ebrd-global,ready,,Open
-jobs_company_staging.csv,de339e461d6c1b55,ebrd-global,ready,,Open
-jobs_company_staging.csv,03ef3257c717e208,deutsche-boerse-global,ready,,Open
-jobs_company_staging.csv,5aa109d2760d65d0,deutsche-boerse-global,ready,,Open
-jobs_company_staging.csv,ee75eb2d43c3932a,deutsche-boerse-global,ready,,Open
-jobs_company_staging.csv,53f1ffb6475bfa9f,deutsche-boerse-global,ready,,Open
-jobs_company_staging.csv,e927da3e8f1d9770,deutsche-boerse-global,ready,,Open
-jobs_company_staging.csv,7a7511f27063e4db,deutsche-boerse-global,ready,,Open
-jobs_company_staging.csv,5cd5821c237a1b76,deutsche-boerse-global,ready,,Open
-jobs_company_staging.csv,6e56defddf101ab9,deutsche-boerse-global,ready,,Open
-jobs_company_staging.csv,623a0f326ba07e03,deutsche-boerse-global,ready,,Open
-jobs_company_staging.csv,c36717f78a542ee8,deutsche-boerse-global,ready,,Open
-jobs_company_staging.csv,2d0d2e9a48474284,deutsche-boerse-global,ready,,Open
-jobs_company_staging.csv,cc747992109a169b,deutsche-boerse-global,ready,,Open
-jobs_company_staging.csv,d375c78736affa73,deutsche-boerse-global,ready,,Open
-jobs_company_staging.csv,c6d0d59eca41457c,deutsche-boerse-global,ready,,Open
-jobs_company_staging.csv,63656895f1d5dd4d,de-shaw-global,ready,,Open
-jobs_company_staging.csv,6be5de8cbb6157d8,de-shaw-global,ready,,Open
-jobs_company_staging.csv,ac84cac2e7f8fc42,de-shaw-global,ready,,Open
-jobs_company_staging.csv,b0cab32eb042323b,de-shaw-global,ready,,Open
-jobs_company_staging.csv,6b49c793d550d47c,de-shaw-global,ready,,Open
-jobs_company_staging.csv,991aa4b951f96837,de-shaw-global,ready,,Open
-jobs_company_staging.csv,d2cb91956631fdf4,de-shaw-global,ready,,Open
-jobs_company_staging.csv,cbf6f452122d8227,de-shaw-global,ready,,Open
-jobs_company_staging.csv,f0c67f5932d9ff03,de-shaw-global,ready,,Open
-jobs_company_staging.csv,ec96c4c2186427c0,de-shaw-global,ready,,Open
-jobs_company_staging.csv,fe7aff5a61d92b22,de-shaw-global,ready,,Open
-jobs_company_staging.csv,4e0599d6519510bf,de-shaw-global,ready,,Open
-jobs_company_staging.csv,e892561687cbca41,de-shaw-global,ready,,Open
-jobs_company_staging.csv,e7f25a3c01ca9073,de-shaw-global,ready,,Open
-jobs_company_staging.csv,a0890cf0136a05d6,de-shaw-global,ready,,Open
-jobs_company_staging.csv,ddc72161e609af7e,de-shaw-global,ready,,Open
-jobs_company_staging.csv,27cbd3855bda62e8,de-shaw-global,ready,,Open
-jobs_company_staging.csv,c453dd54ff994644,de-shaw-global,ready,,Open
-jobs_company_staging.csv,bd70d5cb1a0f0280,de-shaw-global,ready,,Open
-jobs_company_staging.csv,5613f8bb3c769d82,de-shaw-global,ready,,Open
-jobs_company_staging.csv,c755be60bdadcd70,de-shaw-global,ready,,Open
-jobs_company_staging.csv,bfa8854b8825582f,de-shaw-global,ready,,Open
-jobs_company_staging.csv,f23741cb46f88345,de-shaw-global,ready,,Open
-jobs_company_staging.csv,50f9bb4585ae5464,de-shaw-global,ready,,Open
-jobs_company_staging.csv,b1f53d20c0ee7643,de-shaw-global,ready,,Open
-jobs_company_staging.csv,8a036d180a8ad0dd,capco-global,ready,,Open
-jobs_company_staging.csv,2504680d61785442,capco-global,ready,,Open
-jobs_company_staging.csv,2ac8de8ce0adcad1,capco-global,ready,,Open
-jobs_company_staging.csv,8181cf09aa51dfd7,capco-global,ready,,Open
-jobs_company_staging.csv,f24f5143e772df82,capco-global,ready,,Open
-jobs_company_staging.csv,dcaafc55cba040c2,capco-global,ready,,Open
-jobs_company_staging.csv,9a640aa60fce33e6,capco-global,ready,,Open
-jobs_company_staging.csv,bd890abbbc175647,capco-global,ready,,Open
-jobs_company_staging.csv,2499d26f2a9729f0,capco-global,ready,,Open
-jobs_company_staging.csv,70b26bf49cb11727,capco-global,ready,,Open
-jobs_company_staging.csv,644165deff255c77,capco-global,ready,,Open
-jobs_company_staging.csv,2f35fbad97baa458,capco-global,ready,,Open
-jobs_company_staging.csv,e7e6d00c93d3d229,capco-global,ready,,Open
-jobs_company_staging.csv,f2b5f90d5a5f27e3,capco-global,ready,,Open
-jobs_company_staging.csv,6b964e983b011d45,capco-global,ready,,Open
-jobs_company_staging.csv,bcc96cd67c1b0504,capco-global,ready,,Open
-jobs_company_staging.csv,47620ae11aab0ddb,capco-global,ready,,Open
-jobs_company_staging.csv,67b79bbc19385f93,capco-global,ready,,Open
-jobs_company_staging.csv,c5bed285454f3a2d,capco-global,ready,,Open
-jobs_company_staging.csv,6989d388d410d32a,capco-global,ready,,Open
-jobs_company_staging.csv,b18e44b1a812b774,capco-global,ready,,Open
-jobs_company_staging.csv,81c38e795ea63e8e,capco-global,ready,,Open
-jobs_company_staging.csv,b09c90d1a1da3377,capco-global,ready,,Open
-jobs_company_staging.csv,2c71fa342f5176ac,capco-global,ready,,Open
-jobs_company_staging.csv,6be2a25ea0c169d7,capco-global,ready,,Open
-jobs_company_staging.csv,2840061038cfc043,capco-global,ready,,Open
-jobs_company_staging.csv,cd66d642845b33c7,capco-global,ready,,Open
-jobs_company_staging.csv,fd711ce6f6d79fb0,capco-global,ready,,Open
-jobs_company_staging.csv,01f8ba651525f05c,capco-global,ready,,Open
-jobs_company_staging.csv,6160e554165fd9c7,capco-global,ready,,Open
-jobs_company_staging.csv,75b49af8e2b1e84e,capco-global,ready,,Open
-jobs_company_staging.csv,9cbba45c556404cf,capco-global,ready,,Open
-jobs_company_staging.csv,c264b6352116541d,capco-global,ready,,Open
-jobs_company_staging.csv,924c7601f730709d,capco-global,ready,,Open
-jobs_company_staging.csv,6930124f2ecd1f00,capco-global,ready,,Open
-jobs_company_staging.csv,e2803acd33d3b806,capco-global,ready,,Open
-jobs_company_staging.csv,1e4c7a25cd384368,capco-global,ready,,Open
-jobs_company_staging.csv,ab8069849e159246,capco-global,ready,,Open
-jobs_company_staging.csv,577ce7b93e91b8cc,capco-global,ready,,Open
-jobs_company_staging.csv,31626a226a26237c,capco-global,ready,,Open
-jobs_company_staging.csv,15c6c9d27bf24fd5,capco-global,ready,,Open
-jobs_company_staging.csv,c6235e79446b2f08,capco-global,ready,,Open
-jobs_company_staging.csv,e4dfa41d094a7657,capco-global,ready,,Open
-jobs_company_staging.csv,4eed2050e8f68d67,capco-global,ready,,Open
-jobs_company_staging.csv,5064c75b5e33476f,capco-global,ready,,Open
-jobs_company_staging.csv,58ed783203e02ea4,capco-global,ready,,Open
-jobs_company_staging.csv,e0896cc85c97ed2e,capco-global,ready,,Open
-jobs_company_staging.csv,fb806c36d9da85cc,capco-global,ready,,Open
-jobs_company_staging.csv,38a133c1d1231dbb,capco-global,ready,,Open
-jobs_company_staging.csv,5e85797f236b2da9,capco-global,ready,,Open
-jobs_company_staging.csv,d55c334a079d2095,capco-global,ready,,Open
-jobs_company_staging.csv,f19967604a6573cb,capco-global,ready,,Open
-jobs_company_staging.csv,51d64d7f44ac9cf7,capco-global,ready,,Open
-jobs_company_staging.csv,abc793b5ead12b98,capco-global,ready,,Open
-jobs_company_staging.csv,95485d802b69406a,capco-global,ready,,Open
-jobs_company_staging.csv,781b7f8cd5189db3,capco-global,ready,,Open
-jobs_company_staging.csv,30e4e45da1a31b1c,capco-global,ready,,Open
-jobs_company_staging.csv,f1dddc39044bed87,capco-global,ready,,Open
-jobs_company_staging.csv,050a1fbbbbbaa656,capco-global,ready,,Open
-jobs_company_staging.csv,22cdef8a46ddf771,capco-global,ready,,Open
-jobs_company_staging.csv,881ca8b840def37d,capco-global,ready,,Open
-jobs_company_staging.csv,45706dcb7bbc24da,capco-global,ready,,Open
-jobs_company_staging.csv,e8eb45fcbac6a0a5,capco-global,ready,,Open
-jobs_company_staging.csv,074a552cfa713032,capco-global,ready,,Open
-jobs_company_staging.csv,366977a4c5c08ec5,capco-global,ready,,Open
-jobs_company_staging.csv,90436cb713fc9c8c,munich-re-global,ready,,Open
-jobs_company_staging.csv,6ad9775f934879ec,munich-re-global,ready,,Open
-jobs_company_staging.csv,c1a4547ca2a7827e,partners-group-global,ready,,Open
-jobs_company_staging.csv,3075f520c16a03ee,partners-group-global,ready,,Open
-jobs_company_staging.csv,4f5fd5d41b519bf1,partners-group-global,ready,,Open
-jobs_company_staging.csv,0947f32ab53dd26f,partners-group-global,ready,,Open
-jobs_company_staging.csv,ed642288cf34470b,partners-group-global,ready,,Open
-jobs_company_staging.csv,b360d59f9e807e59,partners-group-global,ready,,Open
-jobs_company_staging.csv,160d949e95648109,partners-group-global,ready,,Open
-jobs_company_staging.csv,7742fc34c148b1b0,partners-group-global,ready,,Open
-jobs_company_staging.csv,615d1126eb28ab50,partners-group-global,ready,,Open
-jobs_company_staging.csv,1add9c0dbc873ba1,vanguard-global,ready,,Open
-jobs_company_staging.csv,e60b7469c835ea42,vanguard-global,ready,,Open
-jobs_company_staging.csv,7c6bdda0d7594a09,vanguard-global,ready,,Open
-jobs_company_staging.csv,5cf8052273796ec8,bosch-global,ready,,Open
-jobs_company_staging.csv,9eace8ce620c1624,bosch-global,ready,,Open
-jobs_company_staging.csv,94ec9ebb24f03b47,bosch-global,ready,,Open
-jobs_company_staging.csv,3f6aff56c00e8e45,bosch-global,ready,,Open
-jobs_company_staging.csv,48e1bea133787e69,bosch-global,ready,,Open
-jobs_company_staging.csv,2a049fe0fe758783,bosch-global,ready,,Open
-jobs_company_staging.csv,1461edf7543b14b8,bosch-global,ready,,Open
-jobs_company_staging.csv,85b0b36efe8b9653,bosch-global,ready,,Open
-jobs_company_staging.csv,d2923192613ae404,bosch-global,ready,,Open
-jobs_company_staging.csv,27a8a24c37c4cf28,bosch-global,ready,,Open
-jobs_company_staging.csv,6b2e42b86a5e775b,bosch-global,ready,,Open
-jobs_company_staging.csv,91a0483631ebab40,bosch-global,ready,,Open
-jobs_company_staging.csv,716c99aff67c57b9,bosch-global,ready,,Open
-jobs_company_staging.csv,3906e73ca75495e7,bosch-global,ready,,Open
-jobs_company_staging.csv,563ee375bfcc7a5c,bosch-global,ready,,Open
-jobs_company_staging.csv,788147544e92e359,bosch-global,ready,,Open
-jobs_company_staging.csv,e9c2fc60fe3ffd59,bosch-global,ready,,Open
-jobs_company_staging.csv,3b13d92c3cc7494c,bosch-global,ready,,Open
-jobs_company_staging.csv,7273ba3c8a7f6d88,bosch-global,ready,,Open
-jobs_company_staging.csv,308e988ec9838851,bosch-global,ready,,Open
-jobs_company_staging.csv,7cb321acb0f62cfe,bosch-global,ready,,Open
-jobs_company_staging.csv,f120a54668fbf7f5,bosch-global,ready,,Open
-jobs_company_staging.csv,6cad85d474cb35da,bosch-global,ready,,Open
-jobs_company_staging.csv,43a595e3a4f0b996,bosch-global,ready,,Open
-jobs_company_staging.csv,535dec0009cb61ca,bosch-global,ready,,Open
-jobs_company_staging.csv,779f329f1b3565d8,bosch-global,ready,,Open
-jobs_company_staging.csv,258001395f72e091,bosch-global,ready,,Open
-jobs_company_staging.csv,cb5af718b15faa37,bosch-global,ready,,Open
-jobs_company_staging.csv,2923ec487bfda25c,bosch-global,ready,,Open
-jobs_company_staging.csv,dce108148c3984f1,bosch-global,ready,,Open
-jobs_company_staging.csv,b8508a6196e32720,bosch-global,ready,,Open
-jobs_company_staging.csv,e2707e8d5693aadf,bosch-global,ready,,Open
-jobs_company_staging.csv,88a5fcfccc3f6a90,bosch-global,ready,,Open
-jobs_company_staging.csv,0619861bc45b9078,bosch-global,ready,,Open
-jobs_company_staging.csv,5a8a6030a9569d02,bosch-global,ready,,Open
-jobs_company_staging.csv,a37fdc2837d29f07,bosch-global,ready,,Open
-jobs_company_staging.csv,7b64329f840e470f,bosch-global,ready,,Open
-jobs_company_staging.csv,94126794b9043241,bosch-global,ready,,Open
-jobs_company_staging.csv,243310f42d3f1e13,bosch-global,ready,,Open
-jobs_company_staging.csv,9912eb9ef111269f,bosch-global,ready,,Open
-jobs_company_staging.csv,2367439198a5da89,bosch-global,ready,,Open
-jobs_company_staging.csv,28be415f14440216,bosch-global,ready,,Open
-jobs_company_staging.csv,0b1af8a6377c6b3e,bosch-global,ready,,Open
-jobs_company_staging.csv,5b15edae97044d8b,bosch-global,ready,,Open
-jobs_company_staging.csv,a4f572c5ec8c5a43,bosch-global,ready,,Open
-jobs_company_staging.csv,014ba0f96548fe6e,bosch-global,ready,,Open
-jobs_company_staging.csv,381e330301351165,bosch-global,ready,,Open
-jobs_company_staging.csv,7b46c36c23292431,bosch-global,ready,,Open
-jobs_company_staging.csv,b6efaa26455b5747,bosch-global,ready,,Open
-jobs_company_staging.csv,9cc4334a85e77795,bosch-global,ready,,Open
-jobs_company_staging.csv,a4c9c1cd11eaec2c,bosch-global,ready,,Open
-jobs_company_staging.csv,52ca350233d42110,bosch-global,ready,,Open
-jobs_company_staging.csv,662cc7272a2d1818,bosch-global,ready,,Open
-jobs_company_staging.csv,a6f59e6cea1226dd,bosch-global,ready,,Open
-jobs_company_staging.csv,d9d6d4d0403ddb76,bosch-global,ready,,Open
-jobs_company_staging.csv,472d5e96814777f5,bosch-global,ready,,Open
-jobs_company_staging.csv,5b682b86eb1be159,bosch-global,ready,,Open
-jobs_company_staging.csv,a32bd1f2c090574c,bosch-global,ready,,Open
-jobs_company_staging.csv,4c9546b3c753fc25,bosch-global,ready,,Open
-jobs_company_staging.csv,683075a99dd4ec5a,bosch-global,ready,,Open
-jobs_company_staging.csv,331c712bccd89f99,bosch-global,ready,,Open
-jobs_company_staging.csv,9def7b910f5fcab8,bosch-global,ready,,Open
-jobs_company_staging.csv,0572884101ba876a,bosch-global,ready,,Open
-jobs_company_staging.csv,83329b48889e58f3,bosch-global,ready,,Open
-jobs_company_staging.csv,d4562aad28d05ad0,bosch-global,ready,,Open
-jobs_company_staging.csv,036945947e37f4e9,bosch-global,ready,,Open
-jobs_company_staging.csv,b3f54f7c46c88bb0,bosch-global,ready,,Open
-jobs_company_staging.csv,703b95312ba130bd,bosch-global,ready,,Open
-jobs_company_staging.csv,0ac39154ad5003f8,bosch-global,ready,,Open
-jobs_company_staging.csv,91944b81f39100cb,bosch-global,ready,,Open
-jobs_company_staging.csv,23c78aeade2544ae,bosch-global,ready,,Open
-jobs_company_staging.csv,a19576acef991b0d,bosch-global,ready,,Open
-jobs_company_staging.csv,c7f5f4fe5e2c7ef7,bosch-global,ready,,Open
-jobs_company_staging.csv,ab410c012503efb1,bosch-global,ready,,Open
-jobs_company_staging.csv,6eb6659631a9a449,bosch-global,ready,,Open
-jobs_company_staging.csv,1ef08be01332ceab,bosch-global,ready,,Open
-jobs_company_staging.csv,d045f505f51eeb43,bosch-global,ready,,Open
-jobs_company_staging.csv,d9c963cbb0c19968,bosch-global,ready,,Open
-jobs_company_staging.csv,45845d34ff96b28e,bosch-global,ready,,Open
-jobs_company_staging.csv,e11d147ae340221f,bosch-global,ready,,Open
-jobs_company_staging.csv,15f511d6f80117f0,bosch-global,ready,,Open
-jobs_company_staging.csv,3a75de7338350c38,bosch-global,ready,,Open
-jobs_company_staging.csv,dd9db7d59ef46d62,bosch-global,ready,,Open
-jobs_company_staging.csv,e2b81dbccd59c858,bosch-global,ready,,Open
-jobs_company_staging.csv,af32eed5042bfe98,bosch-global,ready,,Open
-jobs_company_staging.csv,d85621eb88a5a73e,bosch-global,ready,,Open
-jobs_company_staging.csv,79baeb775ccd2a90,bosch-global,ready,,Open
-jobs_company_staging.csv,740caf2360c83f80,bosch-global,ready,,Open
-jobs_company_staging.csv,3bd3751ab9b84988,bosch-global,ready,,Open
-jobs_company_staging.csv,54dbe28f8b9d363f,bosch-global,ready,,Open
-jobs_company_staging.csv,780ef6ee3ada8700,bosch-global,ready,,Open
-jobs_company_staging.csv,1073fee5cdf72073,bosch-global,ready,,Open
-jobs_company_staging.csv,faaba3abf8aa296c,bosch-global,ready,,Open
-jobs_company_staging.csv,1b212734dc09fc83,bosch-global,ready,,Open
-jobs_company_staging.csv,d82c1097f96a16a9,bosch-global,ready,,Open
-jobs_company_staging.csv,cf7083d476b6d981,bosch-global,ready,,Open
-jobs_company_staging.csv,909397d974440ad0,bosch-global,ready,,Open
-jobs_company_staging.csv,72958f24a7a79507,bosch-global,ready,,Open
-jobs_company_staging.csv,e6de82464b32a699,bosch-global,ready,,Open
-jobs_company_staging.csv,1d69981df2ce6e9e,bosch-global,ready,,Open
-jobs_company_staging.csv,1eefec3f74d1bfc1,bosch-global,ready,,Open
-jobs_company_staging.csv,35784caaa44e73b2,bosch-global,ready,,Open
-jobs_company_staging.csv,85e780967bd2aa36,bosch-global,ready,,Open
-jobs_company_staging.csv,2e810f79d56bbefb,bosch-global,ready,,Open
-jobs_company_staging.csv,f8b5cca12581f967,bosch-global,ready,,Open
-jobs_company_staging.csv,0b462f771c2a46bb,bosch-global,ready,,Open
-jobs_company_staging.csv,e3b2a04ee95dfabc,bosch-global,ready,,Open
-jobs_company_staging.csv,6d67d41befa31268,bosch-global,ready,,Open
-jobs_company_staging.csv,1acfc48ad587a239,bosch-global,ready,,Open
-jobs_company_staging.csv,f6846a7da65ce486,bosch-global,ready,,Open
-jobs_company_staging.csv,cc191f1cc01dbc84,bosch-global,ready,,Open
-jobs_company_staging.csv,b159f87b86f33549,bosch-global,ready,,Open
-jobs_company_staging.csv,1b480c754309c5f0,bosch-global,ready,,Open
-jobs_company_staging.csv,699a51667ea282ca,bosch-global,ready,,Open
-jobs_company_staging.csv,7bdd79a97ac8df96,bosch-global,ready,,Open
-jobs_company_staging.csv,8211330414f4aa33,bosch-global,ready,,Open
-jobs_company_staging.csv,b89e71164bfe7451,bosch-global,ready,,Open
-jobs_company_staging.csv,a2efa4fd1ccc56ff,bosch-global,ready,,Open
-jobs_company_staging.csv,2ec6ccd8cbea9566,bosch-global,ready,,Open
-jobs_company_staging.csv,0a69fbe15204274b,bosch-global,ready,,Open
-jobs_company_staging.csv,cb11ed86c32b8c78,bosch-global,ready,,Open
-jobs_company_staging.csv,754c3abb565ae227,bosch-global,ready,,Open
-jobs_company_staging.csv,19c67e0f07a69d99,bosch-global,ready,,Open
-jobs_company_staging.csv,e44c6a80f14dda30,bosch-global,ready,,Open
-jobs_company_staging.csv,f3a1a9ead43c5621,bosch-global,ready,,Open
-jobs_company_staging.csv,598436174020335a,bosch-global,ready,,Open
-jobs_company_staging.csv,a3468fc859312bbb,bosch-global,ready,,Open
-jobs_company_staging.csv,89e14f361d65b40a,bosch-global,ready,,Open
-jobs_company_staging.csv,ebbeebad4477653d,bosch-global,ready,,Open
-jobs_company_staging.csv,dbf8a0ef00145ffc,bosch-global,ready,,Open
-jobs_company_staging.csv,788ae1dd2a749e4f,bosch-global,ready,,Open
-jobs_company_staging.csv,c9bb7608cc221997,bosch-global,ready,,Open
-jobs_company_staging.csv,31033092ab83cad5,bosch-global,ready,,Open
-jobs_company_staging.csv,80c1fc9886b7bece,bosch-global,ready,,Open
-jobs_company_staging.csv,c64b416cbaa1f94c,bosch-global,ready,,Open
-jobs_company_staging.csv,77a138fb8c5cb4d8,bosch-global,ready,,Open
-jobs_company_staging.csv,1c1187a39dfe2f2e,bosch-global,ready,,Open
-jobs_company_staging.csv,0bb6c3634955050c,bosch-global,ready,,Open
-jobs_company_staging.csv,c8f86c5d06dfdcb7,bosch-global,ready,,Open
 jobs_company_staging.csv,808e63a60bcf9a62,bosch-global,ready,,Open
-jobs_company_staging.csv,58236d320fd20376,rbi-global,ready,,Open
-jobs_company_staging.csv,6e41b86fc6c1f7e6,rbi-global,ready,,Open
-jobs_company_staging.csv,4d47b71858bc56b7,rbi-global,ready,,Open
-jobs_company_staging.csv,56bdf489e494ad6a,rbi-global,ready,,Open
-jobs_company_staging.csv,c9edcc0c35c40132,rbi-global,ready,,Open
-jobs_company_staging.csv,4fad504d29fabe72,rbi-global,ready,,Open
-jobs_company_staging.csv,11a8131bc4f400a9,rbi-global,ready,,Open
-jobs_company_staging.csv,da69428a06d06235,rbi-global,ready,,Open
-jobs_company_staging.csv,8c64bf3e9049d2d7,rbi-global,ready,,Open
-jobs_company_staging.csv,029691c996609005,rbi-global,ready,,Open
-jobs_company_staging.csv,4656e211ac647cc2,rbi-global,ready,,Open
-jobs_company_staging.csv,dcfbdfdd03742bcf,rbi-global,ready,,Open
-jobs_company_staging.csv,642d9427729af234,rbi-global,ready,,Open
-jobs_company_staging.csv,60938d8d5825d725,rbi-global,ready,,Open
 jobs_company_staging.csv,204ae7e6a4251246,rbi-global,ready,,Open
 jobs_company_staging.csv,d0c947f00e82f964,dhl-global,ready,,Open
 jobs_company_staging.csv,8aff231003d3657b,dhl-global,ready,,Open
@@ -14963,122 +14454,7 @@ jobs_company_staging.csv,9cf614e40268928f,dhl-global,ready,,Open
 jobs_company_staging.csv,25b71bcaf9af7604,dhl-global,ready,,Open
 jobs_company_staging.csv,30e9782e6b5191ea,dhl-global,ready,,Open
 jobs_company_staging.csv,9ddbf8d058fd0295,dhl-global,ready,,Open
-jobs_company_staging.csv,b903f78fef1ad25c,unicredit-global,ready,,Open
-jobs_company_staging.csv,f7ad46444f689c53,unicredit-global,ready,,Open
-jobs_company_staging.csv,1b60992fd84e03fe,unicredit-global,ready,,Open
-jobs_company_staging.csv,aa656e9f7ac186bc,unicredit-global,ready,,Open
-jobs_company_staging.csv,f80b6f426dddf172,vontobel-global,ready,,Open
-jobs_company_staging.csv,27915a9b90aecc72,vontobel-global,ready,,Open
-jobs_company_staging.csv,a26efb5b24735da8,vontobel-global,ready,,Open
-jobs_company_staging.csv,8b852bb108b7dc77,vontobel-global,ready,,Open
-jobs_company_staging.csv,ed5335aa30fad741,vontobel-global,ready,,Open
-jobs_company_staging.csv,a1c9d1f460eeecd0,vontobel-global,ready,,Open
-jobs_company_staging.csv,ae84bb6d94583bf3,vontobel-global,ready,,Open
-jobs_company_staging.csv,520571650ce95a79,vontobel-global,ready,,Open
-jobs_company_staging.csv,641a32aaf3e127b8,vontobel-global,ready,,Open
-jobs_company_staging.csv,c88bdaf34bb81622,vontobel-global,ready,,Open
-jobs_company_staging.csv,f311a77dd36f54a3,vontobel-global,ready,,Open
-jobs_company_staging.csv,4530ebbbff5a4f24,vontobel-global,ready,,Open
-jobs_company_staging.csv,c52234f4bb0e7b96,vontobel-global,ready,,Open
-jobs_company_staging.csv,2afc176233a81f57,vontobel-global,ready,,Open
-jobs_company_staging.csv,41481dcd7c899483,vontobel-global,ready,,Open
-jobs_company_staging.csv,15e1b3dc39fb078d,vontobel-global,ready,,Open
-jobs_company_staging.csv,31aefd6d031f90c9,vontobel-global,ready,,Open
-jobs_company_staging.csv,65b9e7606a74ad80,vontobel-global,ready,,Open
-jobs_company_staging.csv,ca98ca97dce80532,vontobel-global,ready,,Open
-jobs_company_staging.csv,f6e39627b5e8e588,vontobel-global,ready,,Open
-jobs_company_staging.csv,9858b9e3c1014488,vontobel-global,ready,,Open
-jobs_company_staging.csv,9625d116e1ea6dcb,vontobel-global,ready,,Open
-jobs_company_staging.csv,28d6fef4e14ce606,vontobel-global,ready,,Open
-jobs_company_staging.csv,8fa4686fc8fede37,vontobel-global,ready,,Open
-jobs_company_staging.csv,4b5b6cb365a2cbc0,vontobel-global,ready,,Open
-jobs_company_staging.csv,8c1af2031a3b3fb3,vontobel-global,ready,,Open
-jobs_company_staging.csv,bbb1af708cd74104,vontobel-global,ready,,Open
-jobs_company_staging.csv,e01567b107c7a5d0,alixpartners-global,ready,,Open
-jobs_company_staging.csv,a3dfc83071e5e174,alixpartners-global,ready,,Open
-jobs_company_staging.csv,edac46a520a9ebd5,alixpartners-global,ready,,Open
-jobs_company_staging.csv,891e3523304da464,alixpartners-global,ready,,Open
-jobs_company_staging.csv,c0c0e75faa1e5117,alixpartners-global,ready,,Open
-jobs_company_staging.csv,abe65a282c96c031,alixpartners-global,ready,,Open
-jobs_company_staging.csv,1cd6e1de283a473b,alixpartners-global,ready,,Open
-jobs_company_staging.csv,f2c61286cbb1916d,alixpartners-global,ready,,Open
-jobs_company_staging.csv,28ee1e7cc6005499,alixpartners-global,ready,,Open
-jobs_company_staging.csv,f9304a88adea3f40,alixpartners-global,ready,,Open
-jobs_company_staging.csv,009e6e34d2a8165a,alixpartners-global,ready,,Open
-jobs_company_staging.csv,246ee017b877aafb,alixpartners-global,ready,,Open
-jobs_company_staging.csv,9cb88da23ff41ff8,alixpartners-global,ready,,Open
-jobs_company_staging.csv,73ff9d751a856233,alixpartners-global,ready,,Open
-jobs_company_staging.csv,7cb8e1cfd4df1b7d,alixpartners-global,ready,,Open
-jobs_company_staging.csv,80333acff53d3766,alixpartners-global,ready,,Open
-jobs_company_staging.csv,5c0159c7f0eb34b3,alixpartners-global,ready,,Open
-jobs_company_staging.csv,e9149455f3718fc2,alixpartners-global,ready,,Open
-jobs_company_staging.csv,49b2024378664a1e,alixpartners-global,ready,,Open
-jobs_company_staging.csv,422740c8d85d8dc9,alixpartners-global,ready,,Open
-jobs_company_staging.csv,ccb97d79bd90fb47,alixpartners-global,ready,,Open
-jobs_company_staging.csv,c09ede90563665f4,alixpartners-global,ready,,Open
-jobs_company_staging.csv,e1528d8f10f27945,alixpartners-global,ready,,Open
-jobs_company_staging.csv,5244f9f414e81cf9,alixpartners-global,ready,,Open
-jobs_company_staging.csv,2635176094915ae3,alixpartners-global,ready,,Open
-jobs_company_staging.csv,14924ea284847faa,alixpartners-global,ready,,Open
-jobs_company_staging.csv,320de580f4c2a2d1,alixpartners-global,ready,,Open
-jobs_company_staging.csv,c1b048cdcce3e563,alixpartners-global,ready,,Open
-jobs_company_staging.csv,d02a3dc7717e0192,mutares-global,ready,,Open
-jobs_company_staging.csv,05158d0366b830ae,mutares-global,ready,,Open
-jobs_company_staging.csv,dc224bfa69d8a99d,mutares-global,ready,,Open
-jobs_company_staging.csv,0364a2ebb4a78e15,mutares-global,ready,,Open
-jobs_company_staging.csv,39a0ae7f701f98cb,mutares-global,ready,,Open
-jobs_company_staging.csv,9f68f0b8faebcd52,mutares-global,ready,,Open
-jobs_company_staging.csv,91992c792f0d332d,mutares-global,ready,,Open
-jobs_company_staging.csv,a196f64e2d845ed1,mutares-global,ready,,Open
-jobs_company_staging.csv,47683c81f87dea4c,mutares-global,ready,,Open
-jobs_company_staging.csv,2b115b6e99cb7f70,mutares-global,ready,,Open
-jobs_company_staging.csv,c8a9d818f35537f8,mutares-global,ready,,Open
-jobs_company_staging.csv,ad287f48944b9fb5,mutares-global,ready,,Open
-jobs_company_staging.csv,09421c20cf174023,mutares-global,ready,,Open
-jobs_company_staging.csv,9be7c4097882324b,mutares-global,ready,,Open
-jobs_company_staging.csv,f410211b55fd5509,mutares-global,ready,,Open
-jobs_company_staging.csv,5e2e4b0a86c02797,mutares-global,ready,,Open
-jobs_company_staging.csv,5cfce9258ce44017,mutares-global,ready,,Open
-jobs_company_staging.csv,c596b43f71b3f93a,mutares-global,ready,,Open
-jobs_company_staging.csv,82954437c7fba9ca,mutares-global,ready,,Open
-jobs_company_staging.csv,60529bbfa7fd7267,mutares-global,ready,,Open
-jobs_company_staging.csv,b1756c1d01357887,mutares-global,ready,,Open
-jobs_company_staging.csv,522be61efae97aec,mutares-global,ready,,Open
-jobs_company_staging.csv,85334d86dd592484,mutares-global,ready,,Open
-jobs_company_staging.csv,de11df6a5c7f4991,mutares-global,ready,,Open
-jobs_company_staging.csv,5a519f8e0f117586,mutares-global,ready,,Open
-jobs_company_staging.csv,a9558fa3070492a8,vattenfall-global,ready,,Open
-jobs_company_staging.csv,a3ec50c6f107028d,vattenfall-global,ready,,Open
-jobs_company_staging.csv,cbd99b05cec3f20f,vattenfall-global,ready,,Open
-jobs_company_staging.csv,66c119ec58fdab87,vattenfall-global,ready,,Open
-jobs_company_staging.csv,d37e75700f9c18f3,vattenfall-global,ready,,Open
-jobs_company_staging.csv,ecc24119976e8df2,vattenfall-global,ready,,Open
-jobs_company_staging.csv,2807bb1e4a221958,vattenfall-global,ready,,Open
-jobs_company_staging.csv,238cb979592b6479,vattenfall-global,ready,,Open
-jobs_company_staging.csv,410a7addfe2d1235,vattenfall-global,ready,,Open
-jobs_company_staging.csv,ff599143d87404e0,vitol-global,ready,,Open
-jobs_company_staging.csv,1e4a4a3f724ef70b,vitol-global,ready,,Open
-jobs_company_staging.csv,a77c2dc9a75d2839,vitol-global,ready,,Open
-jobs_company_staging.csv,2cc26a665edf31b1,vitol-global,ready,,Open
-jobs_company_staging.csv,dae913d85fb75544,volvo-group-global,ready,,Open
-jobs_company_staging.csv,a09d4d322f5aac47,volvo-group-global,ready,,Open
 jobs_company_staging.csv,a9866ddcede49170,volvo-group-global,ready,,Open
-jobs_company_staging.csv,c65363c97e06d0ab,volvo-group-global,ready,,Open
-jobs_company_staging.csv,b15bfdced53c659e,volvo-group-global,ready,,Open
-jobs_company_staging.csv,18703d50e28013a5,volvo-group-global,ready,,Open
-jobs_company_staging.csv,59e1dfee5b48c28f,volvo-group-global,ready,,Open
-jobs_company_staging.csv,3ba9380a95e8c7d0,volvo-group-global,ready,,Open
-jobs_company_staging.csv,67a843d72faef08b,volvo-group-global,ready,,Open
-jobs_company_staging.csv,b9f1189cf9d493a3,volvo-group-global,ready,,Open
-jobs_company_staging.csv,f6c3518571017655,volvo-group-global,ready,,Open
-jobs_company_staging.csv,3919dbdf9d28e170,volvo-group-global,ready,,Open
-jobs_company_staging.csv,c15c8256d2b0bd2c,volvo-group-global,ready,,Open
-jobs_company_staging.csv,56f0f76d40e140be,volvo-group-global,ready,,Open
-jobs_company_staging.csv,72f2a424c43d6b77,volvo-group-global,ready,,Open
-jobs_company_staging.csv,8fdc609de30816db,volvo-group-global,ready,,Open
-jobs_company_staging.csv,6b06a25ba589f06a,volvo-group-global,ready,,Open
-jobs_company_staging.csv,280bb2773cb21a3b,volvo-group-global,ready,,Open
-jobs_company_staging.csv,4472a4c3c245489b,volvo-group-global,ready,,Open
 jobs_company_staging.csv,cf4567d5218840a3,wipro-global,ready,,Open
 jobs_company_staging.csv,2f35fb11376c7c33,wipro-global,ready,,Open
 jobs_company_staging.csv,47135d7ecf38000f,wipro-global,ready,,Open
@@ -15222,6 +14598,722 @@ jobs_company_staging.csv,871cc41d6dfcb69e,zurich-insurance-global,ready,,Open
 jobs_company_staging.csv,9f314eb28c98fd4f,zurich-insurance-global,ready,,Open
 jobs_company_staging.csv,9541eb64abfa3d06,zurich-insurance-global,ready,,Open
 jobs_company_staging.csv,ff66fd4357863ebb,zurich-insurance-global,ready,,Open
+jobs_company_staging.csv,af35e70939d32046,citigroup-global,ready,,Open
+jobs_company_staging.csv,5fa0dffc8427e133,citigroup-global,ready,,Open
+jobs_company_staging.csv,bca7befea7f6ec1e,citigroup-global,ready,,Open
+jobs_company_staging.csv,b0ea39d3d4ec9b85,citigroup-global,ready,,Open
+jobs_company_staging.csv,711914d64d02ff4e,omv-global,ready,,Open
+jobs_company_staging.csv,1b0970afbd63fe51,bank-of-america-global,ready,,Open
+jobs_company_staging.csv,16aae4a6134a3813,zeb-global,ready,,Open
+jobs_company_staging.csv,2f5abc7f5a160fc7,zeb-global,ready,,Open
+jobs_company_staging.csv,c6f693152ea1e8e7,zeb-global,ready,,Open
+jobs_company_staging.csv,a5723b0f1e43f60c,zeb-global,ready,,Open
+jobs_company_staging.csv,5c00718b5a9188df,zeb-global,ready,,Open
+jobs_company_staging.csv,6996d18b0974c568,zeb-global,ready,,Open
+jobs_company_staging.csv,f0d70d5ba5a54f87,zeb-global,ready,,Open
+jobs_company_staging.csv,7d8f1e08f2a383d7,zeb-global,ready,,Open
+jobs_company_staging.csv,82621dc4618ed44d,zeb-global,ready,,Open
+jobs_company_staging.csv,cc34c642a58319a9,zeb-global,ready,,Open
+jobs_company_staging.csv,6611af47c4811301,zeb-global,ready,,Open
+jobs_company_staging.csv,6e03d9f4ed67f15f,zeb-global,ready,,Open
+jobs_company_staging.csv,1fa6d4217c143e4e,zeb-global,ready,,Open
+jobs_company_staging.csv,2967e1143a13a7b6,zeb-global,ready,,Open
+jobs_company_staging.csv,42952cf9240a49d4,zeb-global,ready,,Open
+jobs_company_staging.csv,3ef36c097d58a9cb,zeb-global,ready,,Open
+jobs_company_staging.csv,00c151707b219963,zeb-global,ready,,Open
+jobs_company_staging.csv,0353a2cdeb34562d,zeb-global,ready,,Open
+jobs_company_staging.csv,be48f2d201726a5f,zeb-global,ready,,Open
+jobs_company_staging.csv,46feaafebf47f79b,zeb-global,ready,,Open
+jobs_company_staging.csv,502032e9968b48be,zeb-global,ready,,Open
+jobs_company_staging.csv,f35d433a1e0b26a1,zeb-global,ready,,Open
+jobs_company_staging.csv,11ebada7b6b5ac14,zeb-global,ready,,Open
+jobs_company_staging.csv,ec026b41ecdd8e26,zeb-global,ready,,Open
+jobs_company_staging.csv,66588568cbc445c7,zeb-global,ready,,Open
+jobs_company_staging.csv,6d3c149ed60406f2,zeb-global,ready,,Open
+jobs_company_staging.csv,cf8971495f64db5c,zeb-global,ready,,Open
+jobs_company_staging.csv,08ac09304e75ef06,zeb-global,ready,,Open
+jobs_company_staging.csv,ace89c31081d4edc,zeb-global,ready,,Open
+jobs_company_staging.csv,19a4f4071dd4e367,zeb-global,ready,,Open
+jobs_company_staging.csv,20522777893fe360,zeb-global,ready,,Open
+jobs_company_staging.csv,3448985cb44de046,zeb-global,ready,,Open
+jobs_company_staging.csv,da7dbe204166cc84,zeb-global,ready,,Open
+jobs_company_staging.csv,ce3d9755bd5b9beb,zeb-global,ready,,Open
+jobs_company_staging.csv,c36531805496386d,zeb-global,ready,,Open
+jobs_company_staging.csv,9a098bef4e6f59c5,zeb-global,ready,,Open
+jobs_company_staging.csv,c0c723a1bb72a6a6,zeb-global,ready,,Open
+jobs_company_staging.csv,fa6279a294c022df,zeb-global,ready,,Open
+jobs_company_staging.csv,3e58183dca1e355b,zeb-global,ready,,Open
+jobs_company_staging.csv,ee3274f09bef63ae,zeb-global,ready,,Open
+jobs_company_staging.csv,41c84d8d884b7b0d,zeb-global,ready,,Open
+jobs_company_staging.csv,9db35abcb25a171c,zeb-global,ready,,Open
+jobs_company_staging.csv,af26075b2810b2f4,zeb-global,ready,,Open
+jobs_company_staging.csv,5d7326acf17a437f,zeb-global,ready,,Open
+jobs_company_staging.csv,6022ef079acfeb63,zeb-global,ready,,Open
+jobs_company_staging.csv,f1b53e39de8b5a26,zeb-global,ready,,Open
+jobs_company_staging.csv,346bdbe3576bda98,rwe-global,ready,,Open
+jobs_company_staging.csv,4e6e7815a5e04942,rwe-global,ready,,Open
+jobs_company_staging.csv,3efa472932f16365,rwe-global,ready,,Open
+jobs_company_staging.csv,c0ee157d62003a45,rwe-global,ready,,Open
+jobs_company_staging.csv,c392ca415bfb269b,rwe-global,ready,,Open
+jobs_company_staging.csv,078821bcc93fb6e0,rwe-global,ready,,Open
+jobs_company_staging.csv,3d48285a874a3cc3,rwe-global,ready,,Open
+jobs_company_staging.csv,659b63ec6bb56e71,rwe-global,ready,,Open
+jobs_company_staging.csv,e9e5455434330918,rwe-global,ready,,Open
+jobs_company_staging.csv,6d91a313b112d29e,rwe-global,ready,,Open
+jobs_company_staging.csv,9c034e06032d30a7,rwe-global,ready,,Open
+jobs_company_staging.csv,4665d072da0493be,rwe-global,ready,,Open
+jobs_company_staging.csv,48901496aea7231f,rwe-global,ready,,Open
+jobs_company_staging.csv,218624af49a11e4c,rwe-global,ready,,Open
+jobs_company_staging.csv,78ca495b7f008abf,rwe-global,ready,,Open
+jobs_company_staging.csv,e3f0c7f46d936bf4,holcim-global,ready,,Open
+jobs_company_staging.csv,a2e3bf845cf431d0,holcim-global,ready,,Open
+jobs_company_staging.csv,952edfb29d85bd48,holcim-global,ready,,Open
+jobs_company_staging.csv,a1cf90c332afad78,holcim-global,ready,,Open
+jobs_company_staging.csv,602efabe5fbf63fe,holcim-global,ready,,Open
+jobs_company_staging.csv,650c678b28f14af1,uniqa-global,ready,,Open
+jobs_company_staging.csv,cfb620d2ff0a155d,uniqa-global,ready,,Open
+jobs_company_staging.csv,64fb4aaaaa0dd3b0,uniqa-global,ready,,Open
+jobs_company_staging.csv,26fa93de14b95a17,uniqa-global,ready,,Open
+jobs_company_staging.csv,43326a4837581a2b,uniqa-global,ready,,Open
+jobs_company_staging.csv,131bf86ccd4fcd8e,uniqa-global,ready,,Open
+jobs_company_staging.csv,bb70a480643543fa,uniqa-global,ready,,Open
+jobs_company_staging.csv,34624cd76e491f87,uniqa-global,ready,,Open
+jobs_company_staging.csv,5251f7e377698245,ebrd-global,ready,,Open
+jobs_company_staging.csv,79afe63d96031516,ebrd-global,ready,,Open
+jobs_company_staging.csv,7ba8631bc828c7de,ebrd-global,ready,,Open
+jobs_company_staging.csv,d625b8c87de964ad,ebrd-global,ready,,Open
+jobs_company_staging.csv,de339e461d6c1b55,ebrd-global,ready,,Open
+jobs_company_staging.csv,03ef3257c717e208,deutsche-boerse-global,ready,,Open
+jobs_company_staging.csv,5aa109d2760d65d0,deutsche-boerse-global,ready,,Open
+jobs_company_staging.csv,ee75eb2d43c3932a,deutsche-boerse-global,ready,,Open
+jobs_company_staging.csv,53f1ffb6475bfa9f,deutsche-boerse-global,ready,,Open
+jobs_company_staging.csv,e927da3e8f1d9770,deutsche-boerse-global,ready,,Open
+jobs_company_staging.csv,7a7511f27063e4db,deutsche-boerse-global,ready,,Open
+jobs_company_staging.csv,5cd5821c237a1b76,deutsche-boerse-global,ready,,Open
+jobs_company_staging.csv,6e56defddf101ab9,deutsche-boerse-global,ready,,Open
+jobs_company_staging.csv,623a0f326ba07e03,deutsche-boerse-global,ready,,Open
+jobs_company_staging.csv,c36717f78a542ee8,deutsche-boerse-global,ready,,Open
+jobs_company_staging.csv,2d0d2e9a48474284,deutsche-boerse-global,ready,,Open
+jobs_company_staging.csv,cc747992109a169b,deutsche-boerse-global,ready,,Open
+jobs_company_staging.csv,d375c78736affa73,deutsche-boerse-global,ready,,Open
+jobs_company_staging.csv,c6d0d59eca41457c,deutsche-boerse-global,ready,,Open
+jobs_company_staging.csv,63656895f1d5dd4d,de-shaw-global,ready,,Open
+jobs_company_staging.csv,6be5de8cbb6157d8,de-shaw-global,ready,,Open
+jobs_company_staging.csv,ac84cac2e7f8fc42,de-shaw-global,ready,,Open
+jobs_company_staging.csv,b0cab32eb042323b,de-shaw-global,ready,,Open
+jobs_company_staging.csv,6b49c793d550d47c,de-shaw-global,ready,,Open
+jobs_company_staging.csv,991aa4b951f96837,de-shaw-global,ready,,Open
+jobs_company_staging.csv,d2cb91956631fdf4,de-shaw-global,ready,,Open
+jobs_company_staging.csv,cbf6f452122d8227,de-shaw-global,ready,,Open
+jobs_company_staging.csv,f0c67f5932d9ff03,de-shaw-global,ready,,Open
+jobs_company_staging.csv,ec96c4c2186427c0,de-shaw-global,ready,,Open
+jobs_company_staging.csv,fe7aff5a61d92b22,de-shaw-global,ready,,Open
+jobs_company_staging.csv,4e0599d6519510bf,de-shaw-global,ready,,Open
+jobs_company_staging.csv,e892561687cbca41,de-shaw-global,ready,,Open
+jobs_company_staging.csv,e7f25a3c01ca9073,de-shaw-global,ready,,Open
+jobs_company_staging.csv,a0890cf0136a05d6,de-shaw-global,ready,,Open
+jobs_company_staging.csv,ddc72161e609af7e,de-shaw-global,ready,,Open
+jobs_company_staging.csv,27cbd3855bda62e8,de-shaw-global,ready,,Open
+jobs_company_staging.csv,c453dd54ff994644,de-shaw-global,ready,,Open
+jobs_company_staging.csv,bd70d5cb1a0f0280,de-shaw-global,ready,,Open
+jobs_company_staging.csv,5613f8bb3c769d82,de-shaw-global,ready,,Open
+jobs_company_staging.csv,c755be60bdadcd70,de-shaw-global,ready,,Open
+jobs_company_staging.csv,bfa8854b8825582f,de-shaw-global,ready,,Open
+jobs_company_staging.csv,f23741cb46f88345,de-shaw-global,ready,,Open
+jobs_company_staging.csv,50f9bb4585ae5464,de-shaw-global,ready,,Open
+jobs_company_staging.csv,b1f53d20c0ee7643,de-shaw-global,ready,,Open
+jobs_company_staging.csv,8a036d180a8ad0dd,capco-global,ready,,Open
+jobs_company_staging.csv,2504680d61785442,capco-global,ready,,Open
+jobs_company_staging.csv,2ac8de8ce0adcad1,capco-global,ready,,Open
+jobs_company_staging.csv,8181cf09aa51dfd7,capco-global,ready,,Open
+jobs_company_staging.csv,f24f5143e772df82,capco-global,ready,,Open
+jobs_company_staging.csv,9a640aa60fce33e6,capco-global,ready,,Open
+jobs_company_staging.csv,dcaafc55cba040c2,capco-global,ready,,Open
+jobs_company_staging.csv,bd890abbbc175647,capco-global,ready,,Open
+jobs_company_staging.csv,2499d26f2a9729f0,capco-global,ready,,Open
+jobs_company_staging.csv,70b26bf49cb11727,capco-global,ready,,Open
+jobs_company_staging.csv,644165deff255c77,capco-global,ready,,Open
+jobs_company_staging.csv,2f35fbad97baa458,capco-global,ready,,Open
+jobs_company_staging.csv,e7e6d00c93d3d229,capco-global,ready,,Open
+jobs_company_staging.csv,f2b5f90d5a5f27e3,capco-global,ready,,Open
+jobs_company_staging.csv,6b964e983b011d45,capco-global,ready,,Open
+jobs_company_staging.csv,bcc96cd67c1b0504,capco-global,ready,,Open
+jobs_company_staging.csv,47620ae11aab0ddb,capco-global,ready,,Open
+jobs_company_staging.csv,c5bed285454f3a2d,capco-global,ready,,Open
+jobs_company_staging.csv,67b79bbc19385f93,capco-global,ready,,Open
+jobs_company_staging.csv,6989d388d410d32a,capco-global,ready,,Open
+jobs_company_staging.csv,b18e44b1a812b774,capco-global,ready,,Open
+jobs_company_staging.csv,81c38e795ea63e8e,capco-global,ready,,Open
+jobs_company_staging.csv,2c71fa342f5176ac,capco-global,ready,,Open
+jobs_company_staging.csv,b09c90d1a1da3377,capco-global,ready,,Open
+jobs_company_staging.csv,6be2a25ea0c169d7,capco-global,ready,,Open
+jobs_company_staging.csv,2840061038cfc043,capco-global,ready,,Open
+jobs_company_staging.csv,cd66d642845b33c7,capco-global,ready,,Open
+jobs_company_staging.csv,fd711ce6f6d79fb0,capco-global,ready,,Open
+jobs_company_staging.csv,01f8ba651525f05c,capco-global,ready,,Open
+jobs_company_staging.csv,75b49af8e2b1e84e,capco-global,ready,,Open
+jobs_company_staging.csv,6160e554165fd9c7,capco-global,ready,,Open
+jobs_company_staging.csv,c264b6352116541d,capco-global,ready,,Open
+jobs_company_staging.csv,9cbba45c556404cf,capco-global,ready,,Open
+jobs_company_staging.csv,924c7601f730709d,capco-global,ready,,Open
+jobs_company_staging.csv,6930124f2ecd1f00,capco-global,ready,,Open
+jobs_company_staging.csv,e2803acd33d3b806,capco-global,ready,,Open
+jobs_company_staging.csv,1e4c7a25cd384368,capco-global,ready,,Open
+jobs_company_staging.csv,ab8069849e159246,capco-global,ready,,Open
+jobs_company_staging.csv,577ce7b93e91b8cc,capco-global,ready,,Open
+jobs_company_staging.csv,31626a226a26237c,capco-global,ready,,Open
+jobs_company_staging.csv,15c6c9d27bf24fd5,capco-global,ready,,Open
+jobs_company_staging.csv,c6235e79446b2f08,capco-global,ready,,Open
+jobs_company_staging.csv,e4dfa41d094a7657,capco-global,ready,,Open
+jobs_company_staging.csv,5064c75b5e33476f,capco-global,ready,,Open
+jobs_company_staging.csv,4eed2050e8f68d67,capco-global,ready,,Open
+jobs_company_staging.csv,e0896cc85c97ed2e,capco-global,ready,,Open
+jobs_company_staging.csv,58ed783203e02ea4,capco-global,ready,,Open
+jobs_company_staging.csv,fb806c36d9da85cc,capco-global,ready,,Open
+jobs_company_staging.csv,38a133c1d1231dbb,capco-global,ready,,Open
+jobs_company_staging.csv,5e85797f236b2da9,capco-global,ready,,Open
+jobs_company_staging.csv,d55c334a079d2095,capco-global,ready,,Open
+jobs_company_staging.csv,f19967604a6573cb,capco-global,ready,,Open
+jobs_company_staging.csv,abc793b5ead12b98,capco-global,ready,,Open
+jobs_company_staging.csv,95485d802b69406a,capco-global,ready,,Open
+jobs_company_staging.csv,51d64d7f44ac9cf7,capco-global,ready,,Open
+jobs_company_staging.csv,f1dddc39044bed87,capco-global,ready,,Open
+jobs_company_staging.csv,22cdef8a46ddf771,capco-global,ready,,Open
+jobs_company_staging.csv,781b7f8cd5189db3,capco-global,ready,,Open
+jobs_company_staging.csv,050a1fbbbbbaa656,capco-global,ready,,Open
+jobs_company_staging.csv,30e4e45da1a31b1c,capco-global,ready,,Open
+jobs_company_staging.csv,881ca8b840def37d,capco-global,ready,,Open
+jobs_company_staging.csv,45706dcb7bbc24da,capco-global,ready,,Open
+jobs_company_staging.csv,e8eb45fcbac6a0a5,capco-global,ready,,Open
+jobs_company_staging.csv,074a552cfa713032,capco-global,ready,,Open
+jobs_company_staging.csv,366977a4c5c08ec5,capco-global,ready,,Open
+jobs_company_staging.csv,8187a3fd5647f5f8,abb-global,ready,,Open
+jobs_company_staging.csv,ab73520977fca4cc,abb-global,ready,,Open
+jobs_company_staging.csv,0100a494cf74329b,abb-global,ready,,Open
+jobs_company_staging.csv,d29fba851cd8fa30,abb-global,ready,,Open
+jobs_company_staging.csv,eff86697e17bc86d,abb-global,ready,,Open
+jobs_company_staging.csv,7818fd745936ef1d,abb-global,ready,,Open
+jobs_company_staging.csv,19d6384a922d5bd1,abb-global,ready,,Open
+jobs_company_staging.csv,7f8d26b6c3173ab6,abb-global,ready,,Open
+jobs_company_staging.csv,efb3128cd486cd96,abb-global,ready,,Open
+jobs_company_staging.csv,9c26a638b09b8b4a,abb-global,ready,,Open
+jobs_company_staging.csv,e51681d37f756106,abb-global,ready,,Open
+jobs_company_staging.csv,cdde1b02649b1246,abb-global,ready,,Open
+jobs_company_staging.csv,a2797f53794de4a7,abb-global,ready,,Open
+jobs_company_staging.csv,6302773cd473ee51,abb-global,ready,,Open
+jobs_company_staging.csv,76c74bb4c26d9a47,abb-global,ready,,Open
+jobs_company_staging.csv,457007821e172f93,abb-global,ready,,Open
+jobs_company_staging.csv,3210edd4ba92983c,abb-global,ready,,Open
+jobs_company_staging.csv,7acf2c28cd043652,abb-global,ready,,Open
+jobs_company_staging.csv,3526d2dfb25eaebe,abb-global,ready,,Open
+jobs_company_staging.csv,1fe4f9d0b29b0ad4,abb-global,ready,,Open
+jobs_company_staging.csv,9a39e882538d4c76,abb-global,ready,,Open
+jobs_company_staging.csv,d68b8d97445ad56c,abb-global,ready,,Open
+jobs_company_staging.csv,b75ef60c4c0107b3,abb-global,ready,,Open
+jobs_company_staging.csv,3c87fac574c91f70,abb-global,ready,,Open
+jobs_company_staging.csv,dd815861dcd6b66b,abb-global,ready,,Open
+jobs_company_staging.csv,f2ec06e4929ace52,abb-global,ready,,Open
+jobs_company_staging.csv,3654274147d4e834,abb-global,ready,,Open
+jobs_company_staging.csv,b126e6a2320b5664,abb-global,ready,,Open
+jobs_company_staging.csv,7789f29515854df9,abb-global,ready,,Open
+jobs_company_staging.csv,6684b0e5bc9e56a0,abb-global,ready,,Open
+jobs_company_staging.csv,546295ef1d85f891,abb-global,ready,,Open
+jobs_company_staging.csv,7b8809bee7528847,abb-global,ready,,Open
+jobs_company_staging.csv,639128c20c67c7c3,abb-global,ready,,Open
+jobs_company_staging.csv,fa0e5d89d2859c53,abb-global,ready,,Open
+jobs_company_staging.csv,fa79a72a68dc5063,abb-global,ready,,Open
+jobs_company_staging.csv,3c8e68df624260f1,abb-global,ready,,Open
+jobs_company_staging.csv,feb3cc790e656cac,abb-global,ready,,Open
+jobs_company_staging.csv,6812f4a2010c1b65,abb-global,ready,,Open
+jobs_company_staging.csv,2f558e19ee719215,abb-global,ready,,Open
+jobs_company_staging.csv,0c93d497c4b20245,abb-global,ready,,Open
+jobs_company_staging.csv,945b39f1bd3d98c8,abb-global,ready,,Open
+jobs_company_staging.csv,9e5eeb998de302cc,abb-global,ready,,Open
+jobs_company_staging.csv,c72fcfbe277ed036,abb-global,ready,,Open
+jobs_company_staging.csv,e5775d4c930791c2,abb-global,ready,,Open
+jobs_company_staging.csv,409c741554ac945e,abb-global,ready,,Open
+jobs_company_staging.csv,27773e55bc175503,abb-global,ready,,Open
+jobs_company_staging.csv,1e08738ee2bdce62,abb-global,ready,,Open
+jobs_company_staging.csv,ce8d5d51149f6a25,abb-global,ready,,Open
+jobs_company_staging.csv,020514a400edfc69,abb-global,ready,,Open
+jobs_company_staging.csv,31c2d76a2a03662d,abb-global,ready,,Open
+jobs_company_staging.csv,e82988c306e95d55,abb-global,ready,,Open
+jobs_company_staging.csv,dce41bcee2d9f3af,abb-global,ready,,Open
+jobs_company_staging.csv,f93373dc1d8f49a3,abb-global,ready,,Open
+jobs_company_staging.csv,0e9e78713b97ffaf,abb-global,ready,,Open
+jobs_company_staging.csv,e6432c21e1af71ea,abb-global,ready,,Open
+jobs_company_staging.csv,17bbe6b538245542,abb-global,ready,,Open
+jobs_company_staging.csv,48f8dc8c4277d7d4,abb-global,ready,,Open
+jobs_company_staging.csv,a4e7c2d5f9f72894,abb-global,ready,,Open
+jobs_company_staging.csv,a4216b7b7537006d,abb-global,ready,,Open
+jobs_company_staging.csv,69f41f0087a4b45c,abb-global,ready,,Open
+jobs_company_staging.csv,f33af67a43e295ee,abb-global,ready,,Open
+jobs_company_staging.csv,ee785eb8607b5ae0,abb-global,ready,,Open
+jobs_company_staging.csv,dcfa226c72ad9fdd,abb-global,ready,,Open
+jobs_company_staging.csv,ea9f0f19232fee61,abb-global,ready,,Open
+jobs_company_staging.csv,42a37fb48bb94f16,abb-global,ready,,Open
+jobs_company_staging.csv,1c4628e522ff033b,abb-global,ready,,Open
+jobs_company_staging.csv,8a4c00b921fdd5ed,abb-global,ready,,Open
+jobs_company_staging.csv,0bda7082bc57f963,abb-global,ready,,Open
+jobs_company_staging.csv,7a99e90425346b78,abb-global,ready,,Open
+jobs_company_staging.csv,df7c5fb62768ed8c,abb-global,ready,,Open
+jobs_company_staging.csv,2337a97b18a81e2b,abb-global,ready,,Open
+jobs_company_staging.csv,a27f1918d0e7c071,abb-global,ready,,Open
+jobs_company_staging.csv,1aacc2e79a2add74,abb-global,ready,,Open
+jobs_company_staging.csv,c28f2931d9c5a558,abb-global,ready,,Open
+jobs_company_staging.csv,dcd1eebf0485746e,abb-global,ready,,Open
+jobs_company_staging.csv,b62b3a4d8b1b3336,abb-global,ready,,Open
+jobs_company_staging.csv,3278c5ebe3da91d0,abb-global,ready,,Open
+jobs_company_staging.csv,76294a93d6a80205,abb-global,ready,,Open
+jobs_company_staging.csv,a338877ecbbbcc66,abb-global,ready,,Open
+jobs_company_staging.csv,11447fda13bcd086,abb-global,ready,,Open
+jobs_company_staging.csv,937603f5c7135ee7,abb-global,ready,,Open
+jobs_company_staging.csv,e52d48003fea6e92,abb-global,ready,,Open
+jobs_company_staging.csv,2d4264cc158c032a,abb-global,ready,,Open
+jobs_company_staging.csv,8cb92fd5c506d1ee,abb-global,ready,,Open
+jobs_company_staging.csv,7a6f2c4d8fe094c6,abb-global,ready,,Open
+jobs_company_staging.csv,6013bd4a90001eee,abb-global,ready,,Open
+jobs_company_staging.csv,b6f43d0faada8837,abb-global,ready,,Open
+jobs_company_staging.csv,d2c05eefca459e3c,abb-global,ready,,Open
+jobs_company_staging.csv,5f3fe947a70f6cf4,abb-global,ready,,Open
+jobs_company_staging.csv,883b90a7ead1a97e,abb-global,ready,,Open
+jobs_company_staging.csv,4172af3467afffe0,abb-global,ready,,Open
+jobs_company_staging.csv,66036a9e7cfd66a7,abb-global,ready,,Open
+jobs_company_staging.csv,0dbf02d90ac82be5,abb-global,ready,,Open
+jobs_company_staging.csv,1aee3c80de24ce60,abb-global,ready,,Open
+jobs_company_staging.csv,03a657334ed73a8a,abb-global,ready,,Open
+jobs_company_staging.csv,17412394edbc96d0,abb-global,ready,,Open
+jobs_company_staging.csv,828a0a2e82f7458d,abb-global,ready,,Open
+jobs_company_staging.csv,4c457529c153fbca,abb-global,ready,,Open
+jobs_company_staging.csv,7dc53dae5eb8bdf4,abb-global,ready,,Open
+jobs_company_staging.csv,286c20bc25eeb89d,abb-global,ready,,Open
+jobs_company_staging.csv,4a77c3090080840f,abb-global,ready,,Open
+jobs_company_staging.csv,43a6ff3e30be90e9,abb-global,ready,,Open
+jobs_company_staging.csv,f53f6907c09491f4,abb-global,ready,,Open
+jobs_company_staging.csv,f9bb799cd6615a53,abb-global,ready,,Open
+jobs_company_staging.csv,68ab430e807d47cb,abb-global,ready,,Open
+jobs_company_staging.csv,ff2ca8cde675c712,abb-global,ready,,Open
+jobs_company_staging.csv,631293dc588ff3f5,abb-global,ready,,Open
+jobs_company_staging.csv,9805e753e4dd6692,abb-global,ready,,Open
+jobs_company_staging.csv,8ea6f44a660b024a,abb-global,ready,,Open
+jobs_company_staging.csv,c144df53ba9fe4a9,abb-global,ready,,Open
+jobs_company_staging.csv,2c6db83a1d07bb9f,abb-global,ready,,Open
+jobs_company_staging.csv,e6c430e9e3df7137,abb-global,ready,,Open
+jobs_company_staging.csv,fb37dcf166a64417,abb-global,ready,,Open
+jobs_company_staging.csv,f9781722b09d30bf,abb-global,ready,,Open
+jobs_company_staging.csv,847429392beb93b0,abb-global,ready,,Open
+jobs_company_staging.csv,81fd360ab2f887ca,abb-global,ready,,Open
+jobs_company_staging.csv,d80e870e3a270692,abb-global,ready,,Open
+jobs_company_staging.csv,53a672b0bcb6d7f0,abb-global,ready,,Open
+jobs_company_staging.csv,5d0b00199dcdfe87,abb-global,ready,,Open
+jobs_company_staging.csv,90436cb713fc9c8c,munich-re-global,ready,,Open
+jobs_company_staging.csv,6ad9775f934879ec,munich-re-global,ready,,Open
+jobs_company_staging.csv,c1a4547ca2a7827e,partners-group-global,ready,,Open
+jobs_company_staging.csv,3075f520c16a03ee,partners-group-global,ready,,Open
+jobs_company_staging.csv,4f5fd5d41b519bf1,partners-group-global,ready,,Open
+jobs_company_staging.csv,0947f32ab53dd26f,partners-group-global,ready,,Open
+jobs_company_staging.csv,ed642288cf34470b,partners-group-global,ready,,Open
+jobs_company_staging.csv,b360d59f9e807e59,partners-group-global,ready,,Open
+jobs_company_staging.csv,160d949e95648109,partners-group-global,ready,,Open
+jobs_company_staging.csv,7742fc34c148b1b0,partners-group-global,ready,,Open
+jobs_company_staging.csv,615d1126eb28ab50,partners-group-global,ready,,Open
+jobs_company_staging.csv,1add9c0dbc873ba1,vanguard-global,ready,,Open
+jobs_company_staging.csv,e60b7469c835ea42,vanguard-global,ready,,Open
+jobs_company_staging.csv,7c6bdda0d7594a09,vanguard-global,ready,,Open
+jobs_company_staging.csv,5cf8052273796ec8,bosch-global,ready,,Open
+jobs_company_staging.csv,9eace8ce620c1624,bosch-global,ready,,Open
+jobs_company_staging.csv,94ec9ebb24f03b47,bosch-global,ready,,Open
+jobs_company_staging.csv,3f6aff56c00e8e45,bosch-global,ready,,Open
+jobs_company_staging.csv,48e1bea133787e69,bosch-global,ready,,Open
+jobs_company_staging.csv,2a049fe0fe758783,bosch-global,ready,,Open
+jobs_company_staging.csv,1461edf7543b14b8,bosch-global,ready,,Open
+jobs_company_staging.csv,85b0b36efe8b9653,bosch-global,ready,,Open
+jobs_company_staging.csv,d2923192613ae404,bosch-global,ready,,Open
+jobs_company_staging.csv,27a8a24c37c4cf28,bosch-global,ready,,Open
+jobs_company_staging.csv,6b2e42b86a5e775b,bosch-global,ready,,Open
+jobs_company_staging.csv,91a0483631ebab40,bosch-global,ready,,Open
+jobs_company_staging.csv,716c99aff67c57b9,bosch-global,ready,,Open
+jobs_company_staging.csv,3906e73ca75495e7,bosch-global,ready,,Open
+jobs_company_staging.csv,563ee375bfcc7a5c,bosch-global,ready,,Open
+jobs_company_staging.csv,788147544e92e359,bosch-global,ready,,Open
+jobs_company_staging.csv,e9c2fc60fe3ffd59,bosch-global,ready,,Open
+jobs_company_staging.csv,3b13d92c3cc7494c,bosch-global,ready,,Open
+jobs_company_staging.csv,7273ba3c8a7f6d88,bosch-global,ready,,Open
+jobs_company_staging.csv,308e988ec9838851,bosch-global,ready,,Open
+jobs_company_staging.csv,7cb321acb0f62cfe,bosch-global,ready,,Open
+jobs_company_staging.csv,f120a54668fbf7f5,bosch-global,ready,,Open
+jobs_company_staging.csv,6cad85d474cb35da,bosch-global,ready,,Open
+jobs_company_staging.csv,43a595e3a4f0b996,bosch-global,ready,,Open
+jobs_company_staging.csv,535dec0009cb61ca,bosch-global,ready,,Open
+jobs_company_staging.csv,779f329f1b3565d8,bosch-global,ready,,Open
+jobs_company_staging.csv,258001395f72e091,bosch-global,ready,,Open
+jobs_company_staging.csv,cb5af718b15faa37,bosch-global,ready,,Open
+jobs_company_staging.csv,2923ec487bfda25c,bosch-global,ready,,Open
+jobs_company_staging.csv,dce108148c3984f1,bosch-global,ready,,Open
+jobs_company_staging.csv,b8508a6196e32720,bosch-global,ready,,Open
+jobs_company_staging.csv,e2707e8d5693aadf,bosch-global,ready,,Open
+jobs_company_staging.csv,88a5fcfccc3f6a90,bosch-global,ready,,Open
+jobs_company_staging.csv,0619861bc45b9078,bosch-global,ready,,Open
+jobs_company_staging.csv,5a8a6030a9569d02,bosch-global,ready,,Open
+jobs_company_staging.csv,a37fdc2837d29f07,bosch-global,ready,,Open
+jobs_company_staging.csv,7b64329f840e470f,bosch-global,ready,,Open
+jobs_company_staging.csv,94126794b9043241,bosch-global,ready,,Open
+jobs_company_staging.csv,243310f42d3f1e13,bosch-global,ready,,Open
+jobs_company_staging.csv,9912eb9ef111269f,bosch-global,ready,,Open
+jobs_company_staging.csv,2367439198a5da89,bosch-global,ready,,Open
+jobs_company_staging.csv,28be415f14440216,bosch-global,ready,,Open
+jobs_company_staging.csv,0b1af8a6377c6b3e,bosch-global,ready,,Open
+jobs_company_staging.csv,5b15edae97044d8b,bosch-global,ready,,Open
+jobs_company_staging.csv,a4f572c5ec8c5a43,bosch-global,ready,,Open
+jobs_company_staging.csv,014ba0f96548fe6e,bosch-global,ready,,Open
+jobs_company_staging.csv,381e330301351165,bosch-global,ready,,Open
+jobs_company_staging.csv,7b46c36c23292431,bosch-global,ready,,Open
+jobs_company_staging.csv,b6efaa26455b5747,bosch-global,ready,,Open
+jobs_company_staging.csv,9cc4334a85e77795,bosch-global,ready,,Open
+jobs_company_staging.csv,a4c9c1cd11eaec2c,bosch-global,ready,,Open
+jobs_company_staging.csv,52ca350233d42110,bosch-global,ready,,Open
+jobs_company_staging.csv,662cc7272a2d1818,bosch-global,ready,,Open
+jobs_company_staging.csv,a6f59e6cea1226dd,bosch-global,ready,,Open
+jobs_company_staging.csv,d9d6d4d0403ddb76,bosch-global,ready,,Open
+jobs_company_staging.csv,472d5e96814777f5,bosch-global,ready,,Open
+jobs_company_staging.csv,5b682b86eb1be159,bosch-global,ready,,Open
+jobs_company_staging.csv,a32bd1f2c090574c,bosch-global,ready,,Open
+jobs_company_staging.csv,4c9546b3c753fc25,bosch-global,ready,,Open
+jobs_company_staging.csv,683075a99dd4ec5a,bosch-global,ready,,Open
+jobs_company_staging.csv,331c712bccd89f99,bosch-global,ready,,Open
+jobs_company_staging.csv,9def7b910f5fcab8,bosch-global,ready,,Open
+jobs_company_staging.csv,0572884101ba876a,bosch-global,ready,,Open
+jobs_company_staging.csv,df3110824a27a584,bosch-global,ready,,Open
+jobs_company_staging.csv,83329b48889e58f3,bosch-global,ready,,Open
+jobs_company_staging.csv,d4562aad28d05ad0,bosch-global,ready,,Open
+jobs_company_staging.csv,036945947e37f4e9,bosch-global,ready,,Open
+jobs_company_staging.csv,b3f54f7c46c88bb0,bosch-global,ready,,Open
+jobs_company_staging.csv,703b95312ba130bd,bosch-global,ready,,Open
+jobs_company_staging.csv,0ac39154ad5003f8,bosch-global,ready,,Open
+jobs_company_staging.csv,91944b81f39100cb,bosch-global,ready,,Open
+jobs_company_staging.csv,23c78aeade2544ae,bosch-global,ready,,Open
+jobs_company_staging.csv,a19576acef991b0d,bosch-global,ready,,Open
+jobs_company_staging.csv,c7f5f4fe5e2c7ef7,bosch-global,ready,,Open
+jobs_company_staging.csv,ab410c012503efb1,bosch-global,ready,,Open
+jobs_company_staging.csv,6eb6659631a9a449,bosch-global,ready,,Open
+jobs_company_staging.csv,1ef08be01332ceab,bosch-global,ready,,Open
+jobs_company_staging.csv,d045f505f51eeb43,bosch-global,ready,,Open
+jobs_company_staging.csv,d9c963cbb0c19968,bosch-global,ready,,Open
+jobs_company_staging.csv,45845d34ff96b28e,bosch-global,ready,,Open
+jobs_company_staging.csv,e11d147ae340221f,bosch-global,ready,,Open
+jobs_company_staging.csv,15f511d6f80117f0,bosch-global,ready,,Open
+jobs_company_staging.csv,3a75de7338350c38,bosch-global,ready,,Open
+jobs_company_staging.csv,dd9db7d59ef46d62,bosch-global,ready,,Open
+jobs_company_staging.csv,e2b81dbccd59c858,bosch-global,ready,,Open
+jobs_company_staging.csv,af32eed5042bfe98,bosch-global,ready,,Open
+jobs_company_staging.csv,d85621eb88a5a73e,bosch-global,ready,,Open
+jobs_company_staging.csv,79baeb775ccd2a90,bosch-global,ready,,Open
+jobs_company_staging.csv,740caf2360c83f80,bosch-global,ready,,Open
+jobs_company_staging.csv,3bd3751ab9b84988,bosch-global,ready,,Open
+jobs_company_staging.csv,54dbe28f8b9d363f,bosch-global,ready,,Open
+jobs_company_staging.csv,780ef6ee3ada8700,bosch-global,ready,,Open
+jobs_company_staging.csv,1073fee5cdf72073,bosch-global,ready,,Open
+jobs_company_staging.csv,faaba3abf8aa296c,bosch-global,ready,,Open
+jobs_company_staging.csv,1b212734dc09fc83,bosch-global,ready,,Open
+jobs_company_staging.csv,d82c1097f96a16a9,bosch-global,ready,,Open
+jobs_company_staging.csv,cf7083d476b6d981,bosch-global,ready,,Open
+jobs_company_staging.csv,909397d974440ad0,bosch-global,ready,,Open
+jobs_company_staging.csv,72958f24a7a79507,bosch-global,ready,,Open
+jobs_company_staging.csv,e6de82464b32a699,bosch-global,ready,,Open
+jobs_company_staging.csv,1d69981df2ce6e9e,bosch-global,ready,,Open
+jobs_company_staging.csv,1eefec3f74d1bfc1,bosch-global,ready,,Open
+jobs_company_staging.csv,35784caaa44e73b2,bosch-global,ready,,Open
+jobs_company_staging.csv,85e780967bd2aa36,bosch-global,ready,,Open
+jobs_company_staging.csv,2e810f79d56bbefb,bosch-global,ready,,Open
+jobs_company_staging.csv,f8b5cca12581f967,bosch-global,ready,,Open
+jobs_company_staging.csv,0b462f771c2a46bb,bosch-global,ready,,Open
+jobs_company_staging.csv,e3b2a04ee95dfabc,bosch-global,ready,,Open
+jobs_company_staging.csv,6d67d41befa31268,bosch-global,ready,,Open
+jobs_company_staging.csv,1acfc48ad587a239,bosch-global,ready,,Open
+jobs_company_staging.csv,f6846a7da65ce486,bosch-global,ready,,Open
+jobs_company_staging.csv,cc191f1cc01dbc84,bosch-global,ready,,Open
+jobs_company_staging.csv,b159f87b86f33549,bosch-global,ready,,Open
+jobs_company_staging.csv,1b480c754309c5f0,bosch-global,ready,,Open
+jobs_company_staging.csv,699a51667ea282ca,bosch-global,ready,,Open
+jobs_company_staging.csv,7bdd79a97ac8df96,bosch-global,ready,,Open
+jobs_company_staging.csv,8211330414f4aa33,bosch-global,ready,,Open
+jobs_company_staging.csv,b89e71164bfe7451,bosch-global,ready,,Open
+jobs_company_staging.csv,a2efa4fd1ccc56ff,bosch-global,ready,,Open
+jobs_company_staging.csv,2ec6ccd8cbea9566,bosch-global,ready,,Open
+jobs_company_staging.csv,0a69fbe15204274b,bosch-global,ready,,Open
+jobs_company_staging.csv,cb11ed86c32b8c78,bosch-global,ready,,Open
+jobs_company_staging.csv,754c3abb565ae227,bosch-global,ready,,Open
+jobs_company_staging.csv,19c67e0f07a69d99,bosch-global,ready,,Open
+jobs_company_staging.csv,e44c6a80f14dda30,bosch-global,ready,,Open
+jobs_company_staging.csv,f3a1a9ead43c5621,bosch-global,ready,,Open
+jobs_company_staging.csv,598436174020335a,bosch-global,ready,,Open
+jobs_company_staging.csv,a3468fc859312bbb,bosch-global,ready,,Open
+jobs_company_staging.csv,89e14f361d65b40a,bosch-global,ready,,Open
+jobs_company_staging.csv,ebbeebad4477653d,bosch-global,ready,,Open
+jobs_company_staging.csv,dbf8a0ef00145ffc,bosch-global,ready,,Open
+jobs_company_staging.csv,788ae1dd2a749e4f,bosch-global,ready,,Open
+jobs_company_staging.csv,c9bb7608cc221997,bosch-global,ready,,Open
+jobs_company_staging.csv,31033092ab83cad5,bosch-global,ready,,Open
+jobs_company_staging.csv,80c1fc9886b7bece,bosch-global,ready,,Open
+jobs_company_staging.csv,c64b416cbaa1f94c,bosch-global,ready,,Open
+jobs_company_staging.csv,77a138fb8c5cb4d8,bosch-global,ready,,Open
+jobs_company_staging.csv,1c1187a39dfe2f2e,bosch-global,ready,,Open
+jobs_company_staging.csv,0bb6c3634955050c,bosch-global,ready,,Open
+jobs_company_staging.csv,c8f86c5d06dfdcb7,bosch-global,ready,,Open
+jobs_company_staging.csv,58236d320fd20376,rbi-global,ready,,Open
+jobs_company_staging.csv,6e41b86fc6c1f7e6,rbi-global,ready,,Open
+jobs_company_staging.csv,4d47b71858bc56b7,rbi-global,ready,,Open
+jobs_company_staging.csv,56bdf489e494ad6a,rbi-global,ready,,Open
+jobs_company_staging.csv,c9edcc0c35c40132,rbi-global,ready,,Open
+jobs_company_staging.csv,4fad504d29fabe72,rbi-global,ready,,Open
+jobs_company_staging.csv,11a8131bc4f400a9,rbi-global,ready,,Open
+jobs_company_staging.csv,da69428a06d06235,rbi-global,ready,,Open
+jobs_company_staging.csv,8c64bf3e9049d2d7,rbi-global,ready,,Open
+jobs_company_staging.csv,029691c996609005,rbi-global,ready,,Open
+jobs_company_staging.csv,4656e211ac647cc2,rbi-global,ready,,Open
+jobs_company_staging.csv,dcfbdfdd03742bcf,rbi-global,ready,,Open
+jobs_company_staging.csv,dbaee8c837e41652,rbi-global,ready,,Open
+jobs_company_staging.csv,642d9427729af234,rbi-global,ready,,Open
+jobs_company_staging.csv,60938d8d5825d725,rbi-global,ready,,Open
+jobs_company_staging.csv,d81fe6efc5ddd7ef,dhl-global,ready,,Open
+jobs_company_staging.csv,879bb7fe82b0d393,dhl-global,ready,,Open
+jobs_company_staging.csv,1ea09fec206869e4,dhl-global,ready,,Open
+jobs_company_staging.csv,37d9e7a83770aa1a,dhl-global,ready,,Open
+jobs_company_staging.csv,4b5a3fd817a09927,dhl-global,ready,,Open
+jobs_company_staging.csv,2892f445933fbfd8,dhl-global,ready,,Open
+jobs_company_staging.csv,859eb876426ab419,dhl-global,ready,,Open
+jobs_company_staging.csv,bf48c4c22983826e,dhl-global,ready,,Open
+jobs_company_staging.csv,f906daa81283f9bd,dhl-global,ready,,Open
+jobs_company_staging.csv,5600a7a20262de4f,dhl-global,ready,,Open
+jobs_company_staging.csv,fcc62b6fbc8d61b4,dhl-global,ready,,Open
+jobs_company_staging.csv,b4ddb4ca5d22bede,dhl-global,ready,,Open
+jobs_company_staging.csv,c10a8dbb75662f5f,dhl-global,ready,,Open
+jobs_company_staging.csv,b48c3cae306e0db5,dhl-global,ready,,Open
+jobs_company_staging.csv,65e16bd12fd36f63,dhl-global,ready,,Open
+jobs_company_staging.csv,5fa09efb67418fb7,dhl-global,ready,,Open
+jobs_company_staging.csv,5bbe0fe0963b041b,dhl-global,ready,,Open
+jobs_company_staging.csv,eb0499eb0e046633,dhl-global,ready,,Open
+jobs_company_staging.csv,c7b08b1459ecd62d,dhl-global,ready,,Open
+jobs_company_staging.csv,08d5784e91219f0c,dhl-global,ready,,Open
+jobs_company_staging.csv,4734c8de052da07a,dhl-global,ready,,Open
+jobs_company_staging.csv,499c4234af140605,dhl-global,ready,,Open
+jobs_company_staging.csv,3bfeb87542f07b09,dhl-global,ready,,Open
+jobs_company_staging.csv,4a9a8da536342968,dhl-global,ready,,Open
+jobs_company_staging.csv,7c43d0c2afca3979,dhl-global,ready,,Open
+jobs_company_staging.csv,08a67228dd511f31,dhl-global,ready,,Open
+jobs_company_staging.csv,c07f336ba0e1682d,dhl-global,ready,,Open
+jobs_company_staging.csv,c00d038684f75a64,dhl-global,ready,,Open
+jobs_company_staging.csv,c90a876ee0844bd7,dhl-global,ready,,Open
+jobs_company_staging.csv,32ac974e7e486f0e,dhl-global,ready,,Open
+jobs_company_staging.csv,8c9192f529e86d2b,dhl-global,ready,,Open
+jobs_company_staging.csv,3ff5e5ce7795665a,dhl-global,ready,,Open
+jobs_company_staging.csv,1cd79bc74dc2db70,dhl-global,ready,,Open
+jobs_company_staging.csv,055db12c21c2967d,dhl-global,ready,,Open
+jobs_company_staging.csv,95bdda3f3d3272bc,dhl-global,ready,,Open
+jobs_company_staging.csv,b34efa33138af472,dhl-global,ready,,Open
+jobs_company_staging.csv,652ecbf3abd86b28,dhl-global,ready,,Open
+jobs_company_staging.csv,d0d1df71f3ad76bd,dhl-global,ready,,Open
+jobs_company_staging.csv,17a26e39529d959b,dhl-global,ready,,Open
+jobs_company_staging.csv,eba10df55af2ab64,dhl-global,ready,,Open
+jobs_company_staging.csv,a2398cb31ba795e8,dhl-global,ready,,Open
+jobs_company_staging.csv,94a0f417f396651d,dhl-global,ready,,Open
+jobs_company_staging.csv,14a9a6d221f3b90c,dhl-global,ready,,Open
+jobs_company_staging.csv,1442d2dc3e8c2504,dhl-global,ready,,Open
+jobs_company_staging.csv,7a646a6cbdbd18d5,dhl-global,ready,,Open
+jobs_company_staging.csv,6165cd4cd2cc37de,dhl-global,ready,,Open
+jobs_company_staging.csv,d0c536625d905049,dhl-global,ready,,Open
+jobs_company_staging.csv,7e6a3307f98e18fc,dhl-global,ready,,Open
+jobs_company_staging.csv,0ffe787ff100dbe1,dhl-global,ready,,Open
+jobs_company_staging.csv,603256bbb28941f2,dhl-global,ready,,Open
+jobs_company_staging.csv,6e2fae4bfaf17f9c,dhl-global,ready,,Open
+jobs_company_staging.csv,57cfe33a98d519d3,dhl-global,ready,,Open
+jobs_company_staging.csv,d16f1fcdccbbd0d1,dhl-global,ready,,Open
+jobs_company_staging.csv,a937c3dd80570350,dhl-global,ready,,Open
+jobs_company_staging.csv,d60e8697d7ae0450,dhl-global,ready,,Open
+jobs_company_staging.csv,5354e02c767ab51e,dhl-global,ready,,Open
+jobs_company_staging.csv,ab4d0915d3818081,dhl-global,ready,,Open
+jobs_company_staging.csv,2d6da240b274a652,dhl-global,ready,,Open
+jobs_company_staging.csv,62c240e40b74bb3e,dhl-global,ready,,Open
+jobs_company_staging.csv,014e4a282428c4ea,dhl-global,ready,,Open
+jobs_company_staging.csv,2dda4d1b8dd28971,dhl-global,ready,,Open
+jobs_company_staging.csv,398392b114af3e52,dhl-global,ready,,Open
+jobs_company_staging.csv,ff9810749bae9bb8,dhl-global,ready,,Open
+jobs_company_staging.csv,e4b0dd89974f0959,dhl-global,ready,,Open
+jobs_company_staging.csv,fcaacdab8a88ff80,dhl-global,ready,,Open
+jobs_company_staging.csv,96fc15184a37721c,dhl-global,ready,,Open
+jobs_company_staging.csv,d5573c40e520ccd1,dhl-global,ready,,Open
+jobs_company_staging.csv,2a890f5ac58f9e42,dhl-global,ready,,Open
+jobs_company_staging.csv,a03ca99892cbaf33,dhl-global,ready,,Open
+jobs_company_staging.csv,6aa6a89e5082a72d,dhl-global,ready,,Open
+jobs_company_staging.csv,f31dbd29ac91939c,dhl-global,ready,,Open
+jobs_company_staging.csv,6d91930775ad9120,dhl-global,ready,,Open
+jobs_company_staging.csv,b3942aaf3192d0a8,dhl-global,ready,,Open
+jobs_company_staging.csv,3006bdba69f225c4,dhl-global,ready,,Open
+jobs_company_staging.csv,3e49186d44945a43,dhl-global,ready,,Open
+jobs_company_staging.csv,df5b4bb3e91640bc,dhl-global,ready,,Open
+jobs_company_staging.csv,22c691e75f68b413,dhl-global,ready,,Open
+jobs_company_staging.csv,80b86d561b63848c,dhl-global,ready,,Open
+jobs_company_staging.csv,aa48017021cc9caf,dhl-global,ready,,Open
+jobs_company_staging.csv,fd37383b52d7c542,dhl-global,ready,,Open
+jobs_company_staging.csv,3475e88132bb25ea,dhl-global,ready,,Open
+jobs_company_staging.csv,2aa8da1be9294719,dhl-global,ready,,Open
+jobs_company_staging.csv,939f51b7483bf8df,dhl-global,ready,,Open
+jobs_company_staging.csv,56e789354286ad88,dhl-global,ready,,Open
+jobs_company_staging.csv,98d0f37305f5f89b,dhl-global,ready,,Open
+jobs_company_staging.csv,7cb54d43ba6f8514,dhl-global,ready,,Open
+jobs_company_staging.csv,0d0315d9c06d3829,dhl-global,ready,,Open
+jobs_company_staging.csv,fb31ffa84b0a8c07,dhl-global,ready,,Open
+jobs_company_staging.csv,3ce1c9bc5cb13287,dhl-global,ready,,Open
+jobs_company_staging.csv,1faf94ff351292b4,dhl-global,ready,,Open
+jobs_company_staging.csv,789965faf09e53b1,dhl-global,ready,,Open
+jobs_company_staging.csv,308b66a8e568749f,dhl-global,ready,,Open
+jobs_company_staging.csv,d09cf98852eddf45,dhl-global,ready,,Open
+jobs_company_staging.csv,5f4e636afa93a70f,dhl-global,ready,,Open
+jobs_company_staging.csv,46dc0856214bf63b,dhl-global,ready,,Open
+jobs_company_staging.csv,456c356b5b7aeac2,dhl-global,ready,,Open
+jobs_company_staging.csv,89468fce40e727a0,dhl-global,ready,,Open
+jobs_company_staging.csv,bdaff66e9eb43ebf,dhl-global,ready,,Open
+jobs_company_staging.csv,7c0d30d7fbfd4d2d,dhl-global,ready,,Open
+jobs_company_staging.csv,1679f8e84026a52e,dhl-global,ready,,Open
+jobs_company_staging.csv,7aafef2f49539b94,dhl-global,ready,,Open
+jobs_company_staging.csv,ccbbc670a47e292f,dhl-global,ready,,Open
+jobs_company_staging.csv,cc3d386dc3fb0ee2,dhl-global,ready,,Open
+jobs_company_staging.csv,62fb767cee5d3ad4,dhl-global,ready,,Open
+jobs_company_staging.csv,58245c41cbeea1b1,dhl-global,ready,,Open
+jobs_company_staging.csv,a57ee1ed860794af,dhl-global,ready,,Open
+jobs_company_staging.csv,ff43d130ba8b8fc9,dhl-global,ready,,Open
+jobs_company_staging.csv,94727591dc8456f8,dhl-global,ready,,Open
+jobs_company_staging.csv,c1e8a0a4d168c0e6,dhl-global,ready,,Open
+jobs_company_staging.csv,e54564c5cf4cbca0,dhl-global,ready,,Open
+jobs_company_staging.csv,6d655b437c9fa0a6,dhl-global,ready,,Open
+jobs_company_staging.csv,22239c4dc4494f3b,dhl-global,ready,,Open
+jobs_company_staging.csv,a3c945f501200906,dhl-global,ready,,Open
+jobs_company_staging.csv,af66ef973037b55c,dhl-global,ready,,Open
+jobs_company_staging.csv,656acd93cd1e19cf,dhl-global,ready,,Open
+jobs_company_staging.csv,d348fb89a1931f1f,dhl-global,ready,,Open
+jobs_company_staging.csv,db7c526ffceb1f40,dhl-global,ready,,Open
+jobs_company_staging.csv,b903f78fef1ad25c,unicredit-global,ready,,Open
+jobs_company_staging.csv,f7ad46444f689c53,unicredit-global,ready,,Open
+jobs_company_staging.csv,1b60992fd84e03fe,unicredit-global,ready,,Open
+jobs_company_staging.csv,aa656e9f7ac186bc,unicredit-global,ready,,Open
+jobs_company_staging.csv,f80b6f426dddf172,vontobel-global,ready,,Open
+jobs_company_staging.csv,27915a9b90aecc72,vontobel-global,ready,,Open
+jobs_company_staging.csv,a26efb5b24735da8,vontobel-global,ready,,Open
+jobs_company_staging.csv,8b852bb108b7dc77,vontobel-global,ready,,Open
+jobs_company_staging.csv,ed5335aa30fad741,vontobel-global,ready,,Open
+jobs_company_staging.csv,a1c9d1f460eeecd0,vontobel-global,ready,,Open
+jobs_company_staging.csv,ae84bb6d94583bf3,vontobel-global,ready,,Open
+jobs_company_staging.csv,520571650ce95a79,vontobel-global,ready,,Open
+jobs_company_staging.csv,641a32aaf3e127b8,vontobel-global,ready,,Open
+jobs_company_staging.csv,c88bdaf34bb81622,vontobel-global,ready,,Open
+jobs_company_staging.csv,f311a77dd36f54a3,vontobel-global,ready,,Open
+jobs_company_staging.csv,4530ebbbff5a4f24,vontobel-global,ready,,Open
+jobs_company_staging.csv,c52234f4bb0e7b96,vontobel-global,ready,,Open
+jobs_company_staging.csv,2afc176233a81f57,vontobel-global,ready,,Open
+jobs_company_staging.csv,41481dcd7c899483,vontobel-global,ready,,Open
+jobs_company_staging.csv,15e1b3dc39fb078d,vontobel-global,ready,,Open
+jobs_company_staging.csv,31aefd6d031f90c9,vontobel-global,ready,,Open
+jobs_company_staging.csv,65b9e7606a74ad80,vontobel-global,ready,,Open
+jobs_company_staging.csv,ca98ca97dce80532,vontobel-global,ready,,Open
+jobs_company_staging.csv,f6e39627b5e8e588,vontobel-global,ready,,Open
+jobs_company_staging.csv,9858b9e3c1014488,vontobel-global,ready,,Open
+jobs_company_staging.csv,9625d116e1ea6dcb,vontobel-global,ready,,Open
+jobs_company_staging.csv,28d6fef4e14ce606,vontobel-global,ready,,Open
+jobs_company_staging.csv,8fa4686fc8fede37,vontobel-global,ready,,Open
+jobs_company_staging.csv,4b5b6cb365a2cbc0,vontobel-global,ready,,Open
+jobs_company_staging.csv,8c1af2031a3b3fb3,vontobel-global,ready,,Open
+jobs_company_staging.csv,bbb1af708cd74104,vontobel-global,ready,,Open
+jobs_company_staging.csv,e01567b107c7a5d0,alixpartners-global,ready,,Open
+jobs_company_staging.csv,a3dfc83071e5e174,alixpartners-global,ready,,Open
+jobs_company_staging.csv,edac46a520a9ebd5,alixpartners-global,ready,,Open
+jobs_company_staging.csv,891e3523304da464,alixpartners-global,ready,,Open
+jobs_company_staging.csv,c0c0e75faa1e5117,alixpartners-global,ready,,Open
+jobs_company_staging.csv,abe65a282c96c031,alixpartners-global,ready,,Open
+jobs_company_staging.csv,1cd6e1de283a473b,alixpartners-global,ready,,Open
+jobs_company_staging.csv,f2c61286cbb1916d,alixpartners-global,ready,,Open
+jobs_company_staging.csv,28ee1e7cc6005499,alixpartners-global,ready,,Open
+jobs_company_staging.csv,f9304a88adea3f40,alixpartners-global,ready,,Open
+jobs_company_staging.csv,009e6e34d2a8165a,alixpartners-global,ready,,Open
+jobs_company_staging.csv,246ee017b877aafb,alixpartners-global,ready,,Open
+jobs_company_staging.csv,9cb88da23ff41ff8,alixpartners-global,ready,,Open
+jobs_company_staging.csv,73ff9d751a856233,alixpartners-global,ready,,Open
+jobs_company_staging.csv,7cb8e1cfd4df1b7d,alixpartners-global,ready,,Open
+jobs_company_staging.csv,80333acff53d3766,alixpartners-global,ready,,Open
+jobs_company_staging.csv,5c0159c7f0eb34b3,alixpartners-global,ready,,Open
+jobs_company_staging.csv,e9149455f3718fc2,alixpartners-global,ready,,Open
+jobs_company_staging.csv,49b2024378664a1e,alixpartners-global,ready,,Open
+jobs_company_staging.csv,422740c8d85d8dc9,alixpartners-global,ready,,Open
+jobs_company_staging.csv,ccb97d79bd90fb47,alixpartners-global,ready,,Open
+jobs_company_staging.csv,c09ede90563665f4,alixpartners-global,ready,,Open
+jobs_company_staging.csv,e1528d8f10f27945,alixpartners-global,ready,,Open
+jobs_company_staging.csv,5244f9f414e81cf9,alixpartners-global,ready,,Open
+jobs_company_staging.csv,2635176094915ae3,alixpartners-global,ready,,Open
+jobs_company_staging.csv,14924ea284847faa,alixpartners-global,ready,,Open
+jobs_company_staging.csv,320de580f4c2a2d1,alixpartners-global,ready,,Open
+jobs_company_staging.csv,c1b048cdcce3e563,alixpartners-global,ready,,Open
+jobs_company_staging.csv,d02a3dc7717e0192,mutares-global,ready,,Open
+jobs_company_staging.csv,05158d0366b830ae,mutares-global,ready,,Open
+jobs_company_staging.csv,dc224bfa69d8a99d,mutares-global,ready,,Open
+jobs_company_staging.csv,0364a2ebb4a78e15,mutares-global,ready,,Open
+jobs_company_staging.csv,39a0ae7f701f98cb,mutares-global,ready,,Open
+jobs_company_staging.csv,9f68f0b8faebcd52,mutares-global,ready,,Open
+jobs_company_staging.csv,91992c792f0d332d,mutares-global,ready,,Open
+jobs_company_staging.csv,a196f64e2d845ed1,mutares-global,ready,,Open
+jobs_company_staging.csv,47683c81f87dea4c,mutares-global,ready,,Open
+jobs_company_staging.csv,2b115b6e99cb7f70,mutares-global,ready,,Open
+jobs_company_staging.csv,c8a9d818f35537f8,mutares-global,ready,,Open
+jobs_company_staging.csv,ad287f48944b9fb5,mutares-global,ready,,Open
+jobs_company_staging.csv,09421c20cf174023,mutares-global,ready,,Open
+jobs_company_staging.csv,9be7c4097882324b,mutares-global,ready,,Open
+jobs_company_staging.csv,f410211b55fd5509,mutares-global,ready,,Open
+jobs_company_staging.csv,5e2e4b0a86c02797,mutares-global,ready,,Open
+jobs_company_staging.csv,5cfce9258ce44017,mutares-global,ready,,Open
+jobs_company_staging.csv,c596b43f71b3f93a,mutares-global,ready,,Open
+jobs_company_staging.csv,82954437c7fba9ca,mutares-global,ready,,Open
+jobs_company_staging.csv,60529bbfa7fd7267,mutares-global,ready,,Open
+jobs_company_staging.csv,b1756c1d01357887,mutares-global,ready,,Open
+jobs_company_staging.csv,522be61efae97aec,mutares-global,ready,,Open
+jobs_company_staging.csv,85334d86dd592484,mutares-global,ready,,Open
+jobs_company_staging.csv,de11df6a5c7f4991,mutares-global,ready,,Open
+jobs_company_staging.csv,5a519f8e0f117586,mutares-global,ready,,Open
+jobs_company_staging.csv,a9558fa3070492a8,vattenfall-global,ready,,Open
+jobs_company_staging.csv,a3ec50c6f107028d,vattenfall-global,ready,,Open
+jobs_company_staging.csv,cbd99b05cec3f20f,vattenfall-global,ready,,Open
+jobs_company_staging.csv,66c119ec58fdab87,vattenfall-global,ready,,Open
+jobs_company_staging.csv,d37e75700f9c18f3,vattenfall-global,ready,,Open
+jobs_company_staging.csv,ecc24119976e8df2,vattenfall-global,ready,,Open
+jobs_company_staging.csv,2807bb1e4a221958,vattenfall-global,ready,,Open
+jobs_company_staging.csv,238cb979592b6479,vattenfall-global,ready,,Open
+jobs_company_staging.csv,410a7addfe2d1235,vattenfall-global,ready,,Open
+jobs_company_staging.csv,ff599143d87404e0,vitol-global,ready,,Open
+jobs_company_staging.csv,1e4a4a3f724ef70b,vitol-global,ready,,Open
+jobs_company_staging.csv,a77c2dc9a75d2839,vitol-global,ready,,Open
+jobs_company_staging.csv,2cc26a665edf31b1,vitol-global,ready,,Open
+jobs_company_staging.csv,c2afa8280d3043f6,volvo-group-global,ready,,Open
+jobs_company_staging.csv,dae913d85fb75544,volvo-group-global,ready,,Open
+jobs_company_staging.csv,a09d4d322f5aac47,volvo-group-global,ready,,Open
+jobs_company_staging.csv,c65363c97e06d0ab,volvo-group-global,ready,,Open
+jobs_company_staging.csv,337a60f645fa6090,volvo-group-global,ready,,Open
+jobs_company_staging.csv,b15bfdced53c659e,volvo-group-global,ready,,Open
+jobs_company_staging.csv,18703d50e28013a5,volvo-group-global,ready,,Open
+jobs_company_staging.csv,59e1dfee5b48c28f,volvo-group-global,ready,,Open
+jobs_company_staging.csv,3ba9380a95e8c7d0,volvo-group-global,ready,,Open
+jobs_company_staging.csv,67a843d72faef08b,volvo-group-global,ready,,Open
+jobs_company_staging.csv,b9f1189cf9d493a3,volvo-group-global,ready,,Open
+jobs_company_staging.csv,f6c3518571017655,volvo-group-global,ready,,Open
+jobs_company_staging.csv,3919dbdf9d28e170,volvo-group-global,ready,,Open
+jobs_company_staging.csv,c15c8256d2b0bd2c,volvo-group-global,ready,,Open
+jobs_company_staging.csv,56f0f76d40e140be,volvo-group-global,ready,,Open
+jobs_company_staging.csv,72f2a424c43d6b77,volvo-group-global,ready,,Open
+jobs_company_staging.csv,8fdc609de30816db,volvo-group-global,ready,,Open
+jobs_company_staging.csv,6b06a25ba589f06a,volvo-group-global,ready,,Open
+jobs_company_staging.csv,280bb2773cb21a3b,volvo-group-global,ready,,Open
+jobs_company_staging.csv,4472a4c3c245489b,volvo-group-global,ready,,Open
+jobs_company_staging.csv,53a9dcfc496ef668,zurich-insurance-global,ready,,Open
+jobs_company_staging.csv,574790674e8f2c45,zurich-insurance-global,ready,,Open
+jobs_company_staging.csv,4f66c7e04704c631,zurich-insurance-global,ready,,Open
+jobs_company_staging.csv,5b5c4f84486c7769,legal-general-global,ready,,Open
+jobs_company_staging.csv,cdd7bc9543ae19f7,legal-general-global,ready,,Open
 jobs_company_staging.csv,659d0e584af41f6d,statkraft-global,ready,,Open
 jobs_company_staging.csv,fa5ce57c9a60ab3f,statkraft-global,ready,,Open
 jobs_company_staging.csv,10d851558951f234,statkraft-global,ready,,Open
@@ -15272,10 +15364,10 @@ jobs_company_staging.csv,5696526fdf22a75c,continental-global,ready,,Open
 jobs_company_staging.csv,71a7f86e92c0b8f2,continental-global,ready,,Open
 jobs_company_staging.csv,9d07343e252e9dd6,continental-global,ready,,Open
 jobs_company_staging.csv,5b3f3cb1585db74c,continental-global,ready,,Open
-jobs_company_staging.csv,af35e70939d32046,citigroup-global,ready,,Open
-jobs_company_staging.csv,5fa0dffc8427e133,citigroup-global,ready,,Open
-jobs_company_staging.csv,bca7befea7f6ec1e,citigroup-global,ready,,Open
-jobs_company_staging.csv,b0ea39d3d4ec9b85,citigroup-global,ready,,Open
+jobs_company_staging.csv,17a0882be305cf09,citigroup-global,ready,,Open
+jobs_company_staging.csv,b292c2a14ecf42b3,citigroup-global,ready,,Open
+jobs_company_staging.csv,b0d38782eadd63ff,citigroup-global,ready,,Open
+jobs_company_staging.csv,997308f43e4e01fb,citigroup-global,ready,,Open
 jobs_company_staging.csv,fe95f241ecf1c867,neste-global,ready,,Open
 jobs_company_staging.csv,69246ccc67913fb5,neste-global,ready,,Open
 jobs_company_staging.csv,b34afd4a49ff8e7b,omv-global,ready,,Open
@@ -15283,11 +15375,11 @@ jobs_company_staging.csv,dec45da826bd810e,omv-global,ready,,Open
 jobs_company_staging.csv,e5f5ac5c84088232,omv-global,ready,,Open
 jobs_company_staging.csv,0fae61559084fded,omv-global,ready,,Open
 jobs_company_staging.csv,a4f8bbdabcf107f9,omv-global,ready,,Open
+jobs_company_staging.csv,059ac6ab4fa32c1d,omv-global,ready,,Open
 jobs_company_staging.csv,be59f72f293978e5,omv-global,ready,,Open
 jobs_company_staging.csv,6799e656ef749ca0,omv-global,ready,,Open
 jobs_company_staging.csv,db23df9c455b5386,omv-global,ready,,Open
 jobs_company_staging.csv,0aaa273fb1aeea9b,omv-global,ready,,Open
-jobs_company_staging.csv,711914d64d02ff4e,omv-global,ready,,Open
 jobs_company_staging.csv,6241083cdcb745bd,omv-global,ready,,Open
 jobs_company_staging.csv,ae28cfd3c2851fc6,omv-global,ready,,Open
 jobs_company_staging.csv,74d073aee5685b5f,omv-global,ready,,Open
@@ -15315,7 +15407,7 @@ jobs_company_staging.csv,1372e6f5da6a0f3b,bank-of-america-global,ready,,Open
 jobs_company_staging.csv,fb724e940951d1d6,bank-of-america-global,ready,,Open
 jobs_company_staging.csv,8d615c51aa028f36,bank-of-america-global,ready,,Open
 jobs_company_staging.csv,0b520d51c25f779e,bank-of-america-global,ready,,Open
-jobs_company_staging.csv,1b0970afbd63fe51,bank-of-america-global,ready,,Open
+jobs_company_staging.csv,e7dbfb4e499cc094,bank-of-america-global,ready,,Open
 jobs_corporate_staging.csv,5fdbf19c00e1070c,bosch-global,ready,,Open
 jobs_corporate_staging.csv,5450b6175a400100,bosch-global,ready,,Open
 jobs_corporate_staging.csv,c57445208679d172,statkraft-global,ready,,Open

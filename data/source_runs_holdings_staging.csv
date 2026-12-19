@@ -1,0 +1,14 @@
+run_at,source_id,company,market,seed_url,pages_checked,candidate_job_pages,verified_jobs,errors,adapter_used,fallback_reason
+2026-12-19T10:49:13.324928+00:00,csg-global,Czechoslovak Group,Multi-region,https://czechoslovakgroup.com/en/career,1,1,0,"https://czechoslovakgroup.com/en/career: RuntimeError: Gemini request failed: ReadTimeout: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=60)",llm,
+2026-12-19T10:50:17.614387+00:00,cpi-property-group-global,CPI Property Group,Multi-region,https://www.cpipg.com/careers,0,0,0,"https://www.cpipg.com/careers: TimeoutError: Page.goto: Timeout 25000ms exceeded.
+Call log:
+  - navigating to ""https://www.cpipg.com/careers"", waiting until ""domcontentloaded""
+",llm,
+2026-12-19T10:51:08.129692+00:00,investor-ab-global,Investor AB,Multi-region,https://www.investorab.com/career/,1,1,0,"https://www.investorab.com/career/: RuntimeError: Gemini request failed: ReadTimeout: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=60)",llm,
+2026-12-19T10:52:11.623207+00:00,industrivarden-global,Industrivärden,Multi-region,https://www.industrivarden.se/en-gb/career/,1,1,0,"https://www.industrivarden.se/en-gb/career/: RuntimeError: Gemini request failed: ReadTimeout: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=60)",llm,
+2026-12-19T10:53:30.655198+00:00,kinnevik-global,Kinnevik,Multi-region,https://www.kinnevik.com/careers,1,1,0,"https://www.kinnevik.com/careers: RuntimeError: Gemini request failed: ReadTimeout: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=60)",llm,
+2026-12-19T10:54:34.727169+00:00,exor-global,Exor,Multi-region,https://www.exor.com/pages/exor/careers,1,1,0,"https://www.exor.com/pages/exor/careers: RuntimeError: Gemini request failed: ReadTimeout: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=60)",llm,
+2026-12-19T10:55:43.783292+00:00,porsche-se-global,Porsche Automobil Holding,Multi-region,https://www.porsche-se.com/en/company/career,1,1,0,"https://www.porsche-se.com/en/company/career: RuntimeError: Gemini request failed: ReadTimeout: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=60)",llm,
+2026-12-19T10:56:47.855829+00:00,ap-moller-holding-global,A.P. Moller Holding,Multi-region,https://apmoller.com/careers/,1,1,0,,llm,
+2026-12-19T10:57:07.182963+00:00,ppf-group-global,PPF Group,Multi-region,https://www.ppf.eu/en/careers,9,0,0,,generic,
+2026-12-19T10:57:14.190767+00:00,kkcg-global,KKCG,Multi-region,https://kkcg.com/en/careers,6,0,0,,generic,

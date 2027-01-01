@@ -1,0 +1,47 @@
+run_at,source_id,company,market,seed_url,pages_checked,candidate_job_pages,verified_jobs,errors
+2027-01-01T13:15:46.064977+00:00,partners-group-global,Partners Group,Multi-region,https://jobs.partnersgroup.com/,6,5,5,
+2027-01-01T13:15:52.356711+00:00,advent-global,Advent International,Multi-region,https://www.adventinternational.com/careers/,1,0,0,https://www.adventinternational.com/careers/: HTTPError
+2027-01-01T13:15:53.045245+00:00,cinven-global,Cinven,Multi-region,https://cinven.pinpointhq.com/,2,0,0,
+2027-01-01T13:15:55.265363+00:00,bc-partners-global,BC Partners,Multi-region,https://www.bcpartners.com/careers/,1,0,0,
+2027-01-01T13:15:56.708601+00:00,triton-global,Triton Partners,Multi-region,https://tritonpartners.wd3.myworkdayjobs.com/en-GB/External,0,0,0,Workday listing: HTTPError: 429 Client Error: Too Many Requests for url: https://tritonpartners.wd3.myworkdayjobs.com/wday/cxs/tritonpartners/External/jobs
+2027-01-01T13:15:57.415069+00:00,ardian-global,Ardian,Multi-region,https://ardian.wd103.myworkdayjobs.com/ArdianCareers,0,0,0,Workday listing: HTTPError: 429 Client Error: Too Many Requests for url: https://ardian.wd103.myworkdayjobs.com/wday/cxs/ardian/ArdianCareers/jobs
+2027-01-01T13:15:58.098393+00:00,tpg-global,TPG,Multi-region,https://job-boards.greenhouse.io/tpgcareers,1,0,0,
+2027-01-01T13:15:58.366349+00:00,bain-capital-global,Bain Capital,Multi-region,https://baincapital.wd1.myworkdayjobs.com/External_Public,0,0,0,Workday listing: HTTPError: 429 Client Error: Too Many Requests for url: https://baincapital.wd1.myworkdayjobs.com/wday/cxs/baincapital/External_Public/jobs
+2027-01-01T13:15:58.605023+00:00,ares-global,Ares Management,Multi-region,https://aresmgmt.wd1.myworkdayjobs.com/en-US/External,0,0,0,Workday listing: HTTPError: 429 Client Error: Too Many Requests for url: https://aresmgmt.wd1.myworkdayjobs.com/wday/cxs/aresmgmt/External/jobs
+2027-01-01T13:15:58.836935+00:00,icg-global,Intermediate Capital Group,Multi-region,https://icg.wd3.myworkdayjobs.com/en-US/external_careers,0,0,0,Workday listing: HTTPError: 429 Client Error: Too Many Requests for url: https://icg.wd3.myworkdayjobs.com/wday/cxs/icg/external_careers/jobs
+2027-01-01T13:15:59.582377+00:00,pai-global,PAI Partners,Multi-region,https://www.paipartners.com/careers/,1,0,0,https://www.paipartners.com/careers/: HTTPError
+2027-01-01T13:16:00.509923+00:00,waterland-global,Waterland Private Equity,Multi-region,https://www.waterlandpe.com/careers/,30,0,0,
+2027-01-01T13:16:47.561129+00:00,nordic-capital-global,Nordic Capital,Multi-region,https://career.nordiccapital.com/jobs,11,1,1,
+2027-01-01T13:16:52.970939+00:00,altor-global,Altor,Multi-region,https://careers.altor.com/,1,0,0,
+2027-01-01T13:16:54.442943+00:00,axcel-global,Axcel,Multi-region,https://axcel.dk/career/,1,0,0,https://axcel.dk/career/: HTTPError
+2027-01-01T13:16:56.031501+00:00,fsn-capital-global,FSN Capital,Multi-region,https://www.fsncapital.com/careers,1,0,0,https://www.fsncapital.com/careers: HTTPError
+2027-01-01T13:16:58.087047+00:00,summa-equity-global,Summa Equity,Multi-region,https://summaequity.com/career/,3,0,0,
+2027-01-01T13:17:02.887471+00:00,dbag-global,Deutsche Beteiligungs AG,Germany,https://dbag.careers.hibob.com/jobs,1,0,0,
+2027-01-01T13:17:04.127069+00:00,mutares-global,Mutares,Multi-region,https://career.mutares.com/jobs,30,23,23,
+2027-01-01T13:17:17.297811+00:00,capvis-global,Capvis,Multi-region,https://www.capvis.com/careers/,2,0,0,
+2027-01-01T13:17:20.154869+00:00,ufenau-global,Ufenau Capital Partners,Multi-region,https://ufenau-capital-partners.jobs.personio.com/,1,0,0,
+2027-01-01T13:17:20.482676+00:00,apollo-global,Apollo Global Management,Multi-region,https://www.apollo.com/careers,1,0,0,
+2027-01-01T13:17:21.498730+00:00,kkr-global,KKR,Multi-region,https://www.kkr.com/careers,30,0,0,
+2027-01-01T13:17:40.589055+00:00,carlyle-global,Carlyle,Multi-region,https://www.carlyle.com/careers,1,0,0,https://www.carlyle.com/careers: HTTPError
+2027-01-01T13:17:40.877377+00:00,blackstone-global,Blackstone,Multi-region,https://www.blackstone.com/careers/,1,0,0,https://www.blackstone.com/careers/: HTTPError
+2027-01-01T13:17:41.201498+00:00,cvc-global,CVC,Multi-region,https://www.cvc.com/careers/,1,0,0,https://www.cvc.com/careers/: HTTPError
+2027-01-01T13:17:42.321594+00:00,eqt-global,EQT,Multi-region,https://eqtgroup.com/careers,1,0,0,https://eqtgroup.com/careers: HTTPError
+2027-01-01T13:17:42.951163+00:00,permira-global,Permira,Multi-region,https://www.permira.com/careers/,1,0,0,https://www.permira.com/careers/: HTTPError
+2027-01-01T13:17:43.501314+00:00,bridgepoint-global,Bridgepoint Group,Multi-region,https://www.bridgepoint.eu/careers,1,0,0,https://www.bridgepoint.eu/careers: HTTPError
+2027-01-01T13:17:44.575687+00:00,hg-global,Hg,Multi-region,https://hgcapital.com/careers,1,0,0,https://hgcapital.com/careers: HTTPError
+2027-01-01T13:17:45.240899+00:00,brookfield-global,Brookfield Asset Management,Multi-region,https://www.brookfield.com/careers,30,0,0,
+2027-01-01T13:18:06.351900+00:00,macquarie-global,Macquarie Group,Multi-region,https://www.macquarie.com/careers.html,22,0,0,
+2027-01-01T13:18:19.090439+00:00,antin-global,Antin Infrastructure Partners,Multi-region,https://www.antin-ip.com/careers,1,0,0,
+2027-01-01T13:18:20.504716+00:00,eurazeo-global,Eurazeo,Multi-region,https://www.eurazeo.com/en/group/careers,1,0,0,https://www.eurazeo.com/en/group/careers: HTTPError
+2027-01-01T13:18:22.977429+00:00,verdane-global,Verdane,Multi-region,https://verdane.com/careers/,1,0,0,https://verdane.com/careers/: HTTPError
+2027-01-01T13:18:23.241418+00:00,enterprise-investors-global,Enterprise Investors,Multi-region,https://www.ei.com.pl/en/career/,1,0,0,https://www.ei.com.pl/en/career/: HTTPError
+2027-01-01T13:18:24.098782+00:00,mid-europa-global,MidEuropa,Multi-region,https://mideuropa.com/careers/,1,0,0,https://mideuropa.com/careers/: HTTPError
+2027-01-01T13:18:25.897191+00:00,innova-capital-global,Innova Capital,Multi-region,https://innovacap.com/career/,1,0,0,https://innovacap.com/career/: HTTPError
+2027-01-01T13:18:26.797576+00:00,fidelity-international-global,Fidelity International,Multi-region,https://careers.fidelityinternational.com/,30,0,0,
+2027-01-01T13:19:02.327869+00:00,invesco-global,Invesco,Multi-region,https://careers.invesco.com/,30,0,0,https://careers.invesco.com/author/alphanbowman/: HTTPError | https://careers.invesco.com/?page_id=1029: HTTPError
+2027-01-01T13:19:26.689235+00:00,vanguard-global,Vanguard,Multi-region,https://www.vanguardjobs.com/,30,3,3,
+2027-01-01T13:19:48.855894+00:00,mg-global,M&G,Multi-region,https://www.mandg.com/careers,1,0,0,
+2027-01-01T13:19:50.221463+00:00,man-group-global,Man Group,Multi-region,https://www.man.com/careers,7,0,0,
+2027-01-01T13:20:01.447687+00:00,janus-henderson-global,Janus Henderson,Multi-region,https://www.janushenderson.com/corporate/careers/,19,0,0,
+2027-01-01T13:20:16.758089+00:00,baillie-gifford-global,Baillie Gifford,Multi-region,https://www.bailliegifford.com/en/uk/individual-investors/careers/,21,0,0,
+2027-01-01T13:20:34.572389+00:00,abrdn-global,abrdn,Multi-region,https://www.abrdn.com/en/corporate/careers,1,0,0,https://www.abrdn.com/en/corporate/careers: HTTPError
